@@ -28,7 +28,7 @@ Trang ghi lại điều gì đã quyết định, điều gì mới là dự th�
 
 ## Trang không làm gì
 
-GoOPC không bán gì, không nhận quảng cáo và không tư vấn pháp lý hay thuế. GoOPC không liên quan đến Công ty cổ phần Dược phẩm OPC.
+GoOPC không bán gì, không nhận quảng cáo và không tư vấn pháp lý hay thuế.
 
 ## Liên hệ
 
@@ -48,7 +48,7 @@ Bạn thấy chỗ sai? ${contact}${operator}`,
 3. Mọi con số, ngày tháng và số hiệu văn bản trong bài phải có trong đoạn trích được dẫn.
 4. Dự thảo và đề xuất không bao giờ được viết như đã có hiệu lực.
 5. Một lượt AI thứ hai chỉ đọc đoạn văn mới và các đoạn trích, và phải xác nhận từng câu đều có căn cứ.
-6. Mỗi ngày chỉ được sửa một số trang giới hạn. Không tự xóa trang và không tự đổi địa chỉ.
+6. Mỗi ngày chỉ được sửa một số trang giới hạn, trừ khi một quy định đổi và nhiều trang cùng dẫn quy định đó. Không tự xóa trang và không tự đổi địa chỉ.
 
 Thay đổi nào không qua được thì không đăng.
 

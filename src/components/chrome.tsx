@@ -53,7 +53,6 @@ export function Footer({ site }: { site: Site }) {
         </div>
         <div className="footer-small">
           {site.config.operator && <p>{operatorLine(site.config.operator)}</p>}
-          <p>GoOPC không liên quan đến Công ty cổ phần Dược phẩm OPC.</p>
           <p>Dữ liệu lộ trình: <a href="/lo-trinh.json">JSON</a> và <a href="/lo-trinh.xml">RSS</a>, dùng lại tự do kèm liên kết.</p>
         </div>
       </div>

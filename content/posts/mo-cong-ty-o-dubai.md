@@ -5,6 +5,7 @@ description: 'Ở UAE, một cá nhân có thể lập công ty TNHH một chủ
 topic: the-gioi
 written: 2026-12-22
 publish: 2027-02-16
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://www.moet.gov.ae/en/-/%D9%87%D9%84-%D9%8A%D8%AC%D9%88%D8%B2-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D8%A7%D9%84%D8%AA%D9%85%D9%84%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%B0%D8%A7%D8%AA-%D8%A7%D9%84'

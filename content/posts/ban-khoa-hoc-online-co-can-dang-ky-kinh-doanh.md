@@ -5,6 +5,7 @@ description: 'Cục Thuế trả lời người định dạy online: đăng ký
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-01-12
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://xaydungchinhsach.chinhphu.vn/day-hoc-ngoai-ngu-online-du-kien-doanh-thu-khoang-500-trieu-dong-nam-co-phai-dkkd-de-khai-bao-thue-119260723154355526.htm'

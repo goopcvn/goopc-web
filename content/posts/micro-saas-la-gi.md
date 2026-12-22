@@ -5,6 +5,7 @@ description: "Micro SaaS là phần mềm thu phí định kỳ cho một nhóm 
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2026-12-29
+approved: 2026-12-22
 sources:
   - id: s1
     url: "https://tylertringas.com/1-what-is-micro-saas/"

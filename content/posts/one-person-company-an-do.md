@@ -5,6 +5,7 @@ description: "Ấn Độ có hẳn loại hình One Person Company: một cổ �
 topic: the-gioi
 written: 2026-12-22
 publish: 2026-12-22
+approved: 2026-12-22
 sources:
   - id: s1
     url: https://www.startupindia.gov.in/content/sih/en/international/go-to-market-guide/types-of-businesses.html

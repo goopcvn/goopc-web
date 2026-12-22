@@ -5,6 +5,7 @@ description: 'e-Residency là danh tính số để lập và điều hành côn
 topic: the-gioi
 written: 2026-12-22
 publish: 2027-01-19
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://www.e-resident.gov.ee/become-an-e-resident/'

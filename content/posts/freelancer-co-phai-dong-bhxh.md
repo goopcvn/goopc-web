@@ -5,6 +5,7 @@ description: 'Freelancer không có hợp đồng lao động thường không t
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-03-16
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-41-2024-qh15-bao-hiem-xa-hoi-119240723163650489.htm'

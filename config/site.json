@@ -1,7 +1,7 @@
 {
   "url": "https://goopc.vn",
   "name": "GoOPC",
-  "indexable": false,
+  "indexable": true,
   "email": "lienhe@goopc.vn",
   "repo": "https://github.com/goopcvn/goopc-web",
   "analytics": "2fbb284377e942a1a1a19e978d68ace9"

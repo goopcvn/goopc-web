@@ -5,6 +5,7 @@ description: 'Định thuê văn phòng ảo làm trụ sở? Trụ sở phải 
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-03-09
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-119250702175708554.htm'

@@ -5,6 +5,7 @@ description: 'Cá nhân cư trú chịu thuế cả trên thu nhập phát sinh 
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-03-02
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://baochinhphu.vn/luong-nuoc-ngoai-chuyen-ve-tai-khoan-viet-nam-co-phai-nop-thue-102261015162615642.htm'

@@ -168,10 +168,12 @@ export async function applyProposal(ctx: Ctx, source: Source, text: string, p: P
   if (!p.summary.trim() || !p.heading.trim()) problems.push("change log: empty");
   if (problems.length) return { done: false, problems };
 
-  // Gate 6. A rule that more pages rest on than a day allows can never fit: say so instead of waiting for good.
+  // Gate 6. One rule may update every page that cites it in one go, so they never contradict each other.
+  // Anything else keeps the daily limit; what can never fit is said, not left waiting for good.
   const touched = new Set(affected.map((d) => d.address));
-  if (touched.size > LIMITS.pagesADay) return { done: false, problems: [`one change touches ${touched.size} pages, the limit is ${LIMITS.pagesADay} a day: ${[...touched].join(", ")}`] };
-  if (new Set([...(dryRun ? [] : changedToday(ctx)), ...touched]).size > LIMITS.pagesADay) return { done: false, defer: true };
+  const oneRule = changed.some((c) => affected.every((d) => d.body.includes(`[[${c.fact.id}]]`)));
+  if (touched.size > LIMITS.pagesADay && !oneRule) return { done: false, problems: [`one change touches ${touched.size} pages, the limit is ${LIMITS.pagesADay} a day: ${[...touched].join(", ")}`] };
+  if (touched.size <= LIMITS.pagesADay && new Set([...(dryRun ? [] : changedToday(ctx)), ...touched]).size > LIMITS.pagesADay) return { done: false, defer: true };
 
   // Gate 5.
   const asQuote = (f: Fact) => ({ id: f.id, source: f.source_title, quote: f.quote, effective: f.effective });

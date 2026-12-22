@@ -5,6 +5,7 @@ description: 'Digital nomad là người làm việc từ xa qua mạng trong l�
 topic: the-gioi
 written: 2026-12-22
 publish: 2027-02-02
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html?lang=en'

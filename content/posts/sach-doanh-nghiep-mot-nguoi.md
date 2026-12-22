@@ -5,6 +5,7 @@ description: "Bốn cuốn sách về kinh doanh một mình và nội dung theo
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2026-12-22
+approved: 2026-12-22
 sources:
   - id: s1
     url: "https://www.penguin.co.uk/books/312524/company-of-one-by-jarvis-paul/9780241470466"

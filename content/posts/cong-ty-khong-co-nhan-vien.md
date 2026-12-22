@@ -5,6 +5,7 @@ description: "Đầu 2025, 4,3 triệu doanh nghiệp tư nhân ở Anh không t
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-02-23
+approved: 2026-12-22
 sources:
   - id: s1
     url: "https://www.gov.uk/government/statistics/business-population-estimates-2025/business-population-estimates-for-the-uk-and-regions-2025-statistical-release"

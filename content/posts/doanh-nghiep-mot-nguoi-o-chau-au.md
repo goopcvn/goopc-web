@@ -5,6 +5,7 @@ description: "EU cho phép công ty trách nhiệm hữu hạn chỉ có một t
 topic: the-gioi
 written: 2026-12-22
 publish: 2026-12-22
+approved: 2026-12-22
 sources:
   - id: s1
     url: http://publications.europa.eu/resource/cellar/9d3a9378-f20d-4e03-b097-6f1bd977b417.0006.02/DOC_1

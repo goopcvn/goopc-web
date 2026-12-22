@@ -5,6 +5,7 @@ description: 'Hợp đồng dịch vụ theo Điều 513 Bộ luật Dân sự 2
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-01-26
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://baochinhphu.vn/hop-dong-cong-tac-vien-duoc-xem-la-hop-dong-dich-vu-102247806.htm'

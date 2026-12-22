@@ -5,6 +5,7 @@ description: "AI agent là phần mềm tự chọn bước làm và dùng công
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2027-02-09
+approved: 2026-12-22
 sources:
   - id: s1
     url: "https://www.anthropic.com/engineering/building-effective-agents"

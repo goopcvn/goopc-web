@@ -5,6 +5,7 @@ description: 'Solopreneur là người tự sở hữu và tự vận hành doan
 topic: lam-mot-minh
 written: 2026-12-22
 publish: 2026-12-22
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://www.shopify.com/blog/solopreneur'

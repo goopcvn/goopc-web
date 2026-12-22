@@ -5,6 +5,7 @@ description: 'Công ty TNHH tư nhân ở Hong Kong cần ít nhất một thàn
 topic: the-gioi
 written: 2026-12-22
 publish: 2027-01-05
+approved: 2026-12-22
 sources:
   - id: s1
     url: 'https://www.cr.gov.hk/en/faq/local-company/incorporation.htm'

@@ -5,6 +5,7 @@ description: "OPC ở Trung Quốc là một người làm cả doanh nghiệp b
 topic: the-gioi
 written: 2026-12-22
 publish: 2026-12-22
+approved: 2026-12-22
 sources:
   - id: s1
     url: https://www.gov.cn/yaowen/liebiao/202312/content_6923395.htm

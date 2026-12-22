@@ -5,6 +5,7 @@ description: "Một người có thể mở sole proprietorship hoặc công ty 
 topic: the-gioi
 written: 2026-12-22
 publish: 2026-12-22
+approved: 2026-12-22
 sources:
   - id: s1
     url: https://www.acra.gov.sg/how-to-guides/before-you-start/choosing-a-business-structure

@@ -168,9 +168,20 @@ describe("daily", () => {
     untouched(w);
     expect(() => w.read("state/changes.json")).toThrow();
   });
-  it("reports a change that more pages rest on than a day allows", async () => {
+  const more = (w: World, body: string) => { for (const n of ["a", "b", "c"]) w.write(`content/pages/thue-${n}.md`, page(`thue-${n}`, body)); };
+  it("one rule updates every page that cites it, past the daily limit", async () => {
     const w = await changedWorld();
-    for (const n of ["a", "b", "c"]) w.write(`content/pages/thue-${n}.md`, page(`thue-${n}`, "Ngưỡng này áp dụng cho hộ kinh doanh. [[nguong-thue]]"));
+    more(w, "Ngưỡng này áp dụng cho hộ kinh doanh. [[nguong-thue]]");
+    const r = await daily(w.ctx);
+    expect(r.blocked).toEqual([]);
+    expect(r.changed.sort()).toEqual(["/thue", "/thue-a", "/thue-b", "/thue-c"]);
+  });
+  it("reports any other change that touches more pages than a day allows", async () => {
+    const w = await changedWorld();
+    w.write("content/facts/khac.json", { ...FACT, id: "khac" });
+    more(w, "Trang này nói về việc khác. [[khac]]");
+    const p = proposal();
+    w.replies.propose = { ...p, edits: [...p.edits, ...["a", "b", "c"].map((n) => ({ slug: `thue-${n}`, title: "", h1: "", description: "", replace: [{ find: "Trang này nói về việc khác.", with: "Trang này nói sang việc khác." }] }))] };
     const r = await daily(w.ctx);
     expect(r.blocked.join()).toContain("touches 4 pages");
     expect(w.calls).not.toContain("support");

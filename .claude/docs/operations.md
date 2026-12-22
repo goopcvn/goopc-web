@@ -20,6 +20,10 @@ GitHub turns scheduled workflows off after 60 days without a commit. The daily s
 
     gh variable set AUTOPILOT --body off -R goopcvn/goopc-web
 
+## Limits
+
+At most 3 pages change a day. One rule may update every page that cites it in one go; any other change that touches more than 3 pages is not published and appears in the weekly report.
+
 ## Undo a change
 
 `git revert <commit>` and push. CI builds and deploys the earlier text. If the source still says the same thing, the job doesn't write it again, because it only acts when a source changes.
