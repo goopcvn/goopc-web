@@ -119,6 +119,8 @@
   .doc-head .cover { margin-top: 28px; }
   .dated { color: var(--color-muted); font-size: 0.9375rem; }
   .doc-head .dated { margin-top: 16px; }
+  .doc-head .dated + .dated { margin-top: 4px; }
+  .dated a, .hero-text p:first-child a { text-decoration: underline; text-underline-offset: 3px; }
   .doc-aside { margin-top: 28px; }
   @media (min-width: 1025px) {
     .doc { grid-template-columns: minmax(0, 46rem) minmax(0, 1fr); }

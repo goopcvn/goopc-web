@@ -43,6 +43,7 @@ Facts:
 - status: in_force only for an adopted text that applies now; passed for an adopted law that applies from a later day, with effective set to that day (YYYY-MM-DD, carried by the quote), otherwise effective is an empty string; ordered for a task given with a deadline; draft for a draft text; proposed for a proposal; info for a figure or statement that is not a rule. Press pages only support info.
 - source_title names the document, with its number when the page gives it.
 Edits: only pages listed. find is copied exactly from that page's body and occurs once; with is its replacement. Keep the [[fact-id]] citation in the same paragraph, list item or table row as each claim; a new fact is cited the same way. title, h1, description: empty string to keep. Title at most 60 characters, description 70 to 160.
+Never republish or summarise an article: state only the rule or event it reports, in our own words, with its source.
 Text: natural Vietnamese, short, no em dash, no hype, no advice about saving tax, no links to other websites, no HTML. A draft or proposal is always called one.
 heading and summary: for the public change log, a short Vietnamese title of the change and one sentence saying what changed.`;
 

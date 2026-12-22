@@ -4,7 +4,7 @@ import { vnDate } from "@/lib/format";
 import { refList, renderMarkdown, wordCount } from "@/lib/markdown";
 import { blogPosting, breadcrumbs, graph, organization } from "@/lib/seo";
 import { postPath, relatedPosts, type Site } from "@/lib/site";
-import { AI_LINE, Cover, Crumbs, JsonLd, PostCards, Prose, Sources } from "./blocks";
+import { AI_LINE, AiNote, Cover, Crumbs, JsonLd, PostCards, Prose, Sources } from "./blocks";
 
 export function PostView({ site, post }: { site: Site; post: Post }) {
   const { refs, byId } = refList(site, post);
@@ -19,6 +19,7 @@ export function PostView({ site, post }: { site: Site; post: Post }) {
         <div className="doc-head">
           <Crumbs trail={[["Blog", "/bai-viet"], topic]} />
           <h1>{post.h1}</h1>
+          <AiNote />
           <p className="dated">Viết ngày {vnDate(post.written)}. Quy định và số liệu có thể đã đổi sau ngày này.</p>
           <Cover slug={post.slug} />
         </div>

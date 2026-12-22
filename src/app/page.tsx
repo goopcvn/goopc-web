@@ -28,7 +28,7 @@ export default function Home() {
           <h1>{HOME.headline}</h1>
           <div className="hero-row">
             <div className="hero-text">
-              <p>{HOME.intro}</p>
+              <p>{HOME.intro} Trang do <a href="/cach-lam-viec">AI viết và cập nhật</a>.</p>
               {last && (
                 <p className="hero-last">
                   <span>Thay đổi gần nhất, {vnDate(last.date)}</span>

@@ -47,21 +47,21 @@ ${items.map((i) => `<item><title>${e(i.title)}</title><link>${e(i.link)}</link><
 }
 
 export const timelineRss = (site: Site) =>
-  rss(site, { title: "GoOPC: lộ trình doanh nghiệp một người", page: "/lo-trinh", self: "/lo-trinh.xml", description: "Các mốc luật, nghị quyết và dự thảo, kèm trạng thái và nguồn." },
+  rss(site, { title: "GoOPC: lộ trình doanh nghiệp một người", page: "/lo-trinh", self: "/lo-trinh.xml", description: "Các mốc luật, nghị quyết và dự thảo, kèm trạng thái và nguồn. Nội dung do AI viết." },
     [...site.timeline].reverse().map((f) => ({
       title: `${STATUS_LABEL[f.status]}: ${f.timeline.title}`, link: absolute(site.config, `/lo-trinh#${f.id}`), guid: `${f.id}:${f.status}`,
       date: f.published, description: `${f.timeline.date_label}. ${f.claim} Nguồn: ${f.source_url}`,
     })));
 
 export const changesRss = (site: Site) =>
-  rss(site, { title: "GoOPC: thay đổi", page: "/thay-doi", self: "/thay-doi.xml", description: "Mỗi thay đổi AI đã làm trên trang, có ngày và nguồn." },
+  rss(site, { title: "GoOPC: thay đổi", page: "/thay-doi", self: "/thay-doi.xml", description: "Mỗi thay đổi AI đã làm trên trang, có ngày và nguồn. Nội dung do AI viết." },
     site.changes.map((c) => ({
       title: c.title, link: absolute(site.config, "/thay-doi"), guid: `${c.date}:${c.title}`, date: c.date,
       description: c.source_url ? `${c.detail} Nguồn: ${c.source_url}` : c.detail,
     })));
 
 export const blogRss = (site: Site) =>
-  rss(site, { title: "GoOPC: blog", page: "/bai-viet", self: "/bai-viet/rss.xml", description: "Bài về doanh nghiệp một người ở các nước và cách làm việc một mình." },
+  rss(site, { title: "GoOPC: blog", page: "/bai-viet", self: "/bai-viet/rss.xml", description: "Bài về doanh nghiệp một người ở các nước và cách làm việc một mình. Nội dung do AI viết." },
     site.posts.map((p) => ({
       title: p.h1, link: absolute(site.config, postPath(p.slug)), guid: p.slug, date: p.publish, description: p.description,
     })));

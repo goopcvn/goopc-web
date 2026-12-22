@@ -5,7 +5,11 @@ import { livePosts, loadFacts, loadPages, vnToday } from "@/content/load";
 import type { Fact, Page, Post, Status } from "@/content/schema";
 import { staticPages } from "./static-pages";
 
-export interface SiteConfig { url: string; name: string; indexable: boolean; email: string | null; repo: string; analytics?: string | null }
+/** Decree 147/2024/NĐ-CP, article 24.9.a: who runs the site, who answers for the content, how to reach them. */
+export interface Operator { name: string; responsible: string; address: string; phone: string }
+export const operatorLine = (o: Operator) =>
+  `Đơn vị quản lý trang: ${o.name}. Người chịu trách nhiệm quản lý nội dung: ${o.responsible}. Địa chỉ: ${o.address}. Điện thoại: ${o.phone}.`;
+export interface SiteConfig { url: string; name: string; indexable: boolean; email: string | null; repo: string; analytics?: string | null; operator?: Operator | null }
 export interface Change { date: string; title: string; detail: string; paths: string[]; source_url?: string | null }
 export type Entry = Fact & { timeline: NonNullable<Fact["timeline"]> };
 

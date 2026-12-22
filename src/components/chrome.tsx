@@ -1,6 +1,6 @@
 // Header and footer. Plain links: every page is a static file.
 import { logoShapes } from "@/lib/cover";
-import { label, navLinks, questionPages, type Site } from "@/lib/site";
+import { label, navLinks, operatorLine, questionPages, type Site } from "@/lib/site";
 
 export const Logo = () => (
   <svg className="px-logo logo" viewBox="-2 -2 666 144" role="img" aria-label="GoOPC" dangerouslySetInnerHTML={{ __html: logoShapes("currentColor") }} />
@@ -52,6 +52,7 @@ export function Footer({ site }: { site: Site }) {
           {column("Về GoOPC", ["/gioi-thieu", "/cach-lam-viec", "/quyen-rieng-tu"], [contact])}
         </div>
         <div className="footer-small">
+          {site.config.operator && <p>{operatorLine(site.config.operator)}</p>}
           <p>GoOPC không liên quan đến Công ty cổ phần Dược phẩm OPC.</p>
           <p>Dữ liệu lộ trình: <a href="/lo-trinh.json">JSON</a> và <a href="/lo-trinh.xml">RSS</a>, dùng lại tự do kèm liên kết.</p>
         </div>

@@ -4,7 +4,7 @@ import { refList, renderMarkdown, splitLead, wordCount } from "@/lib/markdown";
 import { article, breadcrumbs, graph, organization } from "@/lib/seo";
 import type { Site } from "@/lib/site";
 import type { Page } from "@/content/schema";
-import { AI_LINE, Crumbs, JsonLd, Prose, Related, Sources } from "./blocks";
+import { AI_LINE, AiNote, Crumbs, JsonLd, Prose, Related, Sources } from "./blocks";
 
 export interface DocProps {
   site: Site;
@@ -43,6 +43,7 @@ export function DocView({ site, path, crumb, h1, description, page, extraFacts =
       <div className="doc-head">
         <Crumbs trail={[[crumb, path]]} />
         <h1>{h1}</h1>
+        <AiNote />
         {checked ? <p className="dated">Kiểm tra lần cuối: <time dateTime={checked}>{vnDate(checked)}</time></p>
           : modified ? <p className="dated">Viết ngày <time dateTime={modified}>{vnDate(modified)}</time></p> : null}
       </div>

@@ -1,6 +1,6 @@
 // The three pages about the site itself. A file of the same name in content/pages replaces one.
 import type { Page } from "@/content/schema";
-import type { SiteConfig } from "./site";
+import { operatorLine, type SiteConfig } from "./site";
 
 const WRITTEN = "2026-12-22";
 
@@ -11,6 +11,7 @@ export function staticPages(config: SiteConfig): Page[] {
   const analytics = config.analytics
     ? "GoOPC dùng Cloudflare Web Analytics để đếm lượt xem. Công cụ này không đặt cookie và không theo dõi bạn qua các trang web khác."
     : "Hiện GoOPC chưa bật công cụ đếm lượt xem. Khi bật, chúng tôi dùng Cloudflare Web Analytics, công cụ không đặt cookie.";
+  const operator = config.operator ? `\n\n${operatorLine(config.operator)}` : "";
   const page = (slug: string, meta: Omit<Page, "slug" | "updated">): Page => ({ slug, updated: WRITTEN, ...meta });
 
   return [
@@ -31,14 +32,14 @@ GoOPC không bán gì, không nhận quảng cáo và không tư vấn pháp lý
 
 ## Liên hệ
 
-Bạn thấy chỗ sai? ${contact}`,
+Bạn thấy chỗ sai? ${contact}${operator}`,
     }),
     page("cach-lam-viec", {
       title: "GoOPC kiểm tra thông tin như thế nào?",
       h1: "Cách GoOPC kiểm tra thông tin",
-      description: "Mỗi quy định trên GoOPC có nguồn, đoạn trích nguyên văn và ngày kiểm tra. Thay đổi phải qua các bước kiểm tra tự động, nhưng vẫn có thể sai.",
+      description: "Mỗi quy định trên GoOPC có nguồn và ngày kiểm tra. Thay đổi phải qua các bước kiểm tra tự động, nhưng vẫn có thể sai.",
       related: ["/gioi-thieu", "/thay-doi"],
-      body: `Mỗi quy định trên trang đi kèm đường dẫn tới nguồn, một đoạn trích nguyên văn từ nguồn đó và ngày kiểm tra. AI viết, còn các bước kiểm tra dưới đây quyết định có được đăng hay không.
+      body: `Mỗi quy định trên trang đi kèm đường dẫn tới nguồn và ngày kiểm tra. Đoạn trích nguyên văn làm căn cứ nằm trong [kho mã công khai của GoOPC](${config.repo}/tree/main/content/facts). AI viết, còn các bước kiểm tra dưới đây quyết định có được đăng hay không.
 
 ## Trước khi đăng một thay đổi
 
@@ -78,13 +79,25 @@ ${analytics}
 
 Trang được phục vụ qua Cloudflare. Như mọi máy chủ web, Cloudflare xử lý địa chỉ IP và thông tin trình duyệt của bạn để gửi trang và chống tấn công.
 
+## Khi bạn gửi email
+
+Chúng tôi nhận địa chỉ email, tên và nội dung bạn gửi, chỉ để trả lời và sửa lỗi trên trang. Thư được Cloudflare chuyển tiếp tới hộp thư của người quản lý trang. Chúng tôi không bán hay chia sẻ thư của bạn, trừ khi pháp luật yêu cầu.
+
+## Dữ liệu ở nước ngoài
+
+Cloudflare và dịch vụ thư điện tử có thể xử lý những dữ liệu trên ở máy chủ ngoài Việt Nam.
+
+## Quyền của bạn
+
+Bạn có thể yêu cầu xem, sửa hoặc xóa dữ liệu của mình, hoặc phản đối việc xử lý, bằng cách gửi email cho chúng tôi.
+
 ## Liên kết ngoài
 
 Trang dẫn tới nguồn ở các website khác. Những trang đó có chính sách riêng của họ.
 
 ## Liên hệ
 
-${contact}`,
+${contact}${operator}`,
     }),
   ];
 }

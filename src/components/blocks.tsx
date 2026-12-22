@@ -8,6 +8,9 @@ import { Mark, StatusTag } from "./marks";
 
 export const AI_LINE = "Trang này do AI viết và cập nhật. Đây là thông tin tham khảo, không phải tư vấn pháp lý hay thuế.";
 
+/** At the top, so it comes before the text it is about. */
+export const AiNote = () => <p className="px-ai-note dated">Do AI viết và cập nhật. <a href="/cach-lam-viec">Cách kiểm tra</a></p>;
+
 export const JsonLd = ({ json }: { json: string }) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />;
 
 export const Prose = ({ html }: { html: string }) => (html ? <div className="px-prose prose" dangerouslySetInnerHTML={{ __html: html }} /> : null);
