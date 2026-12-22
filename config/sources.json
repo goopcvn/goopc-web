@@ -6,8 +6,74 @@
   "role": "watch"
  },
  {
+  "id": "chinhphu-du-thao",
+  "url": "https://chinhphu.vn/du-thao-vbqppl",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "congbao",
+  "url": "https://congbao.chinhphu.vn/",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "dangkykinhdoanh",
+  "url": "https://dangkykinhdoanh.gov.vn/",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "gdt",
+  "url": "https://www.gdt.gov.vn/",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "mst-tin-tuc",
+  "url": "https://mst.gov.vn/tin-tuc-su-kien.htm",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "vanban-chinhphu",
+  "url": "https://vanban.chinhphu.vn/he-thong-van-ban?mode=0",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "vbpl",
+  "url": "https://vbpl.vn/",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "vietnamplus-kinh-te",
+  "url": "https://www.vietnamplus.vn/rss/kinhte-311.rss",
+  "type": "news",
+  "role": "watch"
+ },
+ {
+  "id": "vnexpress-kinh-doanh",
+  "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+  "type": "news",
+  "role": "watch"
+ },
+ {
+  "id": "vnexpress-phap-luat",
+  "url": "https://vnexpress.net/rss/phap-luat.rss",
+  "type": "news",
+  "role": "watch"
+ },
+ {
   "id": "xaydungchinhsach-moi",
   "url": "https://xaydungchinhsach.chinhphu.vn/chinh-sach-moi.htm",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "xaydungchinhsach-rss",
+  "url": "https://xaydungchinhsach.chinhphu.vn/rss",
   "type": "official",
   "role": "watch"
  }

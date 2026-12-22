@@ -1,0 +1,11 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "goopc-reader",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Vietnamese sites are read from Asia, wherever the caller is.
+  "placement": { "region": "aws:ap-southeast-1" },
+  "observability": { "enabled": true }
+}

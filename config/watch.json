@@ -1,8 +1,76 @@
 {
-  "official": ["chinhphu.vn", "baochinhphu.vn", "mst.gov.vn", "gdt.gov.vn", "vbpl.vn", "dangkykinhdoanh.gov.vn", "mof.gov.vn", "quochoi.vn", "moj.gov.vn", "vss.gov.vn", "baohiemxahoi.gov.vn"],
-  "news": ["vnexpress.net", "vietnamplus.vn", "tuoitre.vn", "thanhnien.vn", "dantri.com.vn"],
+  "official": [
+    "chinhphu.vn",
+    "baochinhphu.vn",
+    "mst.gov.vn",
+    "gdt.gov.vn",
+    "vbpl.vn",
+    "dangkykinhdoanh.gov.vn",
+    "mof.gov.vn",
+    "quochoi.vn",
+    "moj.gov.vn",
+    "vss.gov.vn",
+    "baohiemxahoi.gov.vn"
+  ],
+  "news": [
+    "vnexpress.net",
+    "vietnamplus.vn",
+    "tuoitre.vn",
+    "thanhnien.vn",
+    "dantri.com.vn"
+  ],
   "watch": [
-    { "id": "baochinhphu-kinh-te", "url": "https://baochinhphu.vn/kinh-te.htm" },
-    { "id": "xaydungchinhsach-moi", "url": "https://xaydungchinhsach.chinhphu.vn/chinh-sach-moi.htm" }
+    {
+      "id": "baochinhphu-kinh-te",
+      "url": "https://baochinhphu.vn/kinh-te.htm"
+    },
+    {
+      "id": "xaydungchinhsach-rss",
+      "url": "https://xaydungchinhsach.chinhphu.vn/rss"
+    },
+    {
+      "id": "xaydungchinhsach-moi",
+      "url": "https://xaydungchinhsach.chinhphu.vn/chinh-sach-moi.htm"
+    },
+    {
+      "id": "chinhphu-du-thao",
+      "url": "https://chinhphu.vn/du-thao-vbqppl"
+    },
+    {
+      "id": "vanban-chinhphu",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?mode=0"
+    },
+    {
+      "id": "congbao",
+      "url": "https://congbao.chinhphu.vn/"
+    },
+    {
+      "id": "mst-tin-tuc",
+      "url": "https://mst.gov.vn/tin-tuc-su-kien.htm"
+    },
+    {
+      "id": "gdt",
+      "url": "https://www.gdt.gov.vn/"
+    },
+    {
+      "id": "vbpl",
+      "url": "https://vbpl.vn/"
+    },
+    {
+      "id": "dangkykinhdoanh",
+      "url": "https://dangkykinhdoanh.gov.vn/"
+    },
+    {
+      "id": "vnexpress-kinh-doanh",
+      "url": "https://vnexpress.net/rss/kinh-doanh.rss"
+    },
+    {
+      "id": "vnexpress-phap-luat",
+      "url": "https://vnexpress.net/rss/phap-luat.rss"
+    },
+    {
+      "id": "vietnamplus-kinh-te",
+      "url": "https://www.vietnamplus.vn/rss/kinhte-311.rss"
+    }
   ]
 }
