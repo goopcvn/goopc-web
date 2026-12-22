@@ -50,27 +50,17 @@
     },
     {
       "id": "gdt",
-      "url": "https://www.gdt.gov.vn/"
-    },
-    {
-      "id": "vbpl",
-      "url": "https://vbpl.vn/"
+      "url": "https://www.gdt.gov.vn/wps/portal"
     },
     {
       "id": "dangkykinhdoanh",
       "url": "https://dangkykinhdoanh.gov.vn/"
     },
     {
-      "id": "vnexpress-kinh-doanh",
-      "url": "https://vnexpress.net/rss/kinh-doanh.rss"
-    },
-    {
-      "id": "vnexpress-phap-luat",
-      "url": "https://vnexpress.net/rss/phap-luat.rss"
-    },
-    {
       "id": "vietnamplus-kinh-te",
       "url": "https://www.vietnamplus.vn/rss/kinhte-311.rss"
     }
-  ]
+  ],
+  "keywords": ["doanh nghiệp một người", "công ty một người", "hộ kinh doanh", "cá nhân kinh doanh", "Luật Doanh nghiệp", "thuế thu nhập cá nhân", "thuế thu nhập doanh nghiệp", "thuế giá trị gia tăng", "đăng ký kinh doanh", "đăng ký doanh nghiệp", "làm nghề tự do", "freelancer", "Nghị quyết 86", "Nghị định 68/2026", "Nghị định 141/2026", "Nghị định 253/2026"],
+  "via": {}
 }

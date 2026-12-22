@@ -12,3 +12,4 @@ const rows = await Promise.all(watch.map(async (s) => {
   return `${s.id}\n  reader: ${reader}\n  direct: ${direct}`;
 }));
 console.log(rows.join("\n"));
+process.exit(0); // a socket a slow site keeps open must not hold the job
