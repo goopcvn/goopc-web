@@ -33,6 +33,10 @@ At most 3 pages change a day. One rule may update every page that cites it in on
 - `pnpm review` shows every post, published or not, on this machine.
 - A post goes live only with an `approved` date in its front matter and a `publish` date that has come. Only the owner's own answer fills in `approved`.
 
+## Visitors
+
+Google Analytics 4 (`ga4` in `config/site.json`, sets cookies, ads off) and Cloudflare Web Analytics (`analytics`, no cookies). Setting `ga4` to null removes the tag and turns the privacy page back to "no cookies".
+
 ## Money
 
 `state/spend.json` is the ledger. A call that would take the month past $9.50 is refused; the API workspace has its own limit of $10. Never run `pnpm job:support` many times at once near the cap.

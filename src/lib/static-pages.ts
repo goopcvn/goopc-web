@@ -8,9 +8,13 @@ export function staticPages(config: SiteConfig): Page[] {
   const contact = config.email
     ? `Gửi email tới [${config.email}](mailto:${config.email}).`
     : `Mở một mục mới ở [trang Issues của GoOPC](${config.repo}/issues). Trang này công khai, ai cũng đọc được, nên đừng ghi thông tin riêng.`;
-  const analytics = config.analytics
-    ? "GoOPC dùng Cloudflare Web Analytics để đếm lượt xem. Công cụ này không đặt cookie và không theo dõi bạn qua các trang web khác."
-    : "Hiện GoOPC chưa bật công cụ đếm lượt xem. Khi bật, chúng tôi dùng Cloudflare Web Analytics, công cụ không đặt cookie.";
+  const analytics = [
+    config.ga4 && `GoOPC dùng Google Analytics 4 để biết có bao nhiêu người đọc, họ đọc trang nào và đến từ đâu. Công cụ này đặt cookie trên trình duyệt của bạn (tên bắt đầu bằng \`_ga\`, lưu tối đa 2 năm). Google nhận địa chỉ trang bạn xem, trang dẫn bạn tới đây, loại thiết bị, trình duyệt và vị trí gần đúng suy ra từ địa chỉ IP. Chúng tôi đã tắt các tính năng quảng cáo của Google Analytics và không dùng dữ liệu này để nhận ra bạn là ai.
+
+Không muốn được đếm, bạn có thể chặn hoặc xóa cookie trong trình duyệt, hoặc cài [tiện ích từ chối Google Analytics](https://tools.google.com/dlpage/gaoptout). Trang vẫn đọc được bình thường. Xem thêm [cách Google dùng dữ liệu](https://policies.google.com/technologies/partner-sites?hl=vi).`,
+    config.analytics && `Chúng tôi ${config.ga4 ? "cũng " : ""}dùng Cloudflare Web Analytics để đếm lượt xem. Công cụ này không đặt cookie và không theo dõi bạn qua các trang web khác.`,
+  ].filter(Boolean).join("\n\n") || "Hiện GoOPC chưa bật công cụ đếm lượt xem.";
+  const cookies = Boolean(config.ga4);
   const operator = config.operator ? `\n\n${operatorLine(config.operator)}` : "";
   const page = (slug: string, meta: Omit<Page, "slug" | "updated">): Page => ({ slug, updated: WRITTEN, ...meta });
 
@@ -65,13 +69,13 @@ Các bước trên giảm lỗi chứ không loại hết được lỗi. AI có
 ${contact}`,
     }),
     page("quyen-rieng-tu", {
-      title: "Quyền riêng tư trên GoOPC: không dùng cookie",
+      title: cookies ? "Quyền riêng tư trên GoOPC: cookie và dữ liệu" : "Quyền riêng tư trên GoOPC: không dùng cookie",
       h1: "Quyền riêng tư",
-      description: "GoOPC không đặt cookie, không có tài khoản, biểu mẫu hay quảng cáo. Trang nói rõ dữ liệu nào được xử lý khi bạn đọc và cách liên hệ với chúng tôi.",
+      description: "GoOPC " + (cookies ? "chỉ dùng cookie để đếm lượt xem" : "không đặt cookie") + ", không có tài khoản, biểu mẫu hay quảng cáo. Trang nói rõ dữ liệu nào được xử lý khi bạn đọc và cách liên hệ với chúng tôi.",
       related: ["/gioi-thieu", "/cach-lam-viec"],
-      body: `GoOPC không đặt cookie, không có tài khoản, không có biểu mẫu, bình luận hay quảng cáo. Chúng tôi không yêu cầu bạn cung cấp thông tin cá nhân.
+      body: `GoOPC ${cookies ? "chỉ dùng cookie để đếm lượt xem" : "không đặt cookie"}, không có tài khoản, không có biểu mẫu, bình luận hay quảng cáo. Chúng tôi không yêu cầu bạn cung cấp thông tin cá nhân.
 
-## Đếm lượt xem
+## Đếm lượt xem${cookies ? " và cookie" : ""}
 
 ${analytics}
 
@@ -85,7 +89,7 @@ Chúng tôi nhận địa chỉ email, tên và nội dung bạn gửi, chỉ đ
 
 ## Dữ liệu ở nước ngoài
 
-Cloudflare và dịch vụ thư điện tử có thể xử lý những dữ liệu trên ở máy chủ ngoài Việt Nam.
+${cookies ? "Google, " : ""}Cloudflare và dịch vụ thư điện tử có thể xử lý những dữ liệu trên ở máy chủ ngoài Việt Nam.
 
 ## Quyền của bạn
 

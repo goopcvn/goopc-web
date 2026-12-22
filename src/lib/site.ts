@@ -9,7 +9,7 @@ import { staticPages } from "./static-pages";
 export interface Operator { name: string; responsible: string; address: string; phone: string }
 export const operatorLine = (o: Operator) =>
   `Đơn vị quản lý trang: ${o.name}. Người chịu trách nhiệm quản lý nội dung: ${o.responsible}. Địa chỉ: ${o.address}. Điện thoại: ${o.phone}.`;
-export interface SiteConfig { url: string; name: string; indexable: boolean; email: string | null; repo: string; analytics?: string | null; operator?: Operator | null }
+export interface SiteConfig { url: string; name: string; indexable: boolean; email: string | null; repo: string; analytics?: string | null; /** GA4 measurement ID. It sets cookies: the privacy page follows this value. */ ga4?: string | null; operator?: Operator | null }
 export interface Change { date: string; title: string; detail: string; paths: string[]; source_url?: string | null }
 export type Entry = Fact & { timeline: NonNullable<Fact["timeline"]> };
 
