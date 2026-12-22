@@ -32,4 +32,4 @@ Không được hoạt động dưới danh nghĩa hộ kinh doanh mà không đ
 
 ## Thuế
 
-Đăng ký hay không ảnh hưởng đến cách tính thuế. Xem [thuế freelancer](/thue-freelancer).
+Ngưỡng thuế không phải là ngưỡng đăng ký. Hai câu hỏi này phải trả lời riêng. Với thu nhập kinh doanh, doanh thu năm không quá 1 tỷ đồng thì không chịu thuế giá trị gia tăng và không phải nộp thuế thu nhập cá nhân,[[thue-nguong-1-ty]] nhưng vẫn phải thông báo doanh thu cho cơ quan thuế chậm nhất ngày 31 tháng 01 của năm sau.[[thue-thong-bao-doanh-thu]] Khoản được tính là tiền công thì có thể bị khấu trừ 10% khi mỗi lần trả từ 5 triệu đồng trở lên.[[thue-tncn-khau-tru-10]] Xem [thuế freelancer](/thue-freelancer).

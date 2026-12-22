@@ -2,10 +2,11 @@
  "id": "thue-uu-dai-ke-khai",
  "claim": "Theo Luật 33/2026/QH16, ưu đãi thuế áp dụng cho doanh nghiệp làm kế toán, hóa đơn và nộp thuế kê khai",
  "value": "Kê khai",
- "status": "info",
+ "status": "passed",
  "source_url": "https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-so-33-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261220102718305.htm",
  "source_title": "Bộ Tài chính giới thiệu Luật số 33/2026/QH16",
  "quote": "ưu đãi thuế áp dụng đối với doanh nghiệp thực hiện chế độ kế toán, hóa đơn, chứng từ và nộp thuế theo phương pháp kê khai",
  "published": "2026-12-20",
- "checked": "2026-12-22"
+ "checked": "2026-12-22",
+ "effective": "2027-01-01"
 }

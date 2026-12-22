@@ -1,5 +1,6 @@
 // The one way the jobs call Claude: off switch and budget first, JSON by schema, no tools, the cost recorded after.
 import Anthropic from "@anthropic-ai/sdk";
+import { transformJSONSchema } from "@anthropic-ai/sdk/lib/transform-json-schema";
 import { z } from "zod";
 import { assertAffordable, costOf, type Model, PRICES, record } from "./budget";
 import { type Ctx, isOn } from "./ctx";
@@ -20,8 +21,9 @@ export async function ask<T>(ctx: Ctx, a: Ask<T>): Promise<T> {
   const p = PRICES[a.model];
   // Two characters a token is on the safe side for Vietnamese.
   assertAffordable(ctx, (((system.length + content.length) / 2) * p.cacheWrite + a.maxTokens * p.out) / 1e6);
-  const json = z.toJSONSchema(a.schema) as Record<string, unknown>;
-  delete json.$schema;
+  // The API takes only part of JSON Schema (no number limits, for one); zod checks the rest below.
+  const { $schema: _, ...full } = z.toJSONSchema(a.schema) as Record<string, unknown>;
+  const json = transformJSONSchema(full as Parameters<typeof transformJSONSchema>[0]) as Record<string, unknown>;
   const client = ctx.ai ?? (ctx.ai = new Anthropic({ apiKey: ctx.env.ANTHROPIC_API_KEY, timeout: 300_000 }));
   const r = await client.messages.create({
     model: a.model, max_tokens: a.maxTokens, system, messages: [{ role: "user", content }],

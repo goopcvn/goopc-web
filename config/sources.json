@@ -84,6 +84,12 @@
   "role": "fact"
  },
  {
+  "id": "baochinhphu-vn-21cfa994",
+  "url": "https://baochinhphu.vn/chu-ho-kinh-doanh-co-duoc-mien-thue-3-nam-khi-lap-doanh-nghiep-moi-102261104092445328.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
   "id": "baochinhphu-vn-4ae10d01",
   "url": "https://baochinhphu.vn/chien-luoc-quoc-gia-ve-khoi-nghiep-sang-tao-102260407111245679.htm",
   "type": "official",
@@ -172,6 +178,12 @@
   "url": "https://chinhphu.vn/du-thao-vbqppl",
   "type": "official",
   "role": "watch"
+ },
+ {
+  "id": "chinhsachonline-chinhphu-vn-48bb546c",
+  "url": "https://chinhsachonline.chinhphu.vn/3-yeu-to-nhan-dien-hop-dong-lao-dong-81699.htm",
+  "type": "post",
+  "role": "post"
  },
  {
   "id": "congbao",
@@ -682,6 +694,12 @@
   "url": "https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-so-33-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261220102718305.htm",
   "type": "official",
   "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-f790c088",
+  "url": "https://xaydungchinhsach.chinhphu.vn/cac-hanh-vi-bi-nghiem-cam-trong-quan-ly-su-dung-nha-chung-cu-119261218163634684.htm",
+  "type": "post",
+  "role": "post"
  },
  {
   "id": "xaydungchinhsach-moi",

@@ -25,7 +25,7 @@ Khác biệt cần nhìn trước là nợ. Hộ kinh doanh chịu trách nhiệ
 
 ## Thuế
 
-Nên xem phần thuế trước khi chọn: [thuế doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
+Hộ kinh doanh có doanh thu năm không quá 1 tỷ đồng không chịu thuế giá trị gia tăng và không phải nộp thuế thu nhập cá nhân.[[thue-nguong-1-ty]] Phía công ty, tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế thu nhập doanh nghiệp,[[thue-tndn-mien-1-ty]] trừ công ty con hoặc công ty liên kết với doanh nghiệp không đủ điều kiện.[[thue-tndn-mien-1-ty-ngoai-le]] Doanh nghiệp nhỏ và vừa đăng ký lần đầu còn có diện miễn 3 năm, kèm điều kiện.[[thue-tndn-3-nam]] Mức thuế khi vượt ngưỡng ở trang [thuế doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
 
 ## Sắp tới
 

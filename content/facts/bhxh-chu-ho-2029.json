@@ -2,10 +2,11 @@
  "id": "bhxh-chu-ho-2029",
  "claim": "Từ 01/07/2029, các chủ hộ đăng ký kinh doanh còn lại thuộc diện bắt buộc (theo công văn BHXH Việt Nam)",
  "value": "01/07/2029",
- "status": "in_force",
+ "status": "passed",
  "source_url": "https://baochinhphu.vn/lam-ro-quy-dinh-dong-bhxh-bat-buoc-doi-voi-chu-ho-kinh-doanh-102261201102617692.htm",
  "source_title": "Đóng BHXH bắt buộc với chủ hộ kinh doanh (BHXH Việt Nam trả lời)",
  "quote": "Từ ngày 1/7/2029, chủ hộ kinh doanh của hộ kinh doanh có đăng ký kinh doanh (còn lại) thuộc đối tượng tham gia BHXH bắt buộc.",
  "published": "2026-12-01",
- "checked": "2026-12-22"
+ "checked": "2026-12-22",
+ "effective": "2029-07-01"
 }
