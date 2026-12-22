@@ -178,6 +178,8 @@ describe("daily", () => {
   });
   it("a dry run takes a file as the source, runs the gates and publishes nothing", async () => {
     const w = await changedWorld(law);
+    // The day's allowance is used up, which doesn't matter to a run that publishes nothing.
+    w.write("state/changes.json", [{ date: "2026-12-23", title: "x", detail: "x", paths: ["/a", "/b", "/c"] }]);
     const r = await daily(w.ctx, { dryRun: true, replace: { law: changedLaw } });
     expect(r.changed).toEqual(["/thue"]);
     expect(w.calls).toEqual(["sort", "propose", "support"]);

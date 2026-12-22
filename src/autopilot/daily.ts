@@ -129,7 +129,7 @@ async function propose(ctx: Ctx, item: Item): Promise<Proposal | null> {
 type Outcome = { done: true; pages: string[] } | { done: false; problems: string[] } | { done: false; defer: true } | null;
 
 /** One proposal through gates 1 to 6. Writes the files only when all pass. */
-export async function applyProposal(ctx: Ctx, source: Source, text: string, p: Proposal, files: Writer): Promise<Outcome> {
+export async function applyProposal(ctx: Ctx, source: Source, text: string, p: Proposal, files: Writer, dryRun = false): Promise<Outcome> {
   const facts = loadFacts(ctx.root);
   const docs = loadDocs(ctx);
   const problems: string[] = [];
@@ -168,7 +168,7 @@ export async function applyProposal(ctx: Ctx, source: Source, text: string, p: P
   // Gate 6. A rule that more pages rest on than a day allows can never fit: say so instead of waiting for good.
   const touched = new Set(affected.map((d) => d.address));
   if (touched.size > LIMITS.pagesADay) return { done: false, problems: [`one change touches ${touched.size} pages, the limit is ${LIMITS.pagesADay} a day: ${[...touched].join(", ")}`] };
-  if (new Set([...changedToday(ctx), ...affected.map((d) => d.address)]).size > LIMITS.pagesADay) return { done: false, defer: true };
+  if (new Set([...(dryRun ? [] : changedToday(ctx)), ...touched]).size > LIMITS.pagesADay) return { done: false, defer: true };
 
   // Gate 5.
   const asQuote = (f: Fact) => ({ id: f.id, source: f.source_title, quote: f.quote, effective: f.effective });
@@ -254,7 +254,7 @@ export async function daily(ctx: Ctx, o: Options = {}): Promise<Report> {
   for (const item of items.slice(0, ITEMS_A_DAY)) {
     try {
       const p = await propose(ctx, item);
-      const out = p && (await applyProposal(ctx, item.source, pageText(item.html), p, files));
+      const out = p && (await applyProposal(ctx, item.source, pageText(item.html), p, files, o.dryRun));
       if (!p || !out) { settle(item); if (!o.dryRun) unblock(ctx, item.source.id); continue; }
       if ("defer" in out) { report.notes.push(`${item.source.url}: waits, ${LIMITS.pagesADay} pages a day`); continue; }
       if (!out.done) { reject(item, out.problems.join("; ")); continue; }
