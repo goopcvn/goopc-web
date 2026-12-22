@@ -46,7 +46,7 @@ Edits: only pages listed. find is copied exactly from that page's body and occur
 Every sentence is then checked against the quotes it cites: who the rule covers, its conditions, limits and dates must be the quote's, never wider. A sentence you touch that is already wider than its quote, or says something no quote says, is narrowed or cut. The same goes for claim and summary. last_refusal, when present, says why your previous try was refused: fix that.
 Never republish or summarise an article: state only the rule or event it reports, in our own words, with its source.
 Text: natural Vietnamese, short, no em dash, no hype, no advice about saving tax, no links to other websites, no HTML. A draft or proposal is always called one.
-heading and summary: for the public change log, a short Vietnamese title of the change and one sentence saying what changed.`;
+heading and summary: for the public change log, a short Vietnamese title and one sentence stating the rule or event as the quotes give it. Never mention an edit to the site, or something a page or source no longer says: no quote can carry that.`;
 
 export interface Options { dryRun?: boolean; replace?: Record<string, string> }
 export interface Report { changed: string[]; blocked: string[]; published: string | null; notes: string[] }
