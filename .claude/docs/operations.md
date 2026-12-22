@@ -35,7 +35,7 @@ At most 3 pages change a day. One rule may update every page that cites it in on
 
 ## Visitors
 
-Google Analytics 4 (`ga4` in `config/site.json`, sets cookies, ads off) and Cloudflare Web Analytics (`analytics`, no cookies). Setting `ga4` to null removes the tag and turns the privacy page back to "no cookies".
+Google Analytics 4 (`ga4` in `config/site.json`, sets cookies, ads off; loads only after a yes in the banner, `src/components/consent.tsx`, so it counts fewer visits than Cloudflare) and Cloudflare Web Analytics (`analytics`, no cookies). Setting `ga4` to null removes the tag and turns the privacy page back to "no cookies".
 
 ## Money
 

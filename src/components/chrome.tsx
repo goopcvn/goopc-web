@@ -53,6 +53,7 @@ export function Footer({ site }: { site: Site }) {
         </div>
         <div className="footer-small">
           {site.config.operator && <p>{operatorLine(site.config.operator)}</p>}
+          {site.config.ga4 && <p><button type="button" data-cookie="open">Lựa chọn cookie</button></p>}
           <p>Dữ liệu lộ trình: <a href="/lo-trinh.json">JSON</a> và <a href="/lo-trinh.xml">RSS</a>, dùng lại tự do kèm liên kết.</p>
         </div>
       </div>
