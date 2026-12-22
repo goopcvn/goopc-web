@@ -25,6 +25,11 @@ async function location(): Promise<string> {
 
 async function read(url: string) {
   const r = await fetch(url, { headers: { "user-agent": UA, accept: "text/html,application/xhtml+xml,application/xml;q=0.9", "accept-language": "vi,en;q=0.8" }, signal: AbortSignal.timeout(TIMEOUT) });
+  if (/application\/pdf/i.test(r.headers.get("content-type") ?? "")) {
+    const file = await r.arrayBuffer();
+    const hash = [...new Uint8Array(await crypto.subtle.digest("SHA-256", file))].map((b) => b.toString(16).padStart(2, "0")).join("");
+    return { status: r.status, finalUrl: r.url, bytes: file.byteLength, sha256: hash, body: "" };
+  }
   const body = await r.text();
   return { status: r.status, finalUrl: r.url, bytes: body.length, body: body.slice(0, LIMIT) };
 }

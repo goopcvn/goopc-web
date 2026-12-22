@@ -1,9 +1,171 @@
 [
  {
+  "id": "abs-gov-au-1b427307",
+  "url": "https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/latest-release",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "acra-gov-sg-1152368d",
+  "url": "https://www.acra.gov.sg/how-to-guides/before-you-start/choosing-a-business-structure",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "acra-gov-sg-4358a94b",
+  "url": "https://acra.gov.sg/how-to-guides/setting-up-a-local-company/appointing-directors-company-secretary-and-other-key-personnel",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "acra-gov-sg-94c17c9f",
+  "url": "https://acra.gov.sg/how-to-guides/foreigners-registering-a-business-in-singapore/requirements-for-local-residency",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "added-gov-ae-8ebc6cc0",
+  "url": "https://www.added.gov.ae/en/live/long-term-residency/abu-dhabi-non-work-visa/for-remote-work-visa",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "adp-com-6601ec98",
+  "url": "https://www.adp.com/resources/articles-and-insights/articles/s/solopreneur.aspx",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "anthropic-com-061ebbbb",
+  "url": "https://www.anthropic.com/research/project-vend-1",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "anthropic-com-ffc229d8",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "arxiv-org-ef33e3e9",
+  "url": "https://arxiv.org/abs/2412.14161",
+  "type": "post",
+  "role": "post"
+ },
+ {
   "id": "baochinhphu-kinh-te",
   "url": "https://baochinhphu.vn/kinh-te.htm",
   "type": "official",
   "role": "watch"
+ },
+ {
+  "id": "baochinhphu-vn-013ba276",
+  "url": "https://baochinhphu.vn/nhieu-thay-doi-ve-thue-doi-voi-ca-nhan-va-ho-kinh-doanh-102260106104740091.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-13fd6f5b",
+  "url": "https://baochinhphu.vn/chinh-sach-thue-voi-ca-nhan-hoat-dong-tiep-thi-lien-ket-102261127151604589.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-1bf557d5",
+  "url": "https://baochinhphu.vn/nang-nguong-doanh-thu-mien-thue-cu-hich-cho-ho-va-ca-nhan-kinh-doanh-102261126111704031.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-205b5d6a",
+  "url": "https://baochinhphu.vn/muc-thue-doi-voi-ho-kinh-doanh-hoat-dong-tiep-thi-lien-ket-102260909085826623.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-4ae10d01",
+  "url": "https://baochinhphu.vn/chien-luoc-quoc-gia-ve-khoi-nghiep-sang-tao-102260407111245679.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-62709ad0",
+  "url": "https://baochinhphu.vn/cuc-thue-luu-y-khi-quyet-toan-va-hoan-thue-tu-dong-102260305191148461.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-62b5092f",
+  "url": "https://baochinhphu.vn/cac-doi-tuong-tham-gia-bhxh-bat-buoc-102261022102258859.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-67126f81",
+  "url": "https://baochinhphu.vn/doanh-nghiep-mot-nguoi-cu-hich-chinh-sach-cho-lan-song-khoi-nghiep-so-102260504125734115.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-8bc02990",
+  "url": "https://baochinhphu.vn/thu-tuong-le-minh-hung-10-nhom-nhiem-vu-giai-phap-trong-tam-chu-yeu-nam-2027-102261017100035114.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-95e741a2",
+  "url": "https://baochinhphu.vn/hop-dong-cong-tac-vien-duoc-xem-la-hop-dong-dich-vu-102247806.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-c864b500",
+  "url": "https://baochinhphu.vn/kinh-doanh-luu-tru-ngan-ngay-tai-nha-o-co-vi-pham-quy-dinh-102261212192904989.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-cc561cc7",
+  "url": "https://baochinhphu.vn/bai-2-muon-co-hang-trieu-doanh-nghiep-mot-nguoi-phai-cai-cach-the-che-102260522113633389.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-cc8aa17d",
+  "url": "https://baochinhphu.vn/giam-30-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-cho-ky-tinh-thue-nam-2026-2027-102260824144212063.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-d1cd6a5e",
+  "url": "https://baochinhphu.vn/de-xuat-sua-luat-doanh-nghiep-voi-5-nhom-chinh-sach-trong-tam-102261120170113797.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-e7386611",
+  "url": "https://baochinhphu.vn/thay-doi-quy-dinh-dong-bhxh-voi-chu-ho-kinh-doanh-se-co-huong-dan-102261118092649609.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-ec3a2724",
+  "url": "https://baochinhphu.vn/lam-ro-quy-dinh-dong-bhxh-bat-buoc-doi-voi-chu-ho-kinh-doanh-102261201102617692.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-fc6559ef",
+  "url": "https://baochinhphu.vn/luong-nuoc-ngoai-chuyen-ve-tai-khoan-viet-nam-co-phai-nop-thue-102261015162615642.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "chinadaily-com-cn-bddd74e0",
+  "url": "https://www.chinadaily.com.cn/a/202605/05/WS69f92b57a310d6866eb46dd9.html",
+  "type": "post",
+  "role": "post"
  },
  {
   "id": "chinhphu-du-thao",
@@ -18,16 +180,286 @@
   "role": "watch"
  },
  {
+  "id": "cr-gov-hk-0186250c",
+  "url": "https://www.cr.gov.hk/en/faq/local-company/directors-secretary.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "cr-gov-hk-6a8f82a7",
+  "url": "https://www.cr.gov.hk/en/services/register-company.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "cr-gov-hk-6ae41137",
+  "url": "https://www.cr.gov.hk/en/faq/local-company/incorporation.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
   "id": "dangkykinhdoanh",
   "url": "https://dangkykinhdoanh.gov.vn/",
   "type": "official",
   "role": "watch"
  },
  {
+  "id": "dangkykinhdoanh-gov-vn-6bd737d4",
+  "url": "https://dangkykinhdoanh.gov.vn/vn/tin-tuc/611/6254/mot-so-luu-y-ve-dia-chi-tru-so-chinh-cua-doanh-nghiep.aspx",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "dangkykinhdoanh-gov-vn-9da970e9",
+  "url": "https://dangkykinhdoanh.gov.vn/vn/tin-tuc/597/6889/hoan-thien-khung-phap-luat-ve-dang-ky-doanh-nghiep--ho-kinh-doanh--to-hop-tac--hop-tac-xa-va-lien-hiep-hop-tac-xa.aspx",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "datafiles-chinhphu-vn-6f36c88e",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/86-nqcp.signed.pdf",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "dropbox-com-4d0e7954",
+  "url": "https://www.dropbox.com/resources/what-is-a-solopreneur",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "dwtc-com-5acf1dfc",
+  "url": "https://dwtc.com/en/free-zone/set-up-your-business/company-types",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "e-resident-gov-ee-04d8eb87",
+  "url": "https://www.e-resident.gov.ee/blog/posts/how-do-e-residents-pay-taxes/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "e-resident-gov-ee-549344ad",
+  "url": "https://www.e-resident.gov.ee/start-a-company/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "e-resident-gov-ee-c80c7bfb",
+  "url": "https://e-resident.gov.ee/start-a-company/digital-nomad-visa/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "e-resident-gov-ee-d028c411",
+  "url": "https://www.e-resident.gov.ee/blog/posts/types-of-companies-in-estonia/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "e-resident-gov-ee-eae5b7cc",
+  "url": "https://www.e-resident.gov.ee/become-an-e-resident/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "emta-ee-658e435a",
+  "url": "https://emta.ee/en/business-client/registration-business/non-residents-e-residents/tax-liabilities-companies",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "emta-ee-a5423e1c",
+  "url": "https://emta.ee/en/private-client/foreigner-non-resident/foreigners/e-residents",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "en-people-cn-fe29176c",
+  "url": "https://en.people.cn/n3/2026/1202/c90000-20525148.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "english-shanghai-gov-cn-7bf82aaf",
+  "url": "https://english.shanghai.gov.cn/en-Latest-TalentsinShanghai/20260701/4a25c602cc384fb686de845c35043f09.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "entreprendre-service-public-gouv-fr-72d388b2",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23844",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "entreprendre-service-public-gouv-fr-c5aa99ca",
+  "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37777",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "freemius-com-e0feb9c9",
+  "url": "https://freemius.com/blog/state-of-micro-saas-2025/",
+  "type": "post",
+  "role": "post"
+ },
+ {
   "id": "gdt",
-  "url": "https://www.gdt.gov.vn/",
+  "url": "https://www.gdt.gov.vn/wps/portal",
   "type": "official",
   "role": "watch"
+ },
+ {
+  "id": "genai-owasp-org-5b2cde24",
+  "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gesetze-im-internet-de-2da38565",
+  "url": "https://www.gesetze-im-internet.de/gmbhg/__5a.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gesetze-im-internet-de-2f1a78b4",
+  "url": "https://www.gesetze-im-internet.de/gmbhg/__5.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gesetze-im-internet-de-5538b222",
+  "url": "https://www.gesetze-im-internet.de/gmbhg/__1.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gesetze-im-internet-de-a1ae47f3",
+  "url": "https://www.gesetze-im-internet.de/gmbhg/__13.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gov-cn-113d112e",
+  "url": "https://www.gov.cn/yaowen/liebiao/202312/content_6923395.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gov-hk-9b95f472",
+  "url": "https://www.gov.hk/en/residents/taxes/taxfiling/taxrates/profitsrates.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gov-uk-1c98c6af",
+  "url": "https://www.gov.uk/government/statistics/business-population-estimates-2025/business-population-estimates-for-the-uk-and-regions-2025-statistical-release",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "gov-uk-5d3ef339",
+  "url": "https://www.gov.uk/running-a-limited-company",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "hkma-gov-hk-880a1e99",
+  "url": "https://www.hkma.gov.hk/eng/smart-consumers/account-opening/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "hostinger-com-fb8ad253",
+  "url": "https://www.hostinger.com/tutorials/what-is-micro-saas",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "investindia-gov-in-9d7bd939",
+  "url": "https://www.investindia.gov.in/team-india-blogs/back-growth-union-budget-2021-2022-announcement-retail-and-e-commerce",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "ird-gov-hk-97ee5436",
+  "url": "https://www.ird.gov.hk/eng/tax/bus_pft.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "ird-gov-hk-ba3dbf50",
+  "url": "https://www.ird.gov.hk/eng/faq/2tr.htm",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "irs-gov-848b81a0",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "irs-gov-88329b92",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "irs-gov-f31713f9",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "irs-gov-f9df6cac",
+  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "jafza-ae-b2e83d14",
+  "url": "https://www.jafza.ae/resource-centre/guides/how-to-set-up-an-fze-company/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "metr-org-ea3e8f6c",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "mitsloan-mit-edu-564a2711",
+  "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-generative-ai-can-boost-highly-skilled-workers-productivity",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "moet-gov-ae-80c2d072",
+  "url": "https://www.moet.gov.ae/en/-/%D9%87%D9%84-%D9%8A%D8%AC%D9%88%D8%B2-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D8%A7%D9%84%D8%AA%D9%85%D9%84%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%B0%D8%A7%D8%AA-%D8%A7%D9%84",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "moj-go-jp-09a7362e",
+  "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html?lang=en",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "mom-gov-sg-a163d17e",
+  "url": "https://www.mom.gov.sg/passes-and-permits/entrepass",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "mst-gov-vn-49234fae",
+  "url": "https://mst.gov.vn/khoi-nghiep-sang-tao-toan-dan-dong-luc-tang-truong-moi-197251213223558068.htm",
+  "type": "official",
+  "role": "fact"
  },
  {
   "id": "mst-tin-tuc",
@@ -36,14 +468,98 @@
   "role": "watch"
  },
  {
-  "id": "vanban-chinhphu",
-  "url": "https://vanban.chinhphu.vn/he-thong-van-ban?mode=0",
-  "type": "official",
-  "role": "watch"
+  "id": "nber-org-92735c50",
+  "url": "https://www.nber.org/papers/w31161",
+  "type": "post",
+  "role": "post"
  },
  {
-  "id": "vbpl",
-  "url": "https://vbpl.vn/",
+  "id": "penguin-co-uk-4260ecac",
+  "url": "https://www.penguin.co.uk/books/312524/company-of-one-by-jarvis-paul/9780241470466",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "penguinrandomhouse-com-0f69c378",
+  "url": "https://www.penguinrandomhouse.com/books/652764/the-minimalist-entrepreneur-by-sahil-lavingia/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "penguinrandomhouse-com-4ef90922",
+  "url": "https://www.penguinrandomhouse.com/books/624532/the-million-dollar-one-person-business-revised-by-elaine-pofeldt/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "penguinrandomhouse-com-e241b344",
+  "url": "https://www.penguinrandomhouse.com/books/212943/the-100-startup-by-chris-guillebeau/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "policyedge-in-afaec663",
+  "url": "https://www.policyedge.in/p/indias-corporate-sector-dynamics",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "publications-europa-eu-e5d34654",
+  "url": "http://publications.europa.eu/resource/cellar/9d3a9378-f20d-4e03-b097-6f1bd977b417.0006.02/DOC_1",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "quickbooks-intuit-com-6c165476",
+  "url": "https://quickbooks.intuit.com/r/freelancer/whats-difference-self-employed-freelancer-business-owner-solopreneur/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "sba-gov-c187193e",
+  "url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "shopify-com-ad48d450",
+  "url": "https://www.shopify.com/blog/solopreneur",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "simonwillison-net-c11eb705",
+  "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "startupindia-gov-in-d1559782",
+  "url": "https://www.startupindia.gov.in/content/sih/en/international/go-to-market-guide/types-of-businesses.html",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "thaihabooks-com-44aa46aa",
+  "url": "https://thaihabooks.com/products/khoi-nghiep-voi-100-dola",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "tylertringas-com-02fdf6dd",
+  "url": "https://tylertringas.com/1-what-is-micro-saas/",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "u-ae-777e61d2",
+  "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+  "type": "post",
+  "role": "post"
+ },
+ {
+  "id": "vanban-chinhphu",
+  "url": "https://vanban.chinhphu.vn/he-thong-van-ban?mode=0",
   "type": "official",
   "role": "watch"
  },
@@ -54,16 +570,118 @@
   "role": "watch"
  },
  {
-  "id": "vnexpress-kinh-doanh",
-  "url": "https://vnexpress.net/rss/kinh-doanh.rss",
-  "type": "news",
-  "role": "watch"
+  "id": "xaydungchinhsach-chinhphu-vn-075e8cbc",
+  "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-141-2026-nd-cp-quy-dinh-moi-ve-chinh-sach-thue-doi-voi-ho-kinh-doanh-doanh-nghiep-119260430091642895.htm",
+  "type": "official",
+  "role": "fact"
  },
  {
-  "id": "vnexpress-phap-luat",
-  "url": "https://vnexpress.net/rss/phap-luat.rss",
-  "type": "news",
-  "role": "watch"
+  "id": "xaydungchinhsach-chinhphu-vn-0b50875b",
+  "url": "https://xaydungchinhsach.chinhphu.vn/lam-tiep-thi-lien-ket-ban-hang-huong-hoa-hong-tren-san-tmdt-can-khai-thue-nhu-the-nao-119260723160309548.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-14704a9a",
+  "url": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-21d92974",
+  "url": "https://xaydungchinhsach.chinhphu.vn/du-kien-kinh-doanh-phong-tro-doanh-thu-duoi-500-trieu-nam-co-bat-buoc-phai-mo-ho-kinh-doanh-khong-119261112121931927.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-384cc61d",
+  "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-mien-giam-thue-thu-nhap-doanh-nghiep-de-phat-trien-kinh-te-tu-nhan-11926011908115524.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-4792d54b",
+  "url": "https://xaydungchinhsach.chinhphu.vn/thue-suat-thue-thu-nhap-doanh-nghiep-moi-ap-dung-tu-1-10-2025-119250730082233732.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-5b676a2f",
+  "url": "https://xaydungchinhsach.chinhphu.vn/muc-phat-cac-hanh-vi-vi-pham-cua-ho-ca-nhan-kinh-doanh-ve-dang-ky-kinh-doanh-dang-ky-thue-119250411100732129.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-6235b8d9",
+  "url": "https://xaydungchinhsach.chinhphu.vn/ho-kinh-doanh-nen-chuyen-doi-sang-loai-hinh-doanh-nghiep-nao-119250818120838769.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-6b59243e",
+  "url": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-doanh-nghiep-119250617101347488.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-7342fa1d",
+  "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-119250702175708554.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-8b78fe4b",
+  "url": "https://xaydungchinhsach.chinhphu.vn/day-hoc-ngoai-ngu-online-du-kien-doanh-thu-khoang-500-trieu-dong-nam-co-phai-dkkd-de-khai-bao-thue-119260723154355526.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-8e49221a",
+  "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-phat-trien-doanh-nghiep-nho-va-vua-so-28-2026-qh16-119261216162250569.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-be2534d4",
+  "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-khau-tru-thue-thu-nhap-ca-nhan-119260703150410707.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-c14d59af",
+  "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-thue-thu-nhap-ca-nhan-doi-voi-thu-nhap-tu-kinh-doanh-119260327063731539.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-ce96bbc9",
+  "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-d5fe04a1",
+  "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-41-2024-qh15-bao-hiem-xa-hoi-119240723163650489.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-d74f9a33",
+  "url": "https://xaydungchinhsach.chinhphu.vn/huong-dan-chuyen-doi-ho-kinh-doanh-sang-doanh-nghiep-119250818113746859.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-e0349757",
+  "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-141-2026-nd-cp-nang-nguong-doanh-thu-khong-phai-chiu-thue-len-1-ty-dong-119260504154326455.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-f3687443",
+  "url": "https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-so-33-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261220102718305.htm",
+  "type": "official",
+  "role": "fact"
  },
  {
   "id": "xaydungchinhsach-moi",

@@ -1,0 +1,9 @@
+[
+ {
+  "date": "2026-12-22",
+  "title": "GoOPC mở trang",
+  "detail": "Bản đầu tiên: lộ trình, các trang hỏi đáp và blog. Mỗi quy định đều có nguồn và ngày kiểm tra.",
+  "paths": ["/", "/lo-trinh"],
+  "source_url": "https://github.com/goopcvn/goopc-web"
+ }
+]

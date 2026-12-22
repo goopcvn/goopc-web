@@ -1,0 +1,14 @@
+// Static files only: no `main`, so a page view runs no code.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "goopc-web",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    "directory": "out",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true
+  // Added at the domain step, once the zone is on Cloudflare:
+  // "routes": [{ "pattern": "goopc.vn", "custom_domain": true }]
+}

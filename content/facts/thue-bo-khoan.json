@@ -1,0 +1,17 @@
+{
+ "id": "thue-bo-khoan",
+ "claim": "Hộ, cá nhân kinh doanh không còn nộp thuế khoán từ 01/01/2026",
+ "value": "Bỏ thuế khoán",
+ "status": "in_force",
+ "source_url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm",
+ "source_title": "Nghị quyết 198/2025/QH15 về cơ chế đặc biệt phát triển kinh tế tư nhân",
+ "quote": "Hộ kinh doanh, cá nhân kinh doanh không áp dụng phương pháp khoán thuế từ ngày 01 tháng 01 năm 2026.",
+ "published": "2025-06-26",
+ "checked": "2026-12-22",
+ "timeline": {
+  "title": "Bỏ thuế khoán với hộ, cá nhân kinh doanh",
+  "date": "2026-01-01",
+  "date_label": "Từ 01/01/2026",
+  "home": true
+ }
+}

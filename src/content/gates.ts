@@ -52,6 +52,7 @@ export function unsupportedNumbers(text: string, quotes: string[], titles: strin
 }
 
 const HEDGE: Partial<Record<Status, RegExp>> = {
+  passed: /chưa có hiệu lực|mới (?:có hiệu lực|áp dụng)|chưa đến ngày|hiệu lực từ|từ (?:ngày )?\d|từ kỳ tính thuế|sẽ /i,
   draft: /dự thảo|đề xuất|chưa|lấy ý kiến|góp ý|dự kiến/i,
   proposed: /đề xuất|chưa|kiến nghị|nghiên cứu|dự kiến|dự thảo/i,
   ordered: /giao|chưa|nhiệm vụ|thời hạn|hạn /i,

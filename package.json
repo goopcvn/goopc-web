@@ -5,13 +5,21 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "NODE_ENV=production next build",
+    "build": "NODE_ENV=production next build && tsx src/lib/postbuild.ts",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "check:content": "tsx src/content/check.ts",
     "sources": "tsx src/content/sources.ts",
     "serve": "wrangler dev",
-    "ship": "wrangler deploy"
+    "ship": "wrangler deploy",
+    "review": "tsx scripts/review.ts",
+    "job:discover": "tsx src/autopilot/cli.ts discover",
+    "job:daily": "tsx src/autopilot/cli.ts daily",
+    "job:ship": "tsx src/autopilot/cli.ts ship",
+    "job:weekly": "tsx src/autopilot/cli.ts weekly",
+    "job:review": "tsx src/autopilot/cli.ts review",
+    "job:support": "tsx src/autopilot/cli.ts support",
+    "job:issue": "tsx src/autopilot/cli.ts issue"
   },
   "packageManager": "pnpm@10.22.0",
   "engines": {

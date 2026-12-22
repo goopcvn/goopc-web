@@ -2,12 +2,13 @@ import { z } from "zod";
 
 const day = z.iso.date();
 
-/** Solid = in_force, half = ordered, hollow = draft or proposed. "info" is a non-legal fact (a figure, a quote). */
-export const STATUSES = ["in_force", "ordered", "draft", "proposed", "info"] as const;
+/** Solid = in_force, half = passed (adopted, not yet in force) or ordered, hollow = draft or proposed. "info" is a non-legal fact (a figure, a quote). */
+export const STATUSES = ["in_force", "passed", "ordered", "draft", "proposed", "info"] as const;
 export const Status = z.enum(STATUSES);
 export type Status = z.infer<typeof Status>;
 export const STATUS_LABEL: Record<Status, string> = {
   in_force: "Đang có hiệu lực",
+  passed: "Đã ban hành, chưa có hiệu lực",
   ordered: "Đã giao việc",
   draft: "Dự thảo",
   proposed: "Đề xuất",
@@ -26,6 +27,10 @@ export const Fact = z.strictObject({
   quote: z.string().min(15),
   published: day,
   checked: day,
+  /** The day a passed law starts to apply. The daily job turns it into in_force on that day. */
+  effective: day.optional(),
+  /** For an official scan with no text a script can read: the quote was checked by eye in this exact file. */
+  pdf_sha256: z.string().regex(/^[0-9a-f]{64}$/).optional(),
   /** Present when the fact is an entry of the timeline on / and /lo-trinh. */
   timeline: z.strictObject({
     title: z.string().min(5).max(90),
@@ -35,7 +40,8 @@ export const Fact = z.strictObject({
     date_label: z.string().min(3),
     home: z.boolean(),
   }).optional(),
-});
+}).refine((f) => f.status !== "passed" || f.effective, "a passed law needs its effective date")
+  .refine((f) => !f.timeline || f.status !== "info", "a timeline entry needs a legal status");
 export type Fact = z.infer<typeof Fact>;
 
 const seo = {
