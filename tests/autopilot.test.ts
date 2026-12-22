@@ -164,6 +164,18 @@ describe("daily", () => {
     untouched(w);
     expect(() => w.read("state/changes.json")).toThrow();
   });
+  it("reports a change that more pages rest on than a day allows", async () => {
+    const w = await changedWorld();
+    for (const n of ["a", "b", "c"]) w.write(`content/pages/thue-${n}.md`, page(`thue-${n}`, "Ngưỡng này áp dụng cho hộ kinh doanh. [[nguong-thue]]"));
+    const r = await daily(w.ctx);
+    expect(r.blocked.join()).toContain("touches 4 pages");
+    expect(w.calls).not.toContain("support");
+    untouched(w);
+    await daily(w.ctx);
+    await daily(w.ctx);
+    // Tried twice, then left to the report: no more AI calls.
+    expect(w.calls).toEqual(["sort", "propose", "sort", "propose"]);
+  });
   it("a dry run takes a file as the source, runs the gates and publishes nothing", async () => {
     const w = await changedWorld(law);
     const r = await daily(w.ctx, { dryRun: true, replace: { law: changedLaw } });

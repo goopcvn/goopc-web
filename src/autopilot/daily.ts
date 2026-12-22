@@ -165,7 +165,9 @@ export async function applyProposal(ctx: Ctx, source: Source, text: string, p: P
   if (!p.summary.trim() || !p.heading.trim()) problems.push("change log: empty");
   if (problems.length) return { done: false, problems };
 
-  // Gate 6.
+  // Gate 6. A rule that more pages rest on than a day allows can never fit: say so instead of waiting for good.
+  const touched = new Set(affected.map((d) => d.address));
+  if (touched.size > LIMITS.pagesADay) return { done: false, problems: [`one change touches ${touched.size} pages, the limit is ${LIMITS.pagesADay} a day: ${[...touched].join(", ")}`] };
   if (new Set([...changedToday(ctx), ...affected.map((d) => d.address)]).size > LIMITS.pagesADay) return { done: false, defer: true };
 
   // Gate 5.
