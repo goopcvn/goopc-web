@@ -1,0 +1,12 @@
+{
+ "page": [
+  { "keys": ["https://goopc.vn/thue"], "clicks": 2, "impressions": 400, "ctr": 0.005, "position": 8.2 },
+  { "keys": ["https://goopc.vn/la-gi"], "clicks": 1, "impressions": 90, "ctr": 0.011, "position": 11 },
+  { "keys": ["https://goopc.vn/dang-ky"], "clicks": 1, "impressions": 80, "ctr": 0.012, "position": 6 },
+  { "keys": ["https://goopc.vn/dau-bang"], "clicks": 50, "impressions": 500, "ctr": 0.1, "position": 2 }
+ ],
+ "pageQuery": [
+  { "keys": ["https://goopc.vn/thue", "hộ kinh doanh bao nhiêu thì đóng thuế"], "clicks": 1, "impressions": 300, "ctr": 0.003, "position": 8 },
+  { "keys": ["https://goopc.vn/la-gi", "ngưỡng doanh thu chịu thuế"], "clicks": 0, "impressions": 40, "ctr": 0, "position": 14 }
+ ]
+}

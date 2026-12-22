@@ -1,0 +1,77 @@
+name: daily
+on:
+  schedule:
+    - cron: "20 0 * * *" # 07:20 in Vietnam
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Run every gate on one altered source, publish nothing
+        type: boolean
+        default: false
+      replace:
+        description: "Dry run only: <source id>=<file in the repo>"
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: goopc-jobs
+  cancel-in-progress: false
+env:
+  GIT_AUTHOR_NAME: GoOPC
+  GIT_COMMITTER_NAME: GoOPC
+  GIT_AUTHOR_EMAIL: ${{ vars.COMMIT_EMAIL }}
+  GIT_COMMITTER_EMAIL: ${{ vars.COMMIT_EMAIL }}
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      issues: write
+    env:
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Find new pages
+        id: discover
+        run: pnpm job:discover
+        env:
+          AUTOPILOT: ${{ vars.AUTOPILOT }}
+          READER_URL: ${{ secrets.READER_URL }}
+          READER_KEY: ${{ secrets.READER_KEY }}
+      - name: Give the reader its new list
+        if: steps.discover.outputs.reader == 'true' && vars.DEPLOY == 'on'
+        run: pnpm exec wrangler deploy -c reader/wrangler.jsonc
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Read, check, write
+        run: pnpm job:daily
+        env:
+          AUTOPILOT: ${{ vars.AUTOPILOT }}
+          DRY_REPLACE: ${{ inputs.replace }}
+          READER_URL: ${{ secrets.READER_URL }}
+          READER_KEY: ${{ secrets.READER_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Commit, deploy, check
+        # Also after a failure, so what was spent and seen is remembered.
+        if: ${{ !cancelled() && !inputs.dry_run }}
+        run: pnpm job:ship
+        env:
+          AUTOPILOT: ${{ vars.AUTOPILOT }}
+          DEPLOY: ${{ vars.DEPLOY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Alert
+        if: failure()
+        run: pnpm job:issue failed
+        env:
+          GH_TOKEN: ${{ github.token }}

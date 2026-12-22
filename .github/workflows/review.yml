@@ -1,0 +1,44 @@
+name: review
+on:
+  schedule:
+    - cron: "40 1 * * *" # acts once, 90 days after state/launch.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: goopc-jobs
+  cancel-in-progress: false
+env:
+  GIT_AUTHOR_NAME: GoOPC
+  GIT_COMMITTER_NAME: GoOPC
+  GIT_AUTHOR_EMAIL: ${{ vars.COMMIT_EMAIL }}
+  GIT_COMMITTER_EMAIL: ${{ vars.COMMIT_EMAIL }}
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Decide
+        run: pnpm job:review
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Remember
+        run: pnpm job:ship
+      - name: Alert
+        if: failure()
+        run: pnpm job:issue failed
+        env:
+          GH_TOKEN: ${{ github.token }}
