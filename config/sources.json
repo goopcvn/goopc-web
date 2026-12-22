@@ -84,6 +84,12 @@
   "role": "fact"
  },
  {
+  "id": "baochinhphu-vn-206cc9e3",
+  "url": "https://baochinhphu.vn/chu-ho-kinh-doanh-gop-von-dn-thanh-lap-co-duoc-mien-thue-102260512103528225.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
   "id": "baochinhphu-vn-21cfa994",
   "url": "https://baochinhphu.vn/chu-ho-kinh-doanh-co-duoc-mien-thue-3-nam-khi-lap-doanh-nghiep-moi-102261104092445328.htm",
   "type": "official",
@@ -96,6 +102,12 @@
   "role": "fact"
  },
  {
+  "id": "baochinhphu-vn-621ccaf9",
+  "url": "https://baochinhphu.vn/uu-dai-thue-mo-duong-cho-ho-kinh-doanh-len-doanh-nghiep-102261015171256045.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
   "id": "baochinhphu-vn-62709ad0",
   "url": "https://baochinhphu.vn/cuc-thue-luu-y-khi-quyet-toan-va-hoan-thue-tu-dong-102260305191148461.htm",
   "type": "official",
@@ -104,6 +116,12 @@
  {
   "id": "baochinhphu-vn-62b5092f",
   "url": "https://baochinhphu.vn/cac-doi-tuong-tham-gia-bhxh-bat-buoc-102261022102258859.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-661eb0d7",
+  "url": "https://baochinhphu.vn/sang-tao-noi-dung-so-doanh-thu-bao-nhieu-phai-nop-thue-102260716165956679.htm",
   "type": "official",
   "role": "fact"
  },
@@ -122,6 +140,18 @@
  {
   "id": "baochinhphu-vn-95e741a2",
   "url": "https://baochinhphu.vn/hop-dong-cong-tac-vien-duoc-xem-la-hop-dong-dich-vu-102247806.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-a6f122b1",
+  "url": "https://baochinhphu.vn/thue-doi-voi-ca-nhan-co-doanh-thu-tu-san-pham-va-dich-vu-phan-mem-102261119164252804.htm",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "baochinhphu-vn-c19c407b",
+  "url": "https://baochinhphu.vn/ho-kinh-doanh-hoat-dong-day-hoc-nop-thue-the-nao-102260318160708697.htm",
   "type": "official",
   "role": "fact"
  },
@@ -192,6 +222,12 @@
   "role": "watch"
  },
  {
+  "id": "congbaocdn-chinhphu-vn-31d83efe",
+  "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/16/469959-1784171413_v1_1784174315_signed.pdf",
+  "type": "official",
+  "role": "fact"
+ },
+ {
   "id": "cr-gov-hk-0186250c",
   "url": "https://www.cr.gov.hk/en/faq/local-company/directors-secretary.htm",
   "type": "post",
@@ -228,8 +264,20 @@
   "role": "fact"
  },
  {
+  "id": "dangkykinhdoanh-gov-vn-e3cc6c5f",
+  "url": "https://dangkykinhdoanh.gov.vn/vn/Pages/Noidunghuongdan.aspx?lhID=3&htID=18",
+  "type": "official",
+  "role": "fact"
+ },
+ {
   "id": "datafiles-chinhphu-vn-6f36c88e",
   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/86-nqcp.signed.pdf",
+  "type": "official",
+  "role": "fact"
+ },
+ {
+  "id": "datafiles-chinhphu-vn-74c6f0d5",
+  "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/320-ndcp.signed.pdf",
   "type": "official",
   "role": "fact"
  },

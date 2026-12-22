@@ -16,13 +16,13 @@ Không phải trường hợp nào cũng phải đăng ký. Theo Nghị định 
 
 ## Cục Thuế trả lời ra sao
 
-Khi trả lời một trường hợp cho thuê phòng trọ, Cục Thuế nói cá nhân tự xác định có đăng ký hộ kinh doanh hay không.[[dk-ca-nhan-tu-xac-dinh]] Đây là trả lời cho một trường hợp cụ thể, không phải quy định riêng cho freelancer. Không đăng ký hộ thì vẫn phải đăng ký thuế với cơ quan thuế.[[dk-ca-nhan-dang-ky-thue]]
+Khi trả lời một trường hợp cho thuê phòng trọ, Cục Thuế nói cá nhân tự xác định có đăng ký hộ kinh doanh hay không.[[dk-ca-nhan-tu-xac-dinh]] Câu trả lời dựa trên Điều 82 Nghị định 168/2025/NĐ-CP.[[thue-phong-tro-can-cu-dieu-82]] Theo chúng tôi, đừng hiểu đó là quyền chọn tùy ý: hãy đối chiếu trường hợp của bạn với điều này trước khi quyết định. Không đăng ký hộ thì vẫn phải đăng ký thuế với cơ quan thuế.[[dk-ca-nhan-dang-ky-thue]]
 
 ## Ba lựa chọn
 
 Lựa chọn đầu chỉ dành cho người không thuộc diện phải đăng ký hộ.
 
-- **Không đăng ký hộ:** nhận việc với tư cách cá nhân, đăng ký thuế.[[dk-ca-nhan-dang-ky-thue]]
+- **Không đăng ký hộ:** vẫn đăng ký thuế.[[dk-ca-nhan-dang-ky-thue]] Nếu không đăng ký kinh doanh và cũng không đăng ký thuế cho hoạt động kinh doanh, thù lao dịch vụ được tính như tiền công.[[thue-thu-lao-khong-dang-ky]]
 - **Đăng ký hộ kinh doanh:** chịu trách nhiệm bằng toàn bộ tài sản.[[dk-ho-mot-ca-nhan]]
 - **Lập công ty:** xem [so sánh hộ kinh doanh và công ty](/ho-kinh-doanh-hay-cong-ty).
 
@@ -32,4 +32,4 @@ Không được hoạt động dưới danh nghĩa hộ kinh doanh mà không đ
 
 ## Thuế
 
-Ngưỡng thuế không phải là ngưỡng đăng ký. Hai câu hỏi này phải trả lời riêng. Với thu nhập kinh doanh, doanh thu năm không quá 1 tỷ đồng thì không chịu thuế giá trị gia tăng và không phải nộp thuế thu nhập cá nhân,[[thue-nguong-1-ty]] nhưng vẫn phải thông báo doanh thu cho cơ quan thuế chậm nhất ngày 31 tháng 01 của năm sau.[[thue-thong-bao-doanh-thu]] Khoản được tính là tiền công thì có thể bị khấu trừ 10% khi mỗi lần trả từ 5 triệu đồng trở lên.[[thue-tncn-khau-tru-10]] Xem [thuế freelancer](/thue-freelancer).
+Đừng lấy ngưỡng thuế làm ngưỡng đăng ký. Hãy xem hai việc này riêng. Với thu nhập kinh doanh, doanh thu năm không quá 1 tỷ đồng thì không chịu thuế giá trị gia tăng và không phải nộp thuế thu nhập cá nhân,[[thue-nguong-1-ty]] nhưng vẫn phải thông báo doanh thu cho cơ quan thuế chậm nhất ngày 31 tháng 01 của năm sau.[[thue-thong-bao-doanh-thu]] Nếu bạn là cá nhân cư trú không ký hợp đồng, hoặc ký hợp đồng lao động dưới 3 tháng,[[thue-tncn-tra-duoi-3-thang]] tiền công, tiền thù lao mỗi lần từ 5 triệu đồng trở lên bị khấu trừ 10%.[[thue-tncn-khau-tru-10]] Có trường hợp được làm cam kết để tạm chưa khấu trừ.[[thue-khau-tru-cam-ket]] Xem [thuế freelancer](/thue-freelancer).

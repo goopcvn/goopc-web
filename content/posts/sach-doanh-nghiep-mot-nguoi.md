@@ -21,6 +21,7 @@ sources:
     title: "The Million-Dollar, One-Person Business, Revised, Penguin Random House"
     kind: book
     quotes:
+      - "By Elaine Pofeldt"
       - "Learn the latest pioneering tactics from real people who are bringing in $1 million a year on their own terms."
       - "Published onJan 19, 2021"
   - id: s3
@@ -45,6 +46,7 @@ sources:
     title: "Khởi nghiệp với 100 đôla, Thái Hà Books"
     kind: book
     quotes:
+      - "Tình trạng: Hết hàng"
       - "Tác giả: Chris Guillebeau | Tủ sách: V-Biz"
       - "Với hai chủ đề chính: tự do và giá trị."
 ---
@@ -53,7 +55,7 @@ Bốn cuốn thường liên quan đến việc kinh doanh một mình là Compa
 
 ## Company of One, Paul Jarvis
 
-Phụ đề là "Why Staying Small is the Next Big Thing for Business". Bản bìa mềm của Penguin phát hành ngày 12/03/2020 [[s1]].
+Phụ đề là "Why Staying Small is the Next Big Thing for Business". Trang của Penguin ghi ngày phát hành 12/03/2020 [[s1]].
 
 Theo nhà xuất bản, ý chính của sách là giữ doanh nghiệp nhỏ và tránh chạy theo tăng trưởng, áp dụng cho doanh nghiệp mọi cỡ. Sách cũng bàn cách tạo dòng tiền đều đặn. Tác giả rời thế giới doanh nghiệp lớn khi nhận ra môi trường áp lực cao không phải là thành công theo nghĩa của anh [[s1]].
 
@@ -63,13 +65,13 @@ Cuốn này đáng tìm nếu câu hỏi của bạn là: có nhất thiết ph�
 
 Bản chỉnh sửa do Penguin Random House giới thiệu, phát hành ngày 19/1/2021. Nội dung là các cách làm lấy từ những người thật đang đạt doanh thu 1 triệu USD mỗi năm theo cách riêng của họ [[s2]].
 
-Lưu ý khi đọc: đây là câu chuyện của những người đã đạt mức đó, được chọn để viết sách. Nó không cho biết bao nhiêu người thử mà không đạt. Con số 1 triệu USD cũng là doanh thu theo cách nói của nhà xuất bản, không phải tiền lãi bạn nên mong đợi [[s2]].
+Lưu ý khi đọc: đây là câu chuyện của những người đã đạt mức đó, được chọn để viết sách. Theo chúng tôi, nên tự hỏi thêm: có bao nhiêu người thử mà không đạt? Con số 1 triệu USD cũng là doanh thu theo cách nói của nhà xuất bản, không phải tiền lãi bạn nên mong đợi [[s2]].
 
 ## The $100 Startup, Chris Guillebeau
 
 Sách phát hành năm 2012. Theo nhà xuất bản, tác giả tìm được 1.500 người đã dựng nên công việc kinh doanh thu từ 50.000 USD trở lên với vốn khiêm tốn, nhiều trường hợp từ 100 USD trở xuống, rồi tập trung vào 50 trường hợp đáng chú ý nhất [[s3]].
 
-Thông điệp được nhấn mạnh là không cần bằng quản trị kinh doanh, kế hoạch kinh doanh hay nhân viên để bắt đầu [[s3]]. Đây là sách nói về cách khởi sự ít vốn, hợp với người đang cân nhắc làm thêm ngoài giờ.
+Thông điệp được nhấn mạnh là không cần bằng quản trị kinh doanh, kế hoạch kinh doanh hay nhân viên để bắt đầu [[s3]]. Theo chúng tôi, nếu bạn đang cân nhắc làm thêm ngoài giờ với ít vốn, đây là cuốn đáng xem.
 
 Bản tiếng Việt: Thái Hà Books đăng sách "Khởi nghiệp với 100 đôla" của Chris Guillebeau, thuộc tủ sách V-Biz, và giới thiệu sách xoay quanh hai chủ đề là tự do và giá trị [[s3]][[s5]]. Lúc chúng tôi xem, trang này ghi hết hàng, nên bạn có thể phải tìm ở hiệu sách hoặc thư viện.
 
@@ -77,7 +79,7 @@ Bản tiếng Việt: Thái Hà Books đăng sách "Khởi nghiệp với 100 đ
 
 Sách phát hành năm 2021. Tác giả viết từ kinh nghiệm xây Gumroad, một nền tảng cho người sáng tạo bán sản phẩm của mình [[s4]].
 
-Hai ý được nhà xuất bản nêu: dựng cộng đồng trước rồi giải quyết vấn đề cho họ, và thu tiền cho một thứ gì đó ngay cả khi chưa làm ra sản phẩm [[s4]]. Cuốn này gần với người làm sản phẩm số hơn là người bán hàng hay làm dịch vụ tại chỗ.
+Hai ý được nhà xuất bản nêu: dựng cộng đồng trước rồi giải quyết vấn đề cho họ, và thu tiền cho một thứ gì đó ngay cả khi chưa làm ra sản phẩm [[s4]]. Theo chúng tôi, người làm sản phẩm số sẽ dễ áp dụng cuốn này hơn.
 
 ## Còn bản tiếng Việt của các cuốn khác?
 
@@ -87,13 +89,13 @@ Chúng tôi chỉ xác nhận được bản tiếng Việt của The $100 Start
 
 Không có câu trả lời chung. Bạn có thể chọn theo câu hỏi đang vướng:
 
-- Muốn làm ít mà bền, không tuyển người: Company of One.
+- Muốn giữ việc kinh doanh nhỏ, không chạy theo tăng trưởng: Company of One [[s1]].
 - Muốn bắt đầu với ít tiền: The $100 Startup [[s3]].
-- Muốn làm sản phẩm số và tìm khách từ một cộng đồng: The Minimalist Entrepreneur.
-- Muốn xem người làm một mình đạt doanh thu lớn bằng cách nào: cuốn của Pofeldt.
+- Muốn dựng cộng đồng trước rồi giải quyết vấn đề cho họ: The Minimalist Entrepreneur [[s4]].
+- Muốn xem người làm một mình đạt doanh thu lớn bằng cách nào: cuốn của Pofeldt [[s2]].
 
-Cả bốn đều viết cho bối cảnh nước ngoài, chủ yếu trước khi các công cụ AI hiện nay phổ biến. Phần về công cụ có thể đã cũ. Phần về chọn khách, định giá và giữ chi phí thấp thì bạn tự đối chiếu với thực tế của mình.
+Theo chúng tôi, khi đọc hãy nhìn năm xuất bản và tự hỏi phần nói về công cụ còn đúng không. Phần về chọn khách, định giá và giữ chi phí thấp thì bạn tự đối chiếu với thực tế của mình.
 
 ## Với người đọc ở Việt Nam
 
-Sách giúp bạn nghĩ về sản phẩm và khách hàng, không trả lời được chuyện đăng ký và thuế ở Việt Nam. Trước khi bắt đầu thu tiền, hãy đọc [doanh nghiệp một người là gì](/doanh-nghiep-mot-nguoi-la-gi), [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi) và [thuế của doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
+Theo chúng tôi, đừng tìm câu trả lời về đăng ký và thuế ở Việt Nam trong bốn cuốn này. Trước khi bắt đầu thu tiền, hãy đọc [doanh nghiệp một người là gì](/doanh-nghiep-mot-nguoi-la-gi), [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi) và [thuế của doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).

@@ -17,6 +17,7 @@ sources:
       - "there is no scope of raising equity funding or offering employee stock options."
       - "if it has revenues of over Rs. 2 crore and paid-up capital of over Rs. 50 lakh, it needs to be converted into a private limited company."
       - "A big improvement over the sole proprietorship firm, given that your liability is limited, the OPC is meant for solo entrepreneurs."
+      - "there must be a nominee director (to enable perpetual existence of the OPC)"
   - id: s2
     url: https://www.investindia.gov.in/team-india-blogs/back-growth-union-budget-2021-2022-announcement-retail-and-e-commerce
     title: "Back to Growth: Union Budget 2021-2022, Invest India"
@@ -30,23 +31,23 @@ sources:
     title: "India's Corporate Sector Dynamics (January 2026), The Policy Edge"
     kind: news
     quotes:
-      - "as of January 31, 2026, India has 20,36,641 active companies, including a growing base of 77,515 One Person Companies (OPCs)."
-      - "with 1,384 new registrations in January"
+      - "The Ministry of Corporate Affairs (MCA) has reported that as of January 31, 2026, India has 20,36,641 active companies, including a growing base of 77,515 One Person Companies (OPCs)."
+      - "Supporting 77,515 active OPCs, with 1,384 new registrations in January specifically enabling solo-entrepreneurship."
 ---
 
-Ấn Độ có một loại hình công ty tên đúng là One Person Company (OPC). Cổng Startup India của chính phủ mô tả: một người sáng lập nắm toàn quyền, và trách nhiệm chỉ giới hạn trong phần vốn góp vào doanh nghiệp.[[s1]] Đây là điểm khác Trung Quốc hay Mỹ, nơi cách gọi "một người" không phải là tên một loại hình riêng như vậy.
+Ấn Độ có một loại hình công ty tên đúng là One Person Company (OPC). Cổng Startup India của chính phủ mô tả: một người sáng lập nắm toàn quyền, và trách nhiệm chỉ giới hạn trong phần vốn góp vào doanh nghiệp.[[s1]]
 
 ## OPC hoạt động ra sao
 
 Theo Startup India, người sáng lập là cổ đông duy nhất và cũng là giám đốc duy nhất.[[s1]] Công ty có thêm một người được chỉ định (nominee), người này không có quyền gì cho đến khi chủ không còn đủ khả năng giao kết hợp đồng.[[s1]]
 
-Người dự phòng giải quyết một câu hỏi mà ai làm một mình cũng nên tự hỏi: nếu tôi nằm viện hoặc không còn, ai tiếp quản. Với công ty một người, câu trả lời phải có sẵn trên giấy.
+Theo chúng tôi, ai làm một mình cũng nên tự hỏi: nếu mình không làm được việc nữa thì ai tiếp quản? Với OPC, công ty phải có sẵn giám đốc được chỉ định để tiếp tục tồn tại.[[s1]]
 
 Cổng này coi OPC là bước tiến lớn so với hộ kinh doanh cá nhân, vì trách nhiệm được giới hạn, và dành cho người khởi nghiệp một mình.[[s1]]
 
 ## Giới hạn lớn nhất: không gọi vốn được
 
-Vì OPC không nhận thêm cổ đông, nó không thể gọi vốn cổ phần và không thể cấp quyền mua cổ phần cho nhân viên.[[s1]] Nếu bạn định mời nhà đầu tư, OPC không phải điểm đến; trang hướng dẫn đặt nó bên cạnh các loại công ty khác cho nhu cầu đó.[[s1]]
+Vì OPC không nhận thêm cổ đông, nó không thể gọi vốn cổ phần và không thể cấp quyền mua cổ phần cho nhân viên.[[s1]] Theo chúng tôi, nếu bạn định mời nhà đầu tư thì đừng chọn OPC.
 
 Đây là sự đánh đổi quen thuộc: đơn giản và toàn quyền, đổi lấy việc khó lớn lên theo cách nhận thêm người góp vốn.
 
@@ -59,7 +60,7 @@ Tuy nhiên, khi giới thiệu ngân sách năm tài khóa 2021-2022, cơ quan x
 - Để OPC lớn lên mà không bị hạn chế về vốn đã góp và doanh thu.[[s2]]
 - Giảm ngưỡng cư trú đối với công dân Ấn Độ lập OPC từ 182 ngày xuống 120 ngày.[[s2]]
 
-Hai trang chính thức vì vậy không khớp nhau về ngưỡng. Bài của Invest India là tóm tắt công bố ngân sách, chưa phải văn bản quy tắc.[[s2]] Trước khi dựa vào con số nào, hãy kiểm tra Companies (Incorporation) Rules bản đang hiện hành của Bộ Doanh nghiệp Ấn Độ, hoặc hỏi người làm nghề tại chỗ.
+Hai trang chính thức vì vậy không khớp nhau về ngưỡng.[[s1]] Bài của Invest India là tóm tắt công bố ngân sách, chưa phải văn bản quy tắc.[[s2]] Trước khi dựa vào con số nào, hãy kiểm tra Companies (Incorporation) Rules bản đang hiện hành của Bộ Doanh nghiệp Ấn Độ, hoặc hỏi người làm nghề tại chỗ.
 
 ## Loại hình này có được dùng không
 
@@ -69,9 +70,9 @@ So với tổng số hơn hai triệu công ty đang hoạt động, OPC chỉ l
 
 ## Nếu bạn là người nước ngoài
 
-Cả thông báo ngân sách lẫn mô tả ở trên đều nói về OPC trong bối cảnh người Ấn Độ: ngưỡng cư trú được nhắc là cho công dân Ấn Độ.[[s2]] Người Việt Nam đừng mặc định mình lập được OPC ở đó. Các trang đọc được cho bài này không nêu đầy đủ điều kiện quốc tịch, nên đây là câu hỏi phải tra trong quy tắc hiện hành trước khi làm bất cứ việc gì.
+Thông báo ngân sách nhắc ngưỡng cư trú cho công dân Ấn Độ lập OPC.[[s2]] Theo chúng tôi, người Việt Nam đừng mặc định mình lập được OPC ở đó, và nên tra điều kiện quốc tịch trong quy tắc hiện hành trước khi làm gì.
 
-Người nước ngoài muốn làm ăn ở Ấn Độ thường phải xem các loại công ty khác và quy định đầu tư nước ngoài. Bài này không đi vào phần đó.
+Người nước ngoài cũng nên hỏi thêm về các loại công ty khác và quy định đầu tư nước ngoài. Bài này không đi vào phần đó.
 
 ## Người ở Việt Nam rút ra được gì
 

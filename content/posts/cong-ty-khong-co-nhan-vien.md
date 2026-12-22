@@ -11,6 +11,7 @@ sources:
     title: "Business population estimates for the UK and regions 2025, GOV.UK"
     kind: official
     quotes:
+      - "estimates numbers of private sector businesses by combining estimated numbers of unregistered businesses"
       - "At the start of 2025: there were estimated to be 5.7 million UK private sector businesses 1.4 million (25%) businesses had employees and 4.3 million (75%) did not employ anyone aside from the owners"
       - "Since 2010: the number of non-employing businesses has increased by 1.014 million (31%)"
       - "3.2 million sole proprietorships (57% of the total), 2.1 million actively trading companies (37%) and 368,000 ordinary partnerships (6%)"
@@ -27,6 +28,7 @@ sources:
     title: "Running a limited company: your responsibilities, GOV.UK"
     kind: official
     quotes:
+      - "As a director of a limited company, you must:"
       - "follow the company’s rules, shown in its articles of association"
       - "keep company records and report certain information"
       - "prepare your annual accounts"
@@ -35,15 +37,15 @@ sources:
       - "You can hire other people to manage some of these things day-to-day (for example, an accountant) but you’re still legally responsible for your company’s records, accounts and performance."
 ---
 
-Rất nhiều. Ở Anh, ước tính đầu năm 2025 có 5,7 triệu doanh nghiệp khu vực tư nhân, trong đó 4,3 triệu (75%) không thuê ai ngoài chủ [[s1]]. Không có nhân viên không có nghĩa là không có việc hành chính: chủ vẫn phải lo sổ sách, báo cáo và thuế.
+Rất nhiều. Ở Anh, ước tính đầu năm 2025 có 5,7 triệu doanh nghiệp khu vực tư nhân, trong đó 4,3 triệu (75%) không thuê ai ngoài chủ [[s1]]. Theo chúng tôi, không có nhân viên chưa chắc là ít việc giấy tờ: ở Anh, giám đốc công ty trách nhiệm hữu hạn vẫn phải giữ hồ sơ, lập báo cáo tài chính và nộp thuế [[s3]].
 
 ## Số liệu của Anh
 
-Số ở trên là ước tính của chính phủ Anh. Từ năm 2010, số doanh nghiệp không có người làm thuê tăng 1.014 triệu, tương đương 31% [[s1]].
+Số ở trên là ước tính của chính phủ Anh. Từ năm 2010, số doanh nghiệp không có người làm thuê tăng 31% [[s1]].
 
 "Doanh nghiệp" ở đây rộng hơn "công ty". Đầu năm 2025 có 3,2 triệu hộ cá thể (sole proprietorship, chiếm 57%), 2,1 triệu công ty đang hoạt động (37%) và 368.000 hợp danh thường (6%) [[s1]]. Vì vậy không thể lấy con số 4,3 triệu làm số công ty một người.
 
-Cũng theo bộ số này, 3,0 triệu doanh nghiệp (54%) hoạt động mà không đăng ký VAT hay PAYE (hệ thống khấu trừ lương), và được xếp vào nhóm chưa đăng ký [[s1]]. Nhóm này được ước tính chứ không đếm trực tiếp từ một sổ đăng ký.
+Cũng theo bộ số này, 3,0 triệu doanh nghiệp (54%) hoạt động mà không đăng ký VAT hay PAYE (hệ thống khấu trừ lương), và được xếp vào nhóm chưa đăng ký [[s1]]. Bộ số này là ước tính, có gộp ước tính về doanh nghiệp chưa đăng ký [[s1]].
 
 ## Số liệu của Úc
 
@@ -55,9 +57,7 @@ Trong năm tài chính 2025-26, số doanh nghiệp không có nhân viên tăng
 
 Hai cơ quan đếm theo cách khác nhau, ở thời điểm khác nhau. Một nước ước tính cả hoạt động chưa đăng ký, nước kia đếm doanh nghiệp đang hoạt động theo định nghĩa riêng. Các con số cho thấy làm không thuê người là chuyện rất phổ biến ở cả hai nơi, chứ không đủ để nói nơi nào "nhiều người làm một mình hơn".
 
-Số của Mỹ cũng thường được nhắc đến, từ thống kê của Cục Điều tra Dân số về doanh nghiệp không có nhân viên. Trang của cơ quan này không cho chương trình tự động của chúng tôi đọc, nên chúng tôi không trích số.
-
-Ngoài ra, "không có nhân viên" không cho biết thu nhập. Trong con số đó có người sống đủ bằng công việc này, có người làm thêm vài giờ mỗi tuần, có người mới đăng ký chưa bán được gì. Các nguồn trên không tách ra.
+Ngoài ra, "không có nhân viên" không cho biết thu nhập. Bao nhiêu người trong đó sống đủ bằng công việc này? Các đoạn chúng tôi trích ở trên không trả lời câu đó.
 
 ## Công ty một người vẫn phải tự làm gì
 
@@ -71,16 +71,16 @@ Lấy công ty trách nhiệm hữu hạn ở Anh làm ví dụ. Giám đốc ph
 
 Bạn có thể thuê kế toán làm giúp việc hằng ngày, nhưng trách nhiệm pháp lý về hồ sơ, sổ sách và kết quả của công ty vẫn thuộc về bạn [[s3]].
 
-Đây là quy định của Anh, không áp dụng cho Việt Nam. Điểm đáng nhớ là cấu trúc: công ty là một thực thể riêng, có nghĩa vụ riêng, dù bên trong chỉ có một người.
+Đây là quy định của Anh, không áp dụng cho Việt Nam. Theo chúng tôi, điểm đáng nhớ là ít người không có nghĩa là danh sách việc tự ngắn đi.
 
 ## Thêm những việc không nằm trong luật
 
-Ngoài giấy tờ, người làm một mình còn là người bán hàng, giao hàng, thu nợ và trả lời khiếu nại. Khi ốm hay nghỉ, việc dừng lại. Phần mềm và thuê ngoài giảm được giờ làm, nhưng không nhận thay trách nhiệm.
+Theo chúng tôi, khi liệt kê việc của mình, hãy tính cả bán hàng, giao hàng, thu nợ và trả lời khiếu nại. Ai làm thay khi bạn ốm hay nghỉ?
 
 Trước khi mở công ty chỉ để "cho chuyên nghiệp", hãy liệt kê việc hằng tháng và hằng năm sẽ phát sinh, ai làm, tốn bao nhiêu. Nếu doanh thu chưa gánh nổi, một hình thức nhẹ hơn có thể hợp hơn.
 
 ## Với người Việt Nam
 
-Câu hỏi tương ứng ở Việt Nam là chọn hộ kinh doanh hay công ty, và nghĩa vụ đi kèm mỗi loại. Quy định khác Anh và Úc, có thể thay đổi, nên đừng suy ra từ số liệu nước ngoài. Xem [hộ kinh doanh hay công ty](/ho-kinh-doanh-hay-cong-ty), [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi) và [thuế của doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
+Câu hỏi tương ứng ở Việt Nam là chọn hộ kinh doanh hay công ty, và nghĩa vụ đi kèm mỗi loại. Đừng suy quy định ở Việt Nam từ số liệu hay quy định của Anh và Úc. Xem [hộ kinh doanh hay công ty](/ho-kinh-doanh-hay-cong-ty), [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi) và [thuế của doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
 
 Nếu bạn đang làm một mình mà chưa đăng ký gì, việc đầu tiên là ghi lại doanh thu và chi phí đều đặn. Dù sau này chọn hình thức nào, bạn cũng cần những con số đó để quyết định.

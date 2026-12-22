@@ -1,20 +1,22 @@
 ---
 title: "Hộ kinh doanh hay công ty khi bạn làm một mình?"
 h1: "Làm một mình: chọn hộ kinh doanh hay công ty?"
-description: "Khác biệt lớn nhất là trách nhiệm với nợ: hộ kinh doanh chịu bằng toàn bộ tài sản, công ty TNHH một thành viên tách tài sản cá nhân."
+description: "Hộ kinh doanh chịu nợ bằng toàn bộ tài sản. Công ty TNHH một thành viên giới hạn trách nhiệm trong phạm vi vốn góp. So sánh trước khi chọn."
 updated: 2026-12-22
 related: ["/dang-ky-doanh-nghiep-mot-nguoi", "/ho-kinh-doanh-len-doanh-nghiep", "/thue-doanh-nghiep-mot-nguoi"]
 ---
 
-Khác biệt cần nhìn trước là nợ. Hộ kinh doanh chịu trách nhiệm bằng toàn bộ tài sản.[[dk-ho-mot-ca-nhan]] Công ty TNHH một thành viên tách tài sản cá nhân với tài sản công ty, theo bảng so sánh của Cục Thuế.[[dk-tnhh-tach-tai-san]] Công việc khó phát sinh nợ thì hộ kinh doanh có thể đủ. Có thể phải nợ lớn thì nên cân nhắc công ty.
+Khác biệt cần nhìn trước là nợ. Hộ kinh doanh chịu trách nhiệm bằng toàn bộ tài sản.[[dk-ho-mot-ca-nhan]] Với công ty TNHH một thành viên, bảng so sánh của Cục Thuế ghi trách nhiệm giới hạn trong phạm vi vốn góp.[[thue-tnhh-mot-thanh-vien-von-gop]] Công việc khó phát sinh nợ thì hộ kinh doanh có thể đủ. Có thể phải nợ lớn thì nên cân nhắc công ty.
 
 ## So sánh ba lựa chọn cho một người
 
 | Hình thức | Trách nhiệm tài sản | Điều cần biết |
 |---|---|---|
 | Hộ kinh doanh | Toàn bộ tài sản.[[dk-ho-mot-ca-nhan]] | Mỗi người chỉ một hộ trên toàn quốc.[[dk-ho-mot-ho]] |
-| Công ty TNHH một thành viên | Tách tài sản cá nhân với tài sản công ty.[[dk-tnhh-tach-tai-san]] | Hợp với hộ một chủ muốn mở rộng mà vẫn giữ toàn quyền.[[cd-tnhh-phu-hop]] |
+| Công ty TNHH một thành viên | Giới hạn trong phạm vi vốn góp.[[thue-tnhh-mot-thanh-vien-von-gop]] | Chủ sở hữu là một cá nhân hoặc một tổ chức.[[thue-tnhh-mot-thanh-vien-von-gop]] |
 | Doanh nghiệp tư nhân | Vô hạn.[[dk-dntn-vo-han]] | Chủ không được đồng thời là chủ hộ kinh doanh.[[dk-dntn-khong-dong-thoi]] |
+
+Trước khi ký bảo lãnh cá nhân cho một khoản vay của công ty, hãy đọc kỹ mình cam kết trả những gì.
 
 ## Câu hỏi để tự quyết
 
@@ -25,8 +27,8 @@ Khác biệt cần nhìn trước là nợ. Hộ kinh doanh chịu trách nhiệ
 
 ## Thuế
 
-Hộ kinh doanh có doanh thu năm không quá 1 tỷ đồng không chịu thuế giá trị gia tăng và không phải nộp thuế thu nhập cá nhân.[[thue-nguong-1-ty]] Phía công ty, tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế thu nhập doanh nghiệp,[[thue-tndn-mien-1-ty]] trừ công ty con hoặc công ty liên kết với doanh nghiệp không đủ điều kiện.[[thue-tndn-mien-1-ty-ngoai-le]] Doanh nghiệp nhỏ và vừa đăng ký lần đầu còn có diện miễn 3 năm, kèm điều kiện.[[thue-tndn-3-nam]] Mức thuế khi vượt ngưỡng ở trang [thuế doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
+Hộ kinh doanh có doanh thu năm từ 1 tỷ đồng trở xuống không phải nộp thuế giá trị gia tăng và thuế thu nhập cá nhân.[[thue-nguong-1-ty-ho]] Phía công ty, tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế thu nhập doanh nghiệp,[[thue-tndn-mien-1-ty]] trừ công ty con hoặc công ty liên kết với doanh nghiệp không đủ điều kiện.[[thue-tndn-mien-1-ty-ngoai-le]] Công ty thành lập từ hộ có diện miễn 2 năm, kèm điều kiện.[[thue-tndn-tu-ho-2-nam]][[thue-tndn-tu-ho-12-thang]] Diện miễn 3 năm dành cho doanh nghiệp nhỏ và vừa đăng ký lần đầu.[[thue-tndn-3-nam]] Đừng mặc định chuyển đổi từ hộ được 3 năm. Mức thuế khi vượt ngưỡng ở trang [thuế doanh nghiệp một người](/thue-doanh-nghiep-mot-nguoi).
 
 ## Sắp tới
 
-Luật Phát triển doanh nghiệp nhỏ và vừa số 28/2026/QH16 có hiệu lực từ ngày 01/7/2027.[[ldn-luat-dnnvv-thong-qua]] Luật dành một số hỗ trợ cho hộ chuyển lên doanh nghiệp, trong đó có chi phí dịch vụ kế toán 36 tháng đầu.[[cd-luat-28-ke-toan-36-thang]] Nếu đang định chuyển, nên đọc [điều kiện và thủ tục](/ho-kinh-doanh-len-doanh-nghiep) để chọn thời điểm.
+Luật Phát triển doanh nghiệp nhỏ và vừa số 28/2026/QH16 có hiệu lực từ ngày 01/7/2027.[[ldn-luat-dnnvv-thong-qua]] Từ ngày 01/7/2027, doanh nghiệp nhỏ và vừa chuyển đổi từ hộ kinh doanh có chính sách đặc thù,[[thue-luat-28-ho-chuyen-doi]] trong đó có hỗ trợ chi phí dịch vụ kế toán 36 tháng đầu.[[cd-luat-28-ke-toan-36-thang]] Nếu đang định chuyển, nên đọc [điều kiện và thủ tục](/ho-kinh-doanh-len-doanh-nghiep) để chọn thời điểm.

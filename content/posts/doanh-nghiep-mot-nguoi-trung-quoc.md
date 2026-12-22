@@ -21,9 +21,13 @@ sources:
     quotes:
       - "The number of such communities in operation across China surged from around 90 in March this year to more than 800 by the end of August, spanning 28 provincial-level regions and 94 cities, according to industry data."
       - "More than 20 provincial-level regions have begun developing OPC ecosystems, with local initiatives including computing-power subsidies"
-      - "found that 52.4 percent of respondents were still at the market validation stage."
       - "spending on computing power for AI tools has overtaken labor and server costs to become their largest fixed expense, according to a 2026 report on OPCs."
       - "this meant hiring at least two additional people and paying social insurance contributions for them before submitting an application."
+      - "one-person company (OPC) model, in which an individual entrepreneur uses AI and other digital tools to take on work traditionally handled by a team."
+      - "which bring individual entrepreneurs together and connect them with resources and business opportunities."
+      - "A survey of more than 1,500 entrepreneurs conducted by an OPC community in Hangzhou and released in April found that 52.4 percent of respondents were still at the market validation stage."
+      - "One entrepreneur interviewed by Xinhua said that the local communications administration required his company to provide proof"
+      - "when applying for a value-added telecommunications business operating license for commercial internet information services."
   - id: s3
     url: https://www.chinadaily.com.cn/a/202605/05/WS69f92b57a310d6866eb46dd9.html
     title: "'One-person companies' taking economy by storm (China Daily)"
@@ -32,7 +36,9 @@ sources:
       - "As of mid-2025, China had more than 16 million one-person limited liability companies, said a report by the Zhongguancun Talent Association."
       - "We will allocate no less than 100 million yuan ($14.65 million) annually to support OPCs"
       - "Shangcheng will provide more than 20,000 square meters of low-cost office space near key hubs, with subsidized workstations available for up to three years."
-      - "leaving OPCs with limited access to tailored credit evaluation and financing channels."
+      - "The eastern tech hub recently moved to formalize the model, with Shangcheng district unveiling"
+      - "Hangzhou, Zhejiang province, is positioning itself at the forefront of the trend."
+      - "The country's financial and regulatory systems are still geared toward traditional enterprises, leaving OPCs with limited access to tailored credit evaluation and financing channels."
   - id: s4
     url: https://english.shanghai.gov.cn/en-Latest-TalentsinShanghai/20260701/4a25c602cc384fb686de845c35043f09.html
     title: "Yangpu unveils 1-year support package for OPC startups (chính quyền Thượng Hải)"
@@ -44,7 +50,7 @@ sources:
       - "OPC startups located in designated communities are offered free workspace in the first year, with waived property management fees."
 ---
 
-Ở Trung Quốc, "OPC" đang được dùng để gọi doanh nghiệp do một người sáng lập dùng AI thay cho cả một đội. Theo số liệu trong ngành được Tân Hoa xã dẫn lại, số cộng đồng OPC tăng từ khoảng 90 hồi tháng 3 lên hơn 800 vào cuối tháng 8 năm 2026.[[s2]] Cùng lúc, nhiều địa phương đưa ra gói hỗ trợ, còn luật công ty vẫn là luật chung, không phải luật riêng cho AI.[[s1]]
+Ở Trung Quốc, "OPC" đang được dùng để gọi doanh nghiệp do một người sáng lập dùng AI thay cho cả một đội.[[s2]] Theo số liệu trong ngành được Tân Hoa xã dẫn lại, số cộng đồng OPC tăng từ khoảng 90 hồi tháng 3 lên hơn 800 vào cuối tháng 8 năm 2026.[[s2]] Cùng lúc, nhiều địa phương đưa ra gói hỗ trợ.[[s2]] Theo chúng tôi, đừng nhầm các gói đó với một loại hình pháp lý riêng.
 
 ## Chữ OPC ở đây chỉ cái gì
 
@@ -56,7 +62,7 @@ Vì vậy cần cẩn thận với con số lớn. Một báo cáo của Hiệp 
 
 ## Luật cho một người lập công ty
 
-Luật Công ty bản sửa đổi của Trung Quốc có hiệu lực từ ngày 01/07/2024.[[s1]] Luật cho phép công ty trách nhiệm hữu hạn được góp vốn lập bởi từ một cổ đông trở lên.[[s1]] Tức là một người đứng ra lập công ty là được.
+Luật Công ty bản sửa đổi của Trung Quốc có hiệu lực từ ngày 01/07/2024.[[s1]] Luật cho phép công ty trách nhiệm hữu hạn được góp vốn lập bởi từ một đến năm mươi cổ đông.[[s1]] Tức là một người đứng ra lập công ty là được.
 
 Đổi lại, công ty chỉ có một cổ đông chịu một quy định chặt hơn về trách nhiệm. Nếu cổ đông không chứng minh được tài sản công ty tách bạch với tài sản riêng của mình, họ phải liên đới chịu nợ của công ty.[[s1]] Gánh chứng minh nằm ở phía người chủ, không phải ở chủ nợ.[[s1]]
 
@@ -78,7 +84,7 @@ Vài ví dụ cụ thể:
 
 ## Vì sao phong trào lên nhanh
 
-Các nguồn cho thấy ba lý do đi cùng nhau. Công cụ AI làm được nhiều việc trước đây cần cả nhóm. Địa phương cạnh tranh nhau thu hút người trẻ khởi nghiệp. Cộng đồng OPC gom chỗ làm, dịch vụ và việc nhận từ doanh nghiệp lớn vào một nơi.
+Theo chúng tôi, có ba thứ đáng để ý khi đọc các nguồn này: công cụ AI, chính sách địa phương và cộng đồng OPC. Theo Tân Hoa xã, các cộng đồng này tập hợp những người khởi nghiệp một mình và nối họ với nguồn lực và cơ hội kinh doanh.[[s2]]
 
 Riêng về cộng đồng, con số hơn 800 nói trên trải trên 28 địa phương cấp tỉnh và 94 thành phố, theo số liệu trong ngành.[[s2]] Đây không phải thống kê nhà nước, nên nên coi là chỉ dấu về tốc độ hơn là con số chính xác.[[s2]]
 

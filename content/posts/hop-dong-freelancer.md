@@ -11,6 +11,8 @@ sources:
     title: 'Hợp đồng cộng tác viên được xem là hợp đồng dịch vụ (Báo Chính phủ)'
     kind: official
     quotes:
+      - 'Công ty không quản lý thời gian, địa điểm làm việc và các ràng buộc về nghĩa vụ.'
+      - 'không chịu sự quản lý về thời gian làm việc, quyền và nghĩa vụ'
       - 'Điều 513 Bộ Luật Dân sự 2015 quy định về hợp đồng dịch vụ như sau'
       - 'Theo quy định pháp luật, hợp đồng cộng tác viên được xem là hợp đồng dịch vụ'
   - id: s2
@@ -18,6 +20,9 @@ sources:
     title: '3 yếu tố nhận diện hợp đồng lao động (Chính sách Online)'
     kind: official
     quotes:
+      - 'có quyền kiểm tra, giám sát, đánh giá… yêu cầu sửa chữa, làm lại, chấm dứt cộng tác'
+      - 'Trong nội dung câu hỏi, bà Phương không cung cấp đầy đủ thông tin về hợp đồng giữa bà và công ty A nên không có đủ cơ sở để xác định hợp đồng này có được coi là hợp đồng lao động'
+      - 'rà soát đối chiếu nội dung thỏa thuận tại hợp đồng đã giao kết; trường hợp có đầy đủ 3 yếu tố nhận diện hợp đồng lao động'
       - 'Tôi ký kết hợp đồng cộng tác viên với công ty A, theo đó tôi sẽ làm việc theo sự phân công của công ty A'
   - id: s3
     url: 'https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-khau-tru-thue-thu-nhap-ca-nhan-119260703150410707.htm'
@@ -27,13 +32,13 @@ sources:
       - 'mà mức chi trả thu nhập từ 05 triệu đồng/lần trở lên thì phải khấu trừ thuế và nộp số thuế đã khấu trừ'
 ---
 
-Phần lớn việc nhận theo dự án đi theo hợp đồng dịch vụ: bên làm thực hiện công việc, bên thuê trả tiền (Điều 513 Bộ luật Dân sự 2015) [[hd-dich-vu-dinh-nghia]]. Nhưng tên trên giấy không quyết định tất cả. Nếu có việc làm trả công, tiền lương và một bên quản lý, giám sát bên kia, đó được coi là hợp đồng lao động [[hd-lao-dong-ten-khac]].
+Khi nhận việc theo dự án, hãy xem trước hợp đồng dịch vụ: bên làm thực hiện công việc, bên thuê trả tiền (Điều 513 Bộ luật Dân sự 2015) [[hd-dich-vu-dinh-nghia]][[hd-dich-vu-tra-tien]]. Nhưng tên trên giấy không quyết định tất cả. Nếu có việc làm trả công, tiền lương và một bên quản lý, giám sát bên kia, đó được coi là hợp đồng lao động [[hd-lao-dong-ten-khac]].
 
 ## Hợp đồng dịch vụ là gì
 
 Bộ luật Dân sự mô tả hợp đồng dịch vụ là thỏa thuận giữa các bên, trong đó bên cung ứng thực hiện công việc, bên sử dụng trả tiền [[hd-dich-vu-dinh-nghia]]. Bên sử dụng dịch vụ phải trả tiền cho bên cung ứng [[hd-dich-vu-tra-tien]].
 
-Một câu hỏi đáp đăng trên Báo Chính phủ xem hợp đồng cộng tác viên là hợp đồng dịch vụ, trong trường hợp người làm không chịu sự quản lý về thời gian và quyền, nghĩa vụ theo luật lao động [[s1]].
+Một bài trên Báo Chính phủ xem hợp đồng cộng tác viên là hợp đồng dịch vụ, khi người làm không chịu sự quản lý về thời gian làm việc, quyền và nghĩa vụ [[s1]].
 
 ## Khi nào thành hợp đồng lao động
 
@@ -45,7 +50,7 @@ Một ví dụ thật: người hỏi ký "hợp đồng cộng tác viên" như
 
 ## Thuế khi nhận tiền theo hợp đồng
 
-Người không ký hợp đồng lao động hoặc ký hợp đồng dưới 3 tháng [[thue-tncn-tra-duoi-3-thang]] thuộc diện bị khấu trừ 10% thuế thu nhập cá nhân, khi mỗi lần trả từ 5 triệu đồng trở lên [[thue-tncn-khau-tru-10]][[s3]]. Đây là quy định cho khoản trả được tính như tiền lương, tiền công. Nếu bạn đã đăng ký kinh doanh và đăng ký thuế cho hoạt động này, khoản thu được xử lý như doanh thu kinh doanh, xem [thuế cho freelancer](/thue-freelancer).
+Cá nhân cư trú không ký hợp đồng, hoặc ký hợp đồng lao động dưới 3 tháng [[thue-tncn-tra-duoi-3-thang]] thuộc diện bị khấu trừ 10% thuế thu nhập cá nhân, khi mỗi lần trả từ 5 triệu đồng trở lên [[thue-tncn-khau-tru-10]][[s3]]. Dưới 5 triệu đồng mỗi lần thì khấu trừ khi bạn yêu cầu [[thue-khau-tru-duoi-5-trieu]]. Người chỉ có thu nhập thuộc diện này và ước tính chưa đến mức phải nộp thuế được làm cam kết [[thue-khau-tru-cam-ket]]. Đây là quy định cho khoản trả được tính như tiền lương, tiền công. Nếu bạn đã đăng ký kinh doanh và đăng ký thuế cho hoạt động này, hãy xem cách tính ở trang [thuế cho freelancer](/thue-freelancer).
 
 Vì vậy, khi báo giá, hãy hỏi bên thuê họ sẽ trả đủ hay khấu trừ. Ghi rõ trong hợp đồng giá đó đã gồm thuế hay chưa.
 
@@ -61,7 +66,7 @@ Phần này là gợi ý thực hành, không phải danh sách bắt buộc the
 - Khi nào một bên được dừng, và phần đã làm được tính thế nào.
 - Cách giải quyết tranh chấp.
 
-Quyền tác giả với sản phẩm làm theo đặt hàng có quy định riêng. Trang này chưa dẫn được văn bản đó, nên với hợp đồng giá trị lớn, hãy nhờ luật sư xem điều khoản quyền.
+Trang này chưa dẫn được văn bản về quyền tác giả cho sản phẩm làm theo đặt hàng, nên với hợp đồng giá trị lớn, hãy nhờ luật sư xem điều khoản quyền.
 
 ## Tránh viết hợp đồng dịch vụ như hợp đồng lao động
 

@@ -6,7 +6,7 @@ updated: 2026-12-22
 related: ["/lo-trinh", "/doanh-nghiep-mot-nguoi-la-gi", "/dang-ky-doanh-nghiep-mot-nguoi"]
 ---
 
-Con số khoảng 1 triệu doanh nghiệp một người đến năm 2030 là mục tiêu của Bộ Khoa học và Công nghệ, theo Báo Điện tử Chính phủ.[[muc-tieu-bo-khcn]] Nghị quyết 86/NQ-CP không đặt chỉ tiêu riêng cho mô hình này.[[nq86-khong-dat-chi-tieu]]
+Con số khoảng 1 triệu doanh nghiệp một người đến năm 2030 là mục tiêu của Bộ Khoa học và Công nghệ.[[muc-tieu-bo-khcn]] Nghị quyết 86/NQ-CP không đặt chỉ tiêu riêng cho mô hình này.[[nq86-khong-dat-chi-tieu]]
 
 ## Trước khi Nghị quyết được ban hành
 

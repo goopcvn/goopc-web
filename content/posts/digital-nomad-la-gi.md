@@ -15,6 +15,7 @@ sources:
       - 'Annual income of an applicant must be at least 10 million yen at the time of application.'
       - 'As for the amount of compensation for medical treatment for injury and illness, it must be 10 million yen or more.'
       - 'Applicant must be nationals or citizens of countries/regions as shown in this chart (PDF), which are under the scope of the visa exemption arrangements (Temporary Visitor)'
+      - 'For a person who is staying/going to stay in Japan for a period not exceeding six months and doing/going to do international remote work'
   - id: s2
     url: 'https://e-resident.gov.ee/start-a-company/digital-nomad-visa/'
     title: 'e-Residency of Estonia: Digital Nomad Visa'
@@ -32,6 +33,7 @@ sources:
     quotes:
       - 'You work remotely for an entity outside of the UAE.'
       - 'A bank statement for the last 6 months proving a deposit or a monthly income of no less than USD 3,500 or its equivalent in other currencies.'
+      - 'Remote Work Visa'
   - id: s4
     url: 'https://www.e-resident.gov.ee/blog/posts/how-do-e-residents-pay-taxes/'
     title: 'e-Residency blog: How do e-residents pay taxes'
@@ -39,17 +41,24 @@ sources:
     quotes:
       - 'Different countries have different ways of determining personal tax residency, but it is usually as simple as where you live for more than six months of the year.'
       - 'It is rare, but also possible that two countries could consider you to be personally tax resident'
+  - id: s5
+    url: 'https://emta.ee/en/private-client/foreigner-non-resident/foreigners/e-residents'
+    title: 'Estonian Tax and Customs Board: e-residents'
+    kind: official
+    quotes:
+      - 'An e-resident is an alien who does not have a residence permit or right of residence in Estonia, and to whom, as a benefit, Estonia has created a person’s digital identity and issued a digital identity card'
+      - 'Likewise, Estonian digital ID does not grant citizenship and the permission to live in Estonia or to enter Estonia or the European Union.'
 ---
 
-Digital nomad là người làm việc qua mạng nên không bị buộc vào một chỗ, và chọn sống ở nước khác một thời gian trong khi thu nhập vẫn đến từ công việc từ xa. Một số nước mở loại visa riêng cho họ, thường đòi mức thu nhập tối thiểu. Ví dụ, Nhật Bản đòi thu nhập năm từ 10 triệu yên, theo Cơ quan Quản lý Xuất nhập cảnh Nhật [[s1]].
+Estonia mô tả digital nomad là người làm được công việc ở bất cứ đâu nhờ công nghệ viễn thông [[s2]]. Trong bài này, chúng tôi nói về người sống một thời gian ở nước khác mà thu nhập vẫn đến từ công việc từ xa. Nhật Bản, Estonia và Abu Dhabi đều có visa cho kiểu làm việc này, kèm mức thu nhập tối thiểu; riêng Nhật đòi thu nhập năm từ 10 triệu yên [[s1]] [[s2]] [[s3]].
 
 ## Không phải cứ có laptop là được
 
-Từ "digital nomad" mô tả một lối sống. Nhà nước thì chỉ quan tâm bạn đang ở nước họ với tư cách gì. Nhập cảnh du lịch rồi ngồi làm việc không giống có visa cho phép làm việc từ xa.
+Từ "digital nomad" mô tả một lối sống. Theo chúng tôi, câu cần hỏi là bạn đang ở nước đó với tư cách gì. Nhập cảnh du lịch rồi ngồi làm việc không giống có visa cho phép làm việc từ xa.
 
 Estonia mô tả khá rõ đối tượng của visa digital nomad: người làm được việc ở bất cứ đâu nhờ công nghệ viễn thông, và làm cho một chủ thuê đăng ký ở nước ngoài, cho công ty của chính mình đăng ký ở nước ngoài, hoặc làm freelancer với khách chủ yếu ở nước ngoài [[s2]].
 
-Ba nhóm đó khá khác nhau. Nhân viên làm từ xa cần hợp đồng lao động. Chủ công ty cần giấy tờ công ty. Freelancer cần cho thấy hợp đồng và dòng tiền từ khách.
+Ba nhóm đó khá khác nhau. Theo chúng tôi, nên chuẩn bị giấy tờ theo đúng nhóm của mình: người làm thuê giữ hợp đồng lao động, chủ công ty giữ giấy tờ công ty, freelancer giữ hợp đồng và chứng từ nhận tiền.
 
 ## Ba ví dụ về điều kiện
 
@@ -65,11 +74,11 @@ Ngoài thu nhập, người nộp phải có quốc tịch thuộc danh sách n�
 
 ### Estonia
 
-Người nộp phải đưa bằng chứng thu nhập trong sáu tháng trước ngày nộp [[s2]]. Visa này là lưu trú tạm, không mở đường tới quốc tịch hay thường trú [[s2]]. Nó cũng khác [e-Residency](/bai-viet/e-residency-estonia), vốn là danh tính số chứ không phải visa.
+Người nộp phải đưa bằng chứng thu nhập trong sáu tháng trước ngày nộp [[s2]]. Visa này là lưu trú tạm, không mở đường tới quốc tịch hay thường trú [[s2]]. Đừng nhầm với [e-Residency](/bai-viet/e-residency-estonia): đó là danh tính số, không cho quyền sống ở Estonia [[s5]].
 
 ### Abu Dhabi
 
-Điều kiện là bạn làm từ xa cho một đơn vị ở ngoài UAE [[s3]]. Hồ sơ cần sao kê ngân hàng 6 tháng gần nhất, cho thấy khoản tiền gửi hoặc thu nhập tháng không dưới USD 3.500 [[s3]]. Đây là trang của Abu Dhabi. Tiểu vương quốc khác có thể đặt điều kiện khác.
+Điều kiện là bạn làm từ xa cho một đơn vị ở ngoài UAE [[s3]]. Hồ sơ cần sao kê ngân hàng 6 tháng gần nhất, cho thấy khoản tiền gửi hoặc thu nhập tháng không dưới USD 3.500 [[s3]]. Đây là trang của Abu Dhabi. Nếu định ở tiểu vương quốc khác, hãy xem trang của chính nơi đó.
 
 ## Thuế không tự biến mất khi bạn đi
 

@@ -18,12 +18,14 @@ sources:
     kind: official
     quotes:
       - 'An FZE is a business that operates with a single shareholder, who can be an individual (person) or a company.'
+      - 'Deciding upon a suitable structure for your new company and understanding the difference between a Free Zone Establishment (FZE) and a Free Zone Company (FZCO) is crucial for new entrepreneurs and investors.'
   - id: s3
     url: 'https://www.jafza.ae/resource-centre/guides/how-to-set-up-an-fze-company/'
     title: 'Jebel Ali Free Zone: how to set up an FZE company'
     kind: company
     quotes:
       - 'An FZE is essentially a Limited Liability Company within the Free Zone, meaning that the liabilities of the company are limited to its capital paid.'
+      - 'Free Zone Establishment (FZE) is a single shareholder limited liability company that can be incorporated in Jebel Ali Free Zone.'
   - id: s4
     url: 'https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax'
     title: 'UAE Government Portal: Corporate tax'
@@ -34,13 +36,20 @@ sources:
       - 'Businesses will become subject to UAE Corporate Tax from the beginning of their first financial year that starts on or after 1 June 2023.'
       - 'all businesses and individuals conducting business activities under a commercial licence in the UAE'
       - 'The UAE CT regime will continue to honour the CT incentives currently being offered to free zone businesses that comply with all regulatory requirements and that do not conduct business set up in the UAE’s mainland.'
+  - id: s6
+    url: 'https://www.added.gov.ae/en/live/long-term-residency/abu-dhabi-non-work-visa/for-remote-work-visa'
+    title: 'Abu Dhabi Department of Economic Development: Remote work visa'
+    kind: official
+    quotes:
+      - 'Remote Work Visa'
+      - 'You work remotely for an entity outside of the UAE.'
 ---
 
-Một người có thể lập và sở hữu công ty TNHH ở UAE, và chỉ chịu trách nhiệm trong phạm vi vốn ghi trong điều lệ, theo Bộ Kinh tế UAE [[s1]]. Ở các khu tự do (free zone) của Dubai, công ty một chủ thường mang tên FZE, viết tắt của Free Zone Establishment [[s2]]. Câu "Dubai không đóng thuế" thì không đúng: UAE có thuế doanh nghiệp [[s4]].
+Một người có thể lập và sở hữu công ty TNHH ở UAE, và chỉ chịu trách nhiệm trong phạm vi vốn ghi trong điều lệ, theo Bộ Kinh tế UAE [[s1]]. Ở khu tự do (free zone) như DWTC của Dubai hay Jebel Ali, công ty một chủ mang tên FZE [[s2]], tức Free Zone Establishment [[s3]]. Câu "Dubai không đóng thuế" thì không đúng: UAE có thuế doanh nghiệp [[s4]].
 
 ## Hai đường: trong khu tự do hay ngoài
 
-UAE là liên bang gồm nhiều tiểu vương quốc, Dubai là một trong số đó. Người nước ngoài hay nghe đến hai hướng: công ty đăng ký theo diện thông thường trên lãnh thổ chính (mainland), và công ty đăng ký tại một khu tự do. Mỗi khu tự do có cơ quan quản lý, danh mục ngành nghề, gói phí và điều kiện riêng.
+Người nước ngoài hay nghe đến hai hướng: công ty đăng ký theo diện thông thường trên lãnh thổ chính (mainland), và công ty đăng ký tại một khu tự do. Theo chúng tôi, đừng giả định các khu tự do giống nhau về ngành nghề được cấp phép, phí và điều kiện.
 
 Vì vậy đừng so "giá mở công ty ở Dubai" như so một món hàng. Hãy chọn khách hàng và hoạt động trước, rồi hỏi khu nào cho phép hoạt động đó, khách của bạn có giao dịch được với công ty ở khu đó không.
 
@@ -48,9 +57,9 @@ Vì vậy đừng so "giá mở công ty ở Dubai" như so một món hàng. H�
 
 Khu tự do Trung tâm Thương mại Thế giới Dubai mô tả FZE là doanh nghiệp có một cổ đông duy nhất, có thể là cá nhân hoặc công ty [[s2]]. Khu tự do Jebel Ali gọi FZE về bản chất là công ty TNHH trong khu tự do, trách nhiệm giới hạn trong phần vốn đã góp [[s3]].
 
-Trách nhiệm hữu hạn không có nghĩa là không có trách nhiệm cá nhân trong mọi tình huống. Ngân hàng hay đối tác có thể yêu cầu bạn bảo lãnh riêng, và khi đó bạn chịu theo cam kết đã ký.
+Trước khi ký với ngân hàng hay đối tác, theo chúng tôi bạn nên xem họ có đòi bảo lãnh cá nhân không, vì đó là cam kết của riêng bạn.
 
-Tên gọi cũng không thống nhất giữa các khu. Có khu dùng tên khác cho công ty một chủ, nên hãy đọc trang của đúng khu bạn chọn.
+DWTC còn có dạng FZCO (Free Zone Company) bên cạnh FZE [[s2]], nên hãy đọc trang của đúng khu bạn chọn.
 
 ## Thuế doanh nghiệp
 
@@ -62,9 +71,9 @@ Không lập công ty cũng chưa chắc là không liên quan. Cổng chính ph
 
 ## Công ty không phải là visa
 
-Giấy phép kinh doanh và quyền cư trú là hai thủ tục. Nhiều gói dịch vụ bán kèm cả hai, nên khi đọc giá hãy tách từng khoản: phí giấy phép, phí văn phòng hoặc địa chỉ, phí visa, khám sức khỏe, gia hạn năm sau.
+Khi đọc báo giá, theo chúng tôi hãy hỏi rõ giá đã gồm visa cư trú chưa, rồi tách từng khoản: giấy phép, địa chỉ hoặc văn phòng, visa, gia hạn năm sau.
 
-Nếu bạn chỉ muốn sống ở UAE và vẫn làm cho khách hay công ty ở ngoài, visa làm việc từ xa có thể là đường khác. Xem [digital nomad là gì](/bai-viet/digital-nomad-la-gi).
+Nếu bạn chỉ muốn sống ở UAE và vẫn làm cho đơn vị ở ngoài UAE, Abu Dhabi có visa làm việc từ xa cho trường hợp này [[s6]]. Xem [digital nomad là gì](/bai-viet/digital-nomad-la-gi).
 
 ## Câu hỏi cần gửi khu tự do
 
@@ -79,6 +88,6 @@ Nếu bạn chỉ muốn sống ở UAE và vẫn làm cho khách hay công ty �
 
 Đáng tìm hiểu nếu bạn có khách ở Trung Đông, hàng hóa hay dịch vụ đi qua UAE, hoặc đối tác yêu cầu bạn có pháp nhân tại đó, và bạn đủ sức trả phí cố định mỗi năm.
 
-Không hợp nếu lý do chính là né thuế ở nhà, khách của bạn đều ở Việt Nam, hoặc bạn chưa có doanh thu. Công ty ở Dubai không tự xóa nghĩa vụ tại nơi bạn sống và làm việc. Việc góp vốn ra nước ngoài còn theo quy định của Việt Nam, hãy hỏi người có chuyên môn trước khi chuyển tiền.
+Không hợp nếu lý do chính là né thuế ở nhà, khách của bạn đều ở Việt Nam, hoặc bạn chưa có doanh thu. Nếu bạn là cá nhân cư trú tại Việt Nam, thu nhập chịu thuế thu nhập cá nhân gồm cả thu nhập phát sinh ngoài lãnh thổ Việt Nam, không phân biệt nơi trả và nhận [[thue-nn-trong-ngoai]]. Trước khi chuyển tiền góp vốn, hãy hỏi người có chuyên môn xem phải làm thủ tục gì.
 
 Để làm ăn trong nước, xem [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi) và [hộ kinh doanh hay công ty](/ho-kinh-doanh-hay-cong-ty). So thêm với [mở công ty ở Hong Kong](/bai-viet/mo-cong-ty-o-hong-kong).

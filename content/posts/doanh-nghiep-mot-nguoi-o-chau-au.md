@@ -16,6 +16,9 @@ sources:
       - "Decisions taken by the sole member in the field referred to in paragraph 1 shall be recorded in minutes or drawn up in writing."
       - "Contracts between the sole member and his company as represented by him shall be recorded in minutes or drawn up in writing."
       - "A Member State need not allow the formation of single-member companies where its legislation provides that an individual entrepreneur may set up an undertaking the liability of which is limited to a sum dedicated to a stated activity"
+      - "The sole member shall exercise the powers of the general meeting of the company."
+      - "on condition that safeguards are laid down for such undertakings which are equivalent"
+      - "The coordination measures prescribed by this Directive shall apply to the laws, regulations and administrative provisions of the Member States relating to the types of company listed in Annex I."
   - id: s2
     url: https://www.gesetze-im-internet.de/gmbhg/__1.html
     title: "GmbHG § 1, Luật Công ty trách nhiệm hữu hạn của Đức"
@@ -42,7 +45,7 @@ sources:
       - "das den Betrag des Mindeststammkapitals nach § 5 Abs. 1 unterschreitet"
       - "Sacheinlagen sind ausgeschlossen."
       - "die Bezeichnung \"Unternehmergesellschaft (haftungsbeschränkt)\" oder \"UG (haftungsbeschränkt)\" führen."
-      - "in die ein Viertel des um einen Verlustvortrag aus dem Vorjahr geminderten Jahresüberschusses einzustellen ist."
+      - "ist eine gesetzliche Rücklage zu bilden, in die ein Viertel des um einen Verlustvortrag aus dem Vorjahr geminderten Jahresüberschusses einzustellen ist."
   - id: s6
     url: https://entreprendre.service-public.gouv.fr/vosdroits/F37777
     title: "Entreprise unipersonnelle à responsabilité limitée (EURL), Entreprendre Service Public (Pháp)"
@@ -57,19 +60,20 @@ sources:
     title: "Chọn hình thức pháp lý khi lập doanh nghiệp, Entreprendre Service Public (Pháp)"
     kind: official
     quotes:
-      - "entreprise unipersonnelle à responsabilité limitée (EURL), société par actions simplifiée unipersonnelle (SASU)."
-      - "l’entrepreneur dispose d’un patrimoine professionnel automatiquement séparé de son patrimoine personnel."
       - "En cas de fraude et manquements graves, l'administration fiscale et les organismes de sécurité sociale peuvent réclamer le paiement de leurs dettes sur les patrimoines professionnel et personnel."
+      - "entreprise individuelle (EI) avec option possible pour le régime de la micro-entreprise, entreprise unipersonnelle à responsabilité limitée (EURL), société par actions simplifiée unipersonnelle (SASU)."
+      - "En choisissant l’entreprise individuelle : l’entrepreneur dispose d’un patrimoine professionnel automatiquement séparé de son patrimoine personnel."
+      - "il n’y a pas de rédaction de statuts, pas de versement de capital social"
 ---
 
-Ở Liên minh châu Âu, một người có thể làm chủ duy nhất của một công ty trách nhiệm hữu hạn. Chỉ thị 2009/102/EC ngày 16/9/2009 cho phép công ty có một thành viên duy nhất ngay khi lập, hoặc khi toàn bộ vốn dồn về một người.[[s1]] Mỗi nước vẫn tự đặt tên loại hình, mức vốn và thủ tục của mình.
+Ở Liên minh châu Âu, một người có thể làm chủ duy nhất của một công ty trách nhiệm hữu hạn. Chỉ thị 2009/102/EC ngày 16/9/2009 cho phép công ty có một thành viên duy nhất ngay khi lập, hoặc khi toàn bộ vốn dồn về một người.[[s1]]
 
 ## Quy tắc chung của EU
 
-Chỉ thị là văn bản mà các nước thành viên đưa vào luật nước mình. Chỉ thị này không tạo ra một "công ty một người châu Âu" để bạn đăng ký một lần rồi dùng ở mọi nơi. Nó đặt vài điểm chung cho công ty trách nhiệm hữu hạn một thành viên:
+Chỉ thị này áp dụng cho luật của các nước thành viên về những loại công ty nêu trong phụ lục của nó.[[s1]] Theo chúng tôi, đừng hiểu đây là một loại công ty đăng ký một lần rồi dùng khắp châu Âu. Chỉ thị đặt vài điểm chung cho công ty một thành viên:
 
-- Quyết định của thành viên duy nhất thay cho đại hội thành viên phải được ghi biên bản hoặc lập bằng văn bản.[[s1]]
-- Hợp đồng giữa thành viên duy nhất và chính công ty cũng phải được ghi lại bằng biên bản hoặc văn bản.[[s1]]
+- Thành viên duy nhất nắm quyền của đại hội thành viên, và quyết định khi dùng quyền đó phải được ghi biên bản hoặc lập bằng văn bản.[[s1]]
+- Hợp đồng giữa thành viên duy nhất và công ty do chính người đó đại diện cũng phải được ghi biên bản hoặc lập bằng văn bản.[[s1]]
 - Một nước không bắt buộc cho lập công ty một thành viên nếu đã có hình thức cá nhân kinh doanh chỉ chịu trách nhiệm trong phần tài sản dành cho hoạt động đó, kèm các bảo đảm tương đương.[[s1]]
 
 Hai điểm đầu nghe nhỏ nhưng quan trọng. Khi bạn vừa là chủ vừa là người ký, giấy tờ là cách để chứng minh công ty và bạn là hai bên khác nhau.
@@ -78,7 +82,7 @@ Hai điểm đầu nghe nhỏ nhưng quan trọng. Khi bạn vừa là chủ v�
 
 Luật Đức cho phép công ty trách nhiệm hữu hạn (GmbH) được lập bởi một hoặc nhiều người.[[s2]] Chủ nợ của công ty chỉ được đòi từ tài sản của công ty.[[s3]]
 
-Rào cản chính là vốn: vốn điều lệ tối thiểu của GmbH là hai mươi lăm nghìn euro.[[s4]]
+Về vốn, vốn điều lệ tối thiểu của GmbH là hai mươi lăm nghìn euro.[[s4]]
 
 Để mở đường cho người ít vốn, Đức có biến thể Unternehmergesellschaft, thường gọi là UG. Tên công ty phải ghi "UG (haftungsbeschränkt)" hoặc dạng đầy đủ, nghĩa là trách nhiệm hữu hạn.[[s5]] Đổi lại có các điều kiện riêng:
 
@@ -93,11 +97,11 @@ Trang hướng dẫn chính thức của Pháp kể ra ba con đường cho ngư
 
 Với entreprise individuelle, tài sản dùng cho nghề được tự động tách khỏi tài sản cá nhân.[[s7]] Lớp ngăn này có ngoại lệ: khi có gian lận hoặc vi phạm nghiêm trọng, cơ quan thuế và bảo hiểm xã hội có thể đòi nợ trên cả hai phần tài sản.[[s7]]
 
-EURL là công ty trách nhiệm hữu hạn (SARL) chỉ có một thành viên.[[s6]] Pháp không đòi vốn điều lệ tối thiểu khi lập.[[s6]] Trách nhiệm của thành viên được giới hạn trong số vốn đã góp.[[s6]]
+EURL là công ty trách nhiệm hữu hạn (SARL) chỉ có một thành viên.[[s6]] EURL không bị đòi vốn điều lệ tối thiểu khi lập.[[s6]] Trách nhiệm của thành viên được giới hạn trong số vốn đã góp.[[s6]]
 
 Điều người làm một mình hay bỏ sót: nếu thành viên duy nhất cũng là người quản lý, họ có thể phải chịu quá số vốn góp khi quản lý sai.[[s6]]
 
-SASU là dạng công ty cổ phần đơn giản hóa chỉ có một thành viên.[[s7]] Chọn giữa EURL và SASU thường là chuyện thuế, bảo hiểm của người quản lý và mức tự do trong điều lệ; hãy hỏi người làm nghề trước khi quyết.
+SASU là dạng công ty cổ phần đơn giản hóa chỉ có một thành viên.[[s7]] Theo chúng tôi, trước khi chọn giữa EURL và SASU nên hỏi người làm nghề về thuế, bảo hiểm của người quản lý và điều lệ.
 
 ## So nhanh
 
@@ -106,11 +110,11 @@ SASU là dạng công ty cổ phần đơn giản hóa chỉ có một thành vi
 | GmbH một người (Đức) | Hai mươi lăm nghìn euro[[s4]] | Tài sản công ty[[s3]] |
 | UG (Đức) | Thấp hơn mức của GmbH, góp bằng tiền[[s5]] | Trách nhiệm hữu hạn[[s5]] |
 | EURL (Pháp) | Không có mức tối thiểu[[s6]] | Trong phần vốn góp, trừ lỗi quản lý[[s6]] |
-| Entreprise individuelle (Pháp) | Không phải công ty | Tài sản nghề, có ngoại lệ[[s7]] |
+| Entreprise individuelle (Pháp) | Không phải góp vốn điều lệ[[s7]] | Tài sản nghề, có ngoại lệ[[s7]] |
 
 ## Người ở Việt Nam rút ra được gì
 
-Ở cả hai nước, trách nhiệm hữu hạn đi kèm kỷ luật: tách tài sản, ghi lại quyết định, ghi lại giao dịch giữa mình và công ty. Ai lập công ty một mình ở bất kỳ đâu cũng nên làm các việc đó.
+Theo chúng tôi, trách nhiệm hữu hạn nên đi cùng kỷ luật: tách tài sản, ghi lại quyết định, ghi lại giao dịch giữa mình và công ty. Ai lập công ty một mình ở đâu cũng nên làm vậy.
 
 Một bài học khác là vốn tối thiểu và trách nhiệm không đi một chiều. Đức đòi vốn cao cho GmbH, Pháp không đòi vốn tối thiểu cho EURL nhưng người quản lý vẫn có thể bị truy trách nhiệm.[[s4]][[s6]]
 

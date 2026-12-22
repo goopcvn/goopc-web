@@ -16,13 +16,13 @@ Nghị quyết 86/NQ-CP ngày 5/4/2026 ban hành Chiến lược quốc gia về
 - **Ai làm:** Bộ Tài chính được giao nghiên cứu, đề xuất chính sách thí điểm cho mô hình.[[nq86-giao-bo-tai-chinh]]
 - **Khi nào:** phụ lục giao Bộ Tài chính chủ trì, Bộ Khoa học và Công nghệ phối hợp, trình đề án phát triển mô hình với thời hạn 2027.[[nq86-giao-de-an]]
 - **Mục tiêu chung đến năm 2030:** chủ thể kinh doanh đạt 5 triệu, trong đó tối thiểu 10.000 doanh nghiệp khởi nghiệp sáng tạo.[[nq86-muc-tieu-2030]]
-- **Chỉ tiêu riêng:** Nghị quyết không đặt chỉ tiêu cho doanh nghiệp một người.[[nq86-khong-dat-chi-tieu]] Con số hay được nhắc đến có [nguồn gốc khác](/1-trieu-doanh-nghiep-mot-nguoi).
+- **Chỉ tiêu riêng:** Nghị quyết không đặt chỉ tiêu cho doanh nghiệp một người.[[nq86-khong-dat-chi-tieu]] Xem thêm [mục tiêu hay được nhắc trên báo](/1-trieu-doanh-nghiep-mot-nguoi).
 - **Trọng tâm dự kiến:** thiết kế thuế và kế toán theo hướng tối giản, để giảm chi phí tuân thủ cho người khởi nghiệp.[[nq86-de-an-thue]]
 
-Ba điểm đầu lấy từ [bản PDF Nghị quyết trên Cổng Chính phủ](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/86-nqcp.signed.pdf). Đây là ảnh quét, nên câu trích được đối chiếu bằng mắt với bản gốc, còn máy chỉ kiểm tra tệp có bị thay đổi hay không.
+Ba điểm đầu lấy từ [bản PDF Nghị quyết trên Cổng Chính phủ](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/86-nqcp.signed.pdf). Khi cần, hãy mở bản PDF để đối chiếu từng câu.
 
 ## Hai việc nên theo dõi
 
-Luật Phát triển doanh nghiệp nhỏ và vừa số 28/2026/QH16 được thông qua ngày 20/11/2026, có hiệu lực từ ngày 01/7/2027.[[ldn-luat-dnnvv-thong-qua]] Luật có ưu đãi cho hộ kinh doanh chuyển thành công ty TNHH một thành viên, xem [hộ kinh doanh lên doanh nghiệp](/ho-kinh-doanh-len-doanh-nghiep).
+Luật Phát triển doanh nghiệp nhỏ và vừa số 28/2026/QH16 được thông qua ngày 20/11/2026, có hiệu lực từ ngày 01/7/2027.[[ldn-luat-dnnvv-thong-qua]] Luật có quy định riêng cho hộ kinh doanh chuyển thành công ty TNHH một thành viên quy mô siêu nhỏ, xem [hộ kinh doanh lên doanh nghiệp](/ho-kinh-doanh-len-doanh-nghiep).[[cd-luat-28-tnhh-mot-chu]]
 
 Bộ Tài chính đang lấy ý kiến hồ sơ chính sách Luật Doanh nghiệp (sửa đổi). Đây mới là dự thảo.[[ldn-du-thao-thay-the]]

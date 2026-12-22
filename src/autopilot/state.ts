@@ -41,7 +41,7 @@ export function block(ctx: Ctx, key: string, url: string, reason: string): numbe
   const all = load(ctx, "blocked");
   const old = all.find((b) => b.key === key);
   const tries = (old?.tries ?? 0) + 1;
-  save(ctx, "blocked", [...all.filter((b) => b.key !== key), { key, url, date: ctx.today, tries, reason: reason.slice(0, 600) }]);
+  save(ctx, "blocked", [...all.filter((b) => b.key !== key), { key, url, date: ctx.today, tries, reason: reason.slice(0, 2000) }]);
   ctx.log(`blocked ${key} (try ${tries}): ${reason}`);
   return tries;
 }

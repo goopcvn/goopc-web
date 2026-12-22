@@ -43,6 +43,7 @@ Facts:
 - status: in_force only for an adopted text that applies now; passed for an adopted law that applies from a later day, with effective set to that day (YYYY-MM-DD, carried by the quote), otherwise effective is an empty string; ordered for a task given with a deadline; draft for a draft text; proposed for a proposal; info for a figure or statement that is not a rule. Press pages only support info.
 - source_title names the document, with its number when the page gives it.
 Edits: only pages listed. find is copied exactly from that page's body and occurs once; with is its replacement. Keep the [[fact-id]] citation in the same paragraph, list item or table row as each claim; a new fact is cited the same way. title, h1, description: empty string to keep. Title at most 60 characters, description 70 to 160.
+Every sentence is then checked against the quotes it cites: who the rule covers, its conditions, limits and dates must be the quote's, never wider. A sentence you touch that is already wider than its quote, or says something no quote says, is narrowed or cut. The same goes for claim and summary. last_refusal, when present, says why your previous try was refused: fix that.
 Never republish or summarise an article: state only the rule or event it reports, in our own words, with its source.
 Text: natural Vietnamese, short, no em dash, no hype, no advice about saving tax, no links to other websites, no HTML. A draft or proposal is always called one.
 heading and summary: for the public change log, a short Vietnamese title of the change and one sentence saying what changed.`;
@@ -113,11 +114,13 @@ async function propose(ctx: Ctx, item: Item): Promise<Proposal | null> {
   });
   if (!sorted.relevant && !own.some((f) => !quoteInPage(f.quote, pageText(item.html)))) return null;
   const ids = new Set([...sorted.facts.filter((id) => facts.has(id)), ...own.map((f) => f.id)]);
+  const refused = load(ctx, "blocked").find((b) => b.key === item.source.id);
   const citing = loadDocs(ctx).filter((d) => [...ids].some((id) => d.body.includes(`[[${id}]]`)));
   return ask(ctx, {
     model: "claude-sonnet-5-6", purpose: `propose ${item.source.id}`, system: PROPOSE, schema: Proposal, effort: "medium", maxTokens: 16_000,
     input: {
       today: ctx.today,
+      ...(refused ? { last_refusal: refused.reason } : {}),
       source: { url: item.source.url, kind: item.source.type, new_text: clip(item.added.join("\n"), 8000), text: clip(mainBlocks(item.html).join("\n"), 30_000) },
       facts: [...ids].map((id) => facts.get(id)),
       fact_ids_taken: [...facts.keys()],

@@ -19,7 +19,9 @@ sources:
       - "$315 ($15 name application fee and $300 incorporation fee)."
       - "One-year registration: $115 ($15 name application fee and $100 registration fee)"
       - "Appointing a company secretary and auditor (unless exempt)"
-      - "Appoint at least one authorised representative, who meets the local residency requirements"
+      - "Foreigners who live overseas must meet these requirements:"
+      - "Appoint at least one authorised representative, who meets the local residency requirements If you plan to move to Singapore to run your sole proprietorship"
+      - "Company, such as Pte Ltd A company offers the best protection for your personal money because it is a separate legal entity."
   - id: s2
     url: https://acra.gov.sg/how-to-guides/foreigners-registering-a-business-in-singapore/requirements-for-local-residency
     title: "Requirements and eligibility, rules for foreigners (ACRA)"
@@ -28,6 +30,8 @@ sources:
       - "Foreigners must engage a Corporate Service Provider (CSP) to reserve a name and register a business structure."
       - "Every business must have at least one local resident in Singapore."
       - "If foreigners want to move to Singapore to run their business, they need a work pass."
+      - "Requirements: Singapore citizen Singapore permanent resident Valid holder of a/an: Employment Pass"
+      - "Foreign Identification Number (FIN) holders should check with their pass issuer"
   - id: s3
     url: https://acra.gov.sg/how-to-guides/setting-up-a-local-company/appointing-directors-company-secretary-and-other-key-personnel
     title: "Choosing company directors and other key officers (ACRA)"
@@ -50,7 +54,7 @@ Một người có thể đứng tên một mình ở Singapore, dưới dạng 
 
 Sole proprietorship là dạng đơn giản nhất, chỉ có một chủ. Nhưng pháp luật không tách bạn khỏi việc kinh doanh, nên bạn chịu trách nhiệm toàn bộ mọi khoản nợ và lỗ.[[s1]]
 
-Công ty thì là một pháp nhân riêng.[[s1]] Cổ đông chỉ chịu trách nhiệm hữu hạn, tức không tự mình gánh nợ và lỗ của công ty.[[s1]] Công ty cần ít nhất một cổ đông và ít nhất một giám đốc, nên một người có thể vừa góp vốn vừa điều hành.[[s1]]
+Công ty thì là một pháp nhân riêng.[[s1]] Cổ đông chỉ chịu trách nhiệm hữu hạn, tức không tự mình gánh nợ và lỗ của công ty.[[s1]] Công ty cần ít nhất một cổ đông và ít nhất một giám đốc.[[s1]] Nếu bạn muốn một mình giữ cả hai vai, hãy xác nhận với đơn vị dịch vụ.
 
 ## Người nước ngoài cần gì
 
@@ -60,7 +64,7 @@ Cơ quan đăng ký doanh nghiệp Singapore (ACRA) đặt ra mấy điều ki�
 - Mọi doanh nghiệp phải có ít nhất một người cư trú tại Singapore.[[s2]]
 - Người ở nước ngoài mở sole proprietorship phải chỉ định ít nhất một người đại diện được ủy quyền đáp ứng điều kiện cư trú.[[s1]]
 
-Người cư trú ở đây có thể là công dân, thường trú nhân, hoặc người có một số loại giấy phép lao động nhất định; một số người cầm giấy phép khác phải hỏi cơ quan cấp trước.[[s2]] Nếu bạn sống ở Việt Nam và không có ai như vậy, bạn sẽ phải tính chuyện thuê người hoặc dịch vụ đứng vai trò này. Đó là chi phí hằng năm, nên hỏi giá trước khi mở.
+Người cư trú ở đây có thể là công dân, thường trú nhân, hoặc người có một số loại giấy phép lao động nhất định; một số người cầm giấy phép khác phải hỏi cơ quan cấp trước.[[s2]] Nếu bạn sống ở Việt Nam và không có ai như vậy, bạn sẽ phải tính chuyện thuê người hoặc dịch vụ đứng vai trò này. Theo chúng tôi, nên hỏi giá và kỳ tính phí trước khi mở.
 
 ## Giám đốc và thư ký công ty
 

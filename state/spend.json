@@ -1,1 +1,310 @@
-{ "months": {}, "last": [] }
+{
+  "months": {
+    "2026-12": {
+      "usd": 6.261362,
+      "calls": 187
+    }
+  },
+  "last": [
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-len-doanh-nghiep",
+      "usd": 0.05672
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-len-doanh-nghiep",
+      "usd": 0.019602
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.058856
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.036728
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.046158
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.021476
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ban-khoa-hoc-online-co-can-dang-ky-kinh-doanh",
+      "usd": 0.04921
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ban-khoa-hoc-online-co-can-dang-ky-kinh-doanh",
+      "usd": 0.023528
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dong-bhxh",
+      "usd": 0.053674
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dong-bhxh",
+      "usd": 0.010338
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support hop-dong-freelancer",
+      "usd": 0.050826
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support hop-dong-freelancer",
+      "usd": 0.017096
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support nhan-tien-tu-nuoc-ngoai-co-phai-dong-thue",
+      "usd": 0.046678
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support nhan-tien-tu-nuoc-ngoai-co-phai-dong-thue",
+      "usd": 0.02088
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support van-phong-ao-la-gi",
+      "usd": 0.04296
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support van-phong-ao-la-gi",
+      "usd": 0.008996
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dang-ky-kinh-doanh",
+      "usd": 0.039284
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-hay-cong-ty",
+      "usd": 0.03459
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-hay-cong-ty",
+      "usd": 0.004824
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-len-doanh-nghiep",
+      "usd": 0.050668
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-len-doanh-nghiep",
+      "usd": 0.01417
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.057144
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.038752
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.048526
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.020006
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ban-khoa-hoc-online-co-can-dang-ky-kinh-doanh",
+      "usd": 0.048898
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ban-khoa-hoc-online-co-can-dang-ky-kinh-doanh",
+      "usd": 0.023024
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dong-bhxh",
+      "usd": 0.042354
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dong-bhxh",
+      "usd": 0.009552
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support hop-dong-freelancer",
+      "usd": 0.04577
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support hop-dong-freelancer",
+      "usd": 0.016684
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support van-phong-ao-la-gi",
+      "usd": 0.037606
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support van-phong-ao-la-gi",
+      "usd": 0.00907
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support the-gioi",
+      "usd": 0.030706
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-hay-cong-ty",
+      "usd": 0.03588
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support dang-ky-doanh-nghiep-mot-nguoi",
+      "usd": 0.035646
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support dang-ky-doanh-nghiep-mot-nguoi",
+      "usd": 0.011622
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support mo-cong-ty-mot-nguoi-o-singapore",
+      "usd": 0.056826
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.04963
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dang-ky-kinh-doanh",
+      "usd": 0.040202
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.046094
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support ho-kinh-doanh-hay-cong-ty",
+      "usd": 0.011454
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support mo-cong-ty-mot-nguoi-o-singapore",
+      "usd": 0.020022
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.020134
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.04064
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support freelancer-co-phai-dang-ky-kinh-doanh",
+      "usd": 0.035846
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.04219
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.05042
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-freelancer",
+      "usd": 0.020734
+    },
+    {
+      "date": "2026-12-22",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support thue-doanh-nghiep-mot-nguoi",
+      "usd": 0.038688
+    }
+  ]
+}

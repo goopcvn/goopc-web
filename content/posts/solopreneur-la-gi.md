@@ -21,56 +21,69 @@ sources:
       - 'Freelancers are self-employed individuals who work on a project-by-project basis for multiple clients'
       - 'The difference is often mindset and structure: a freelancer may move from project to project, while a solopreneur tends to treat their work as an ongoing business.'
       - 'The labels describe different aspects of how someone works or runs their business.'
+      - 'The term blends "solo" and "entrepreneur"'
   - id: s3
     url: 'https://www.adp.com/resources/articles-and-insights/articles/s/solopreneur.aspx'
     title: 'ADP: What is a solopreneur'
     kind: company
     quotes:
       - 'An entrepreneur, in contrast, may start as a single-person operation, but eventually hires workers as business grows.'
-      - 'They have clients, whom they must continually serve if they want to get paid. Solopreneurs, on the other hand, have customers.'
+      - 'Freelancers are usually incapable of earning passive income. They have clients, whom they must continually serve if they want to get paid. Solopreneurs, on the other hand, have customers.'
+      - 'A solopreneur runs a business without any partners or employees.'
   - id: s4
     url: 'https://www.dropbox.com/resources/what-is-a-solopreneur'
     title: 'Dropbox: What is a solopreneur'
     kind: company
     quotes:
       - 'A solopreneur might work alongside a freelancer or contractor, for example, to perform certain tasks or meet deadlines in a busy month.'
+      - 'A solopreneur is both the owner and the workforce of their business.'
   - id: s5
     url: 'https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center'
     title: 'IRS: Self-employed individuals tax center'
     kind: official
     quotes:
       - 'You carry on a trade or business as a sole proprietor or an independent contractor.'
+  - id: s6
+    url: 'https://www.startupindia.gov.in/content/sih/en/international/go-to-market-guide/types-of-businesses.html'
+    title: 'Startup India: Types of Businesses'
+    kind: official
+    quotes:
+      - 'This person will be the only director and shareholder (there is a nominee director, but with no power until the original director is incapable of entering into contract).'
+      - 'A big improvement over the sole proprietorship firm, given that your liability is limited, the OPC is meant for solo entrepreneurs.'
+      - 'The constitution of a One Person Company (OPC) was recently introduced as a strong improvement over sole proprietorship.'
 ---
 
-Solopreneur là người tự sở hữu, tự vận hành và tự quản lý một doanh nghiệp, không có đối tác hay nhân viên [[s1]]. Freelancer là cách làm: nhận việc theo từng dự án cho nhiều khách [[s2]]. OPC (one person company) lại nói về hình thức pháp lý hoặc mô hình công ty một người, nên ba từ này trả lời ba câu hỏi khác nhau.
+Solopreneur là người tự sở hữu, tự vận hành và tự quản lý một doanh nghiệp, không có đối tác hay nhân viên [[s1]]. Freelancer là cách làm: nhận việc theo từng dự án cho nhiều khách [[s2]]. OPC (One Person Company) lại chỉ một loại hình công ty hoặc một mô hình một người [[s6]] [[nq86-khai-niem]], nên ba từ này trả lời ba câu hỏi khác nhau.
 
 ## Solopreneur: người kinh doanh một mình
 
-Từ này ghép "solo" (một mình) và "entrepreneur" (người làm kinh doanh). Theo Shopify, mọi solopreneur đều là entrepreneur, nhưng entrepreneur chỉ là solopreneur khi họ tự điều hành doanh nghiệp một mình [[s1]].
+Từ này ghép "solo" (một mình) và "entrepreneur" (người làm kinh doanh) [[s2]]. Theo Shopify, mọi solopreneur đều là entrepreneur, nhưng entrepreneur chỉ là solopreneur khi họ tự điều hành doanh nghiệp một mình [[s1]].
 
-Điểm tách solopreneur khỏi người khởi nghiệp thông thường là số người. ADP mô tả rằng một entrepreneur có thể bắt đầu một mình, rồi thuê người khi việc kinh doanh lớn lên [[s3]]. Solopreneur thì chủ định giữ quy mô một người.
+Điểm tách solopreneur khỏi người khởi nghiệp thông thường là số người. ADP mô tả rằng một entrepreneur có thể bắt đầu một mình, rồi thuê người khi việc kinh doanh lớn lên [[s3]]. Còn solopreneur, theo cùng nguồn, điều hành doanh nghiệp không có đối tác hay nhân viên [[s3]].
 
-Một mình không có nghĩa là không ai giúp. Theo Dropbox, solopreneur vẫn có thể làm cùng freelancer hay nhà thầu, ví dụ để xử lý một phần việc hoặc kịp hạn trong tháng bận [[s4]]. Khác biệt là những người đó không phải nhân viên và không sở hữu doanh nghiệp.
+Một mình không có nghĩa là không ai giúp. Theo Dropbox, solopreneur vẫn có thể làm cùng freelancer hay nhà thầu, ví dụ để xử lý một phần việc hoặc kịp hạn trong tháng bận [[s4]]. Dropbox cũng mô tả solopreneur vừa là chủ vừa là toàn bộ lực lượng lao động của doanh nghiệp mình [[s4]].
 
 ## Freelancer: làm theo dự án cho khách
 
-QuickBooks định nghĩa freelancer là người tự làm chủ công việc, làm theo từng dự án cho nhiều khách hàng [[s2]]. Thu nhập gắn với dự án: viết một bài, thiết kế một bộ nhận diện, dựng một trang web rồi sang việc khác.
+QuickBooks định nghĩa freelancer là người tự làm chủ công việc, làm theo từng dự án cho nhiều khách hàng [[s2]]. Theo chúng tôi, hãy hình dung việc viết một bài, thiết kế một bộ nhận diện hay dựng một trang web rồi sang việc khác.
 
 Ranh giới giữa hai từ không cứng. QuickBooks cho rằng khác biệt thường nằm ở cách nghĩ và cách tổ chức: freelancer có thể đi từ dự án này sang dự án khác, còn solopreneur coi công việc của mình là một doanh nghiệp duy trì lâu dài [[s2]].
 
-ADP chia theo một hướng khác: freelancer có khách thuê và phải tiếp tục phục vụ thì mới được trả tiền, còn solopreneur có khách mua và có thể bán sản phẩm hoặc dịch vụ [[s3]]. Đây là cách nhìn của một công ty dịch vụ nhân sự, không phải định nghĩa pháp lý. Nhiều freelancer cũng bán mẫu thiết kế hay khóa học, và nhiều solopreneur vẫn làm dự án.
+ADP chia theo một hướng khác: freelancer có khách thuê và phải tiếp tục phục vụ thì mới được trả tiền, còn solopreneur có khách mua [[s3]]. Theo chúng tôi, đừng coi đây là định nghĩa pháp lý: một người hoàn toàn có thể vừa nhận dự án vừa bán sản phẩm.
 
 ## Các nhãn chồng lên nhau
 
 Một người có thể cùng lúc là nhiều thứ. QuickBooks nói các nhãn này mô tả những mặt khác nhau của cách một người làm việc hoặc điều hành việc kinh doanh [[s2]].
 
-Cơ quan thuế thì không dùng nhãn marketing. Ở Mỹ, IRS xếp bạn vào nhóm tự làm chủ (self-employed) nếu bạn kinh doanh với tư cách chủ hộ cá thể (sole proprietor) hoặc nhà thầu độc lập (independent contractor) [[s5]]. Bạn tự gọi mình là solopreneur hay freelancer cũng không đổi điều đó.
+Cơ quan thuế có cách gọi riêng. Ở Mỹ, IRS xếp bạn vào nhóm tự làm chủ (self-employed) nếu bạn kinh doanh với tư cách chủ hộ cá thể (sole proprietor) hoặc nhà thầu độc lập (independent contractor) [[s5]].
 
 ## OPC: chuyện khác hẳn
 
-OPC là viết tắt của one person company, tức công ty một người. Cụm từ này có khi chỉ một loại hình doanh nghiệp được đặt tên trong luật, có khi chỉ một mô hình: một người làm chủ và vận hành, thường dùng thêm công cụ và AI. Bài [công ty một người ở Ấn Độ](/bai-viet/one-person-company-an-do) nói về trường hợp đầu, còn bài [OPC ở Trung Quốc](/bai-viet/doanh-nghiep-mot-nguoi-trung-quoc) kể về một làn sóng gắn với tên gọi này.
+OPC là viết tắt của One Person Company, tức công ty một người [[s6]]. Ở Ấn Độ, đây là một loại hình công ty, trong đó một người là giám đốc và cổ đông duy nhất [[s6]]. Xem thêm [công ty một người ở Ấn Độ](/bai-viet/one-person-company-an-do).
 
-Vì vậy, "tôi là solopreneur" nói về cách bạn làm ăn. "Tôi có một OPC" chỉ đúng khi bạn nói rõ OPC theo luật nước nào, hoặc đang dùng nó theo nghĩa mô hình. Ngoài ra, chữ OPC còn có nhiều nghĩa khác, nên khi tìm kiếm hãy gõ cả cụm "doanh nghiệp một người".
+Ở Việt Nam, cụm "doanh nghiệp một người" được giải thích là mô hình trong đó một cá nhân vận hành toàn bộ doanh nghiệp nhờ công nghệ số, nền tảng trực tuyến và trí tuệ nhân tạo [[nq86-khai-niem]].
+
+Theo chúng tôi, "tôi là solopreneur" nói về cách bạn làm ăn, còn khi nói "tôi có một OPC" bạn nên nói rõ là theo luật nước nào hay theo nghĩa mô hình. Khi tìm tài liệu tiếng Việt, hãy thử gõ cả cụm "doanh nghiệp một người".
 
 ## So nhanh ba khái niệm
 
@@ -78,7 +91,7 @@ Vì vậy, "tôi là solopreneur" nói về cách bạn làm ăn. "Tôi có mộ
 |---|---|---|
 | Freelancer | Bạn nhận việc thế nào | Làm theo dự án cho nhiều khách [[s2]] |
 | Solopreneur | Bạn điều hành ra sao | Tự sở hữu và vận hành, không nhân viên [[s1]] |
-| OPC | Bạn đứng dưới hình thức nào | Tùy luật từng nước, hoặc chỉ là tên mô hình |
+| OPC | Bạn đứng dưới hình thức nào | Loại hình công ty ở Ấn Độ [[s6]], hoặc tên mô hình [[nq86-khai-niem]] |
 
 ## Ví dụ để tự xếp mình
 
@@ -86,7 +99,7 @@ Một người dịch tài liệu cho vài công ty, xong hợp đồng nào tí
 
 ## Với người ở Việt Nam
 
-Tên gọi nghề không quyết định bạn phải đăng ký gì hay đóng thuế ra sao. Điều quyết định là bạn làm hoạt động gì, thu tiền thế nào và đăng ký dưới hình thức nào theo luật Việt Nam. Hãy bắt đầu từ ba câu hỏi:
+Theo chúng tôi, đừng chọn cách đăng ký theo tên gọi nghề. Hãy nhìn vào việc bạn làm và cách bạn thu tiền, bắt đầu từ ba câu hỏi:
 
 - Bạn chỉ nhận dự án, hay đang bán sản phẩm cho khách mua lặp lại?
 - Khách của bạn có cần hợp đồng và hóa đơn từ một pháp nhân không?

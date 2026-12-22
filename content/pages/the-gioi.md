@@ -21,6 +21,7 @@ sources:
     quotes:
       - "This means your business assets and liabilities are not separate from your personal assets and liabilities."
       - "Limited liability company (LLC) One or more people Owners are not personally liable"
+      - "Sole proprietorship One person Unlimited personal liability"
   - id: s3
     url: https://www.gesetze-im-internet.de/gmbhg/__1.html
     title: "GmbHG § 1, Luật Công ty trách nhiệm hữu hạn của Đức"
@@ -46,6 +47,7 @@ sources:
     kind: official
     quotes:
       - "It gives a single promoter full control over the company while limiting his/her liability to contributions to the business."
+      - "The constitution of a One Person Company (OPC) was recently introduced as a strong improvement over sole proprietorship."
   - id: s7
     url: https://www.acra.gov.sg/how-to-guides/before-you-start/choosing-a-business-structure
     title: "Choosing a business structure (ACRA, cơ quan đăng ký doanh nghiệp Singapore)"
@@ -54,6 +56,7 @@ sources:
       - "A sole proprietorship is the simplest business form with only one owner. However, there is no legal split between you and the business, so you are fully liable for all debts and losses."
       - "All companies must have at least one shareholder."
       - "Shareholders have limited liability. This means they are not personally responsible for the company's debts and losses."
+      - "Company, such as Pte Ltd A company offers the best protection for your personal money because it is a separate legal entity."
   - id: s8
     url: https://www.cr.gov.hk/en/faq/local-company/incorporation.htm
     title: "Companies Registry: FAQ on incorporation of local companies (Hong Kong)"
@@ -76,7 +79,7 @@ sources:
       - "A single natural or legal person may incorporate and own a limited liability company; and shall not be liable for its obligations, except to the extent of the capital stated in the articles of incorporation"
 ---
 
-Phần lớn các nơi trong bảng dưới đây cho một người lập công ty trách nhiệm hữu hạn hoặc công ty tương tự, còn Ấn Độ có hẳn loại hình tên "One Person Company".[[s1]][[s6]] Tên gọi "doanh nghiệp một người" vì thế không có một nghĩa chung: phải xem từng nước cho lập loại gì và chủ chịu nợ đến đâu, theo các trang chính thức được đọc ngày viết bảng này.
+Theo các trang chính thức chúng tôi đọc, ở mỗi nơi trong bảng dưới đây một người có thể làm chủ một công ty, còn Ấn Độ có loại hình mang tên "One Person Company".[[s1]][[s2]][[s3]][[s4]][[s5]][[s6]][[s7]][[s8]][[s9]][[s10]] Tên gọi "doanh nghiệp một người" vì thế không có một nghĩa chung: phải xem từng nước cho lập loại gì và chủ chịu nợ đến đâu, theo các trang chính thức được đọc ngày viết bảng này.
 
 ## So sánh nhanh
 
@@ -88,11 +91,11 @@ Phần lớn các nơi trong bảng dưới đây cho một người lập công
 | Pháp (EU) | EURL[[s5]] | Là biến thể một thành viên của SARL[[s5]] | Trong phần vốn góp[[s5]] | [Đức và Pháp](/bai-viet/doanh-nghiep-mot-nguoi-o-chau-au) |
 | Ấn Độ | One Person Company[[s6]] | Có[[s6]] | Chủ chịu trong phần vốn góp[[s6]] | [Ấn Độ](/bai-viet/one-person-company-an-do) |
 | Singapore | Sole proprietorship, Pte Ltd một cổ đông[[s7]] | Không[[s7]] | Cá nhân kinh doanh chịu hết; cổ đông công ty chịu hữu hạn[[s7]] | [Singapore](/bai-viet/mo-cong-ty-mot-nguoi-o-singapore) |
-| Hong Kong | Công ty cổ phần tư nhân (private company limited by shares)[[s8]] | Không, chỉ cần ít nhất một thành viên sáng lập[[s8]] | Thành viên chịu trong phần cổ phần chưa góp đủ[[s8]] | [Hong Kong](/bai-viet/mo-cong-ty-o-hong-kong) |
+| Hong Kong | Công ty hữu hạn theo cổ phần (company limited by shares)[[s8]] | Không, chỉ cần ít nhất một thành viên sáng lập[[s8]] | Thành viên chịu trong phần cổ phần chưa góp đủ[[s8]] | [Hong Kong](/bai-viet/mo-cong-ty-o-hong-kong) |
 | Estonia | OÜ[[s9]] | Không, OÜ đăng ký được với một cổ đông[[s9]] | Cổ đông không chịu trách nhiệm cá nhân[[s9]] | [Estonia](/bai-viet/e-residency-estonia) |
 | Dubai (UAE) | Công ty TNHH một chủ[[s10]] | Không, là công ty TNHH do một người sở hữu[[s10]] | Chủ chịu trong phần vốn ghi trong điều lệ[[s10]] | [Dubai](/bai-viet/mo-cong-ty-o-dubai) |
 
-Bảng chỉ nói về hình thức và trách nhiệm nợ. Thuế, vốn tối thiểu, điều kiện cho người nước ngoài và giấy phép lao động khác nhau nhiều, nên đọc bài của từng nước trước khi tính chuyện mở.
+Bảng chỉ nói về hình thức và trách nhiệm nợ. Trước khi tính chuyện mở, hãy đọc bài của từng nước và hỏi thêm về thuế, vốn tối thiểu, điều kiện cho người nước ngoài và giấy phép lao động.
 
 ## So với Việt Nam
 

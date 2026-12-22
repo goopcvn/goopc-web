@@ -150,7 +150,11 @@ describe("daily", () => {
     w.replies.support = (s) => ({ verdicts: s.map((x) => ({ n: x.n, supported: false, reason: "wider than the quote" })) });
     await daily(w.ctx);
     expect(w.json("state/blocked.json")[0]).toMatchObject({ key: "law", tries: 1 });
+    const create = w.ctx.ai!.messages.create;
+    const asked: string[] = [];
+    w.ctx.ai!.messages.create = async (p) => { asked.push(String(p.messages[0].content)); return create(p); };
     await daily(w.ctx);
+    expect(asked.some((x) => x.includes("last_refusal") && x.includes("wider than the quote"))).toBe(true);
     expect(w.json("state/blocked.json")[0].tries).toBe(2);
     w.calls.length = 0;
     await daily(w.ctx);
