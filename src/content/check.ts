@@ -1,0 +1,51 @@
+// pnpm check:content [slug…]   gates 3 and 4 and style, offline
+// pnpm check:content --live …  also gate 2: every quote is on its page now (read straight from here)
+import * as cheerio from "cheerio";
+import { loadAllPosts, loadFacts, loadPages } from "./load";
+import { checkText, quoteInPage, type Problem } from "./gates";
+
+export function pageText(html: string): string {
+  const $ = cheerio.load(html);
+  $("script,style,noscript,svg").remove();
+  // Blocks end a word; inline tags don't.
+  $("p,div,li,td,th,tr,h1,h2,h3,h4,h5,h6,br,section,article").after(" ");
+  return $("body").text() || $.root().text();
+}
+
+const UA = "GoOPCbot/1.0 (+https://goopc.vn/cach-lam-viec)";
+async function read(url: string): Promise<string> {
+  const r = await fetch(url, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return pageText(await r.text());
+}
+
+const args = process.argv.slice(2);
+const live = args.includes("--live");
+const only = args.filter((a) => !a.startsWith("--"));
+const want = (slug: string) => !only.length || only.includes(slug);
+const facts = loadFacts();
+const docs = [...loadPages(), ...loadAllPosts()].filter((d) => want(d.slug));
+const problems: Problem[] = docs.flatMap((d) => checkText(d, facts));
+
+if (live) {
+  const jobs = new Map<string, { where: string; quote: string }[]>();
+  const job = (url: string, where: string, quote: string) => jobs.set(url, [...(jobs.get(url) ?? []), { where, quote }]);
+  for (const f of facts.values()) if (want(f.id)) job(f.source_url, f.id, f.quote);
+  for (const d of docs) for (const s of d.sources ?? []) for (const q of s.quotes) job(s.url, `${d.slug} ${s.id}`, q);
+  // One request at a time per site, sites in parallel.
+  const hosts = Map.groupBy(jobs, ([url]) => new URL(url).host);
+  await Promise.all([...hosts.values()].map(async (list) => {
+    for (const [url, quotes] of list) {
+      try {
+        const text = await read(url);
+        for (const q of quotes) if (!quoteInPage(q.quote, text)) problems.push({ gate: "quote", where: q.where, detail: `not on ${url}: "${q.quote.slice(0, 70)}"` });
+      } catch (e) {
+        problems.push({ gate: "source", where: quotes[0].where, detail: `${url}: ${(e as Error).message}` });
+      }
+      await new Promise((r) => setTimeout(r, 1000));
+    }
+  }));
+}
+for (const p of problems) console.log(`${p.gate}\t${p.where}\t${p.detail}`);
+console.log(`${docs.length} texts, ${facts.size} facts, ${problems.length} problems${live ? " (quotes checked live)" : ""}`);
+process.exit(problems.length ? 1 : 0);

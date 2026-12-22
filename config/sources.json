@@ -1,0 +1,14 @@
+[
+ {
+  "id": "baochinhphu-kinh-te",
+  "url": "https://baochinhphu.vn/kinh-te.htm",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "xaydungchinhsach-moi",
+  "url": "https://xaydungchinhsach.chinhphu.vn/chinh-sach-moi.htm",
+  "type": "official",
+  "role": "watch"
+ }
+]
