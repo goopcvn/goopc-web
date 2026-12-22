@@ -50,7 +50,7 @@ Ví dụ giả định: một công cụ chỉ lo nhắc lịch hẹn cho tiệm
 
 Thu phí định kỳ giúp dự đoán được doanh thu: phần lớn khách đã trả tháng này có thể trả tiếp tháng sau. Đó là lý lẽ chính Tringas đưa ra. Ông cũng nói ông nghi ngờ khả năng giảm công sức về bằng không, tức là không có chuyện "thu nhập thụ động" hoàn toàn [[s1]].
 
-Freemius, một công ty cung cấp công cụ thu tiền cho người bán phần mềm, cho biết 45.7% người làm SaaS dùng dịch vụ của họ là người sáng lập một mình. Bài của họ cũng dẫn khảo sát của MicroConf: khoảng một nửa sản phẩm SaaS độc lập trong khảo sát do một người sáng lập [[s2]].
+Freemius, một công ty cung cấp công cụ thu tiền cho người bán phần mềm, cho biết 45,7% người làm SaaS dùng dịch vụ của họ là người sáng lập một mình. Bài của họ cũng dẫn khảo sát của MicroConf: khoảng một nửa sản phẩm SaaS độc lập trong khảo sát do một người sáng lập [[s2]].
 
 ## Kiếm được bao nhiêu
 

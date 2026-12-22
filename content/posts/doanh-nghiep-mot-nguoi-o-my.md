@@ -17,6 +17,7 @@ sources:
       - "members of an LLC are considered self-employed and must pay self-employment tax contributions towards Medicare and Social Security."
       - "ownership rules, liability, taxes, and filing requirements for each business structure can vary by state."
       - "Limited liability company (LLC) One or more people Owners are not personally liable"
+      - "Sole proprietorship One person Unlimited personal liability Self-employment tax Personal tax"
   - id: s2
     url: https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships
     title: "Sole proprietorships (Internal Revenue Service)"
@@ -28,6 +29,7 @@ sources:
     title: "Single member limited liability companies (Internal Revenue Service)"
     kind: official
     quotes:
+      - "A Limited Liability Company (LLC) is an entity created by state statute."
       - "For income tax purposes, an LLC with only one member is treated as an entity disregarded as separate from its owner, unless it files Form 8832 and affirmatively elects to be treated as a corporation."
       - "for purposes of employment tax and certain excise taxes, an LLC with only one member is still considered a separate entity."
   - id: s4
@@ -81,13 +83,13 @@ Ngoài thuế thu nhập, người tự làm chủ còn đóng thuế cho quỹ 
 |---|---|---|
 | Lập thế nào | Làm ăn mà không đăng ký loại khác là tự động thuộc dạng này[[s1]] | Đăng ký theo luật của bang[[s3]] |
 | Nợ và tài sản cá nhân | Không tách[[s1]] | Chủ được bảo vệ trong đa số trường hợp[[s1]] |
-| Thuế thu nhập liên bang | Người chủ tự khai[[s2]] | Mặc định khai theo chủ, có thể chọn đánh như công ty cổ phần[[s3]] |
+| Thuế thu nhập liên bang | Người chủ đóng thuế thu nhập cá nhân[[s1]] | Mặc định khai theo chủ, có thể chọn đánh như công ty cổ phần[[s3]] |
 
 ## Người nước ngoài và mã số thuế
 
 Câu "người Việt có mở được công ty ở Mỹ không" phụ thuộc bang bạn chọn và việc bạn làm, và các trang dùng cho bài này không trả lời trọn vẹn. Riêng về mã số thuế cá nhân, IRS cho biết sẽ cấp mã ITIN cho người cư trú hoặc không cư trú không có và không đủ điều kiện xin số an sinh xã hội (SSN).[[s4]] Có ITIN không đồng nghĩa với quyền ở lại hay làm việc tại Mỹ.
 
-Trước khi trả tiền cho một dịch vụ lập công ty từ xa, hãy kiểm tra ba việc: phí và hồ sơ hằng năm của bang, nghĩa vụ khai thuế ở Mỹ, và nghĩa vụ của bạn tại Việt Nam với khoản tiền kiếm được. Việc thứ ba không tự mất đi vì công ty đặt ở nước ngoài.
+Trước khi trả tiền cho một dịch vụ lập công ty từ xa, hãy kiểm tra ba việc: phí và hồ sơ hằng năm của bang, nghĩa vụ khai thuế ở Mỹ, và nghĩa vụ của bạn tại Việt Nam với khoản tiền kiếm được. Đừng mặc định việc thứ ba không có chỉ vì công ty đặt ở nước ngoài.
 
 ## Người ở Việt Nam rút ra được gì
 

@@ -77,4 +77,4 @@ Người nước ngoài muốn làm ăn ở Ấn Độ thường phải xem các
 
 Ấn Độ cho thấy một "công ty một người" được thiết kế riêng sẽ cần trả lời ít nhất ba câu: trách nhiệm của chủ đến đâu, ai thay khi chủ vắng, và khi nào phải đổi sang loại khác. Đó cũng là ba câu đáng theo dõi khi Việt Nam bàn về mô hình doanh nghiệp một người.
 
-Hiện ở ta, cách gọi "doanh nghiệp một người" chưa nên hiểu là một loại hình như OPC của Ấn Độ. Đọc [doanh nghiệp một người là gì](/doanh-nghiep-mot-nguoi-la-gi) để rõ, và xem [lộ trình](/lo-trinh) để biết chính sách đang đến đâu. Nếu bạn cần đăng ký ngay, xem [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi).
+Đừng mặc định cách gọi "doanh nghiệp một người" ở ta giống OPC của Ấn Độ. Đọc [doanh nghiệp một người là gì](/doanh-nghiep-mot-nguoi-la-gi) để rõ, và xem [lộ trình](/lo-trinh) để biết chính sách đang đến đâu. Nếu bạn cần đăng ký ngay, xem [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi).

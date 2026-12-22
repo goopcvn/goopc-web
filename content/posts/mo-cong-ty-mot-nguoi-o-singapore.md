@@ -85,6 +85,6 @@ Với người khởi nghiệp có EntrePass, Bộ Nhân lực Singapore nói gi
 
 ## Người ở Việt Nam rút ra được gì
 
-Trước khi mở, hãy trả lời ba câu. Khách của bạn có thật sự cần một pháp nhân ở Singapore không. Ai sẽ là người cư trú tại chỗ, và giá bao nhiêu mỗi năm. Nghĩa vụ của bạn ở Việt Nam với thu nhập đó là gì, vì công ty ở nước ngoài không xóa nghĩa vụ của người đang sống và làm việc tại đây.
+Trước khi mở, hãy trả lời ba câu. Khách của bạn có thật sự cần một pháp nhân ở Singapore không. Ai sẽ là người cư trú tại chỗ, và giá bao nhiêu mỗi năm. Với thu nhập đó, bạn phải khai và nộp gì ở Việt Nam. Đừng mặc định là không phải gì chỉ vì công ty đặt ở nước ngoài.
 
 Nếu khách chủ yếu ở trong nước, hãy xem phương án tại chỗ trước: [hộ kinh doanh hay công ty](/ho-kinh-doanh-hay-cong-ty) giúp so hai lựa chọn, và [đăng ký doanh nghiệp một người](/dang-ky-doanh-nghiep-mot-nguoi) nói về các bước ở Việt Nam.

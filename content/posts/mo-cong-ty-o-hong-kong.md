@@ -73,7 +73,7 @@ Giấy chứng nhận điện tử cho công ty tư nhân góp vốn cổ phần
 
 ## Thuế lợi tức
 
-Với công ty, thuế suất là 8.25% cho phần lợi nhuận chịu thuế đến HK$2.000.000 và 16.5% cho phần vượt mức đó [[s4]]. Đơn vị có liên kết với nhau, chẳng hạn cùng một chủ, chỉ có một đơn vị được chọn hưởng mức hai bậc [[s5]].
+Với công ty, thuế suất là 8,25% cho phần lợi nhuận chịu thuế đến HK$2.000.000 và 16,5% cho phần vượt mức đó [[s4]]. Đơn vị có liên kết với nhau, chẳng hạn cùng một chủ, chỉ có một đơn vị được chọn hưởng mức hai bậc [[s5]].
 
 Hong Kong đánh thuế theo nguồn phát sinh. Ai kinh doanh ở Hong Kong chịu thuế trên lợi nhuận phát sinh từ Hong Kong, trừ lãi từ bán tài sản vốn [[s6]]. Nghe như khách hàng ở ngoài thì không phải đóng, nhưng đừng vội kết luận. Cơ quan thuế nói việc doanh nghiệp có hoạt động ở Hong Kong không, và lợi nhuận có nguồn từ đó không, chủ yếu là vấn đề thực tế từng trường hợp [[s6]].
 

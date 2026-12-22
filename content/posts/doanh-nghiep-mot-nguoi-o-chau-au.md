@@ -39,6 +39,7 @@ sources:
     title: "GmbHG § 5a, Unternehmergesellschaft"
     kind: official
     quotes:
+      - "das den Betrag des Mindeststammkapitals nach § 5 Abs. 1 unterschreitet"
       - "Sacheinlagen sind ausgeschlossen."
       - "die Bezeichnung \"Unternehmergesellschaft (haftungsbeschränkt)\" oder \"UG (haftungsbeschränkt)\" führen."
       - "in die ein Viertel des um einen Verlustvortrag aus dem Vorjahr geminderten Jahresüberschusses einzustellen ist."

@@ -35,21 +35,21 @@ sources:
       - "You can hire other people to manage some of these things day-to-day (for example, an accountant) but you’re still legally responsible for your company’s records, accounts and performance."
 ---
 
-Rất nhiều. Ở Anh, ước tính đầu năm 2025 có 5.7 triệu doanh nghiệp khu vực tư nhân, trong đó 4.3 triệu (75%) không thuê ai ngoài chủ [[s1]]. Không có nhân viên không có nghĩa là không có việc hành chính: chủ vẫn phải lo sổ sách, báo cáo và thuế.
+Rất nhiều. Ở Anh, ước tính đầu năm 2025 có 5,7 triệu doanh nghiệp khu vực tư nhân, trong đó 4,3 triệu (75%) không thuê ai ngoài chủ [[s1]]. Không có nhân viên không có nghĩa là không có việc hành chính: chủ vẫn phải lo sổ sách, báo cáo và thuế.
 
 ## Số liệu của Anh
 
 Số ở trên là ước tính của chính phủ Anh. Từ năm 2010, số doanh nghiệp không có người làm thuê tăng 1.014 triệu, tương đương 31% [[s1]].
 
-"Doanh nghiệp" ở đây rộng hơn "công ty". Đầu năm 2025 có 3.2 triệu hộ cá thể (sole proprietorship, chiếm 57%), 2.1 triệu công ty đang hoạt động (37%) và 368.000 hợp danh thường (6%) [[s1]]. Vì vậy không thể lấy con số 4.3 triệu làm số công ty một người.
+"Doanh nghiệp" ở đây rộng hơn "công ty". Đầu năm 2025 có 3,2 triệu hộ cá thể (sole proprietorship, chiếm 57%), 2,1 triệu công ty đang hoạt động (37%) và 368.000 hợp danh thường (6%) [[s1]]. Vì vậy không thể lấy con số 4,3 triệu làm số công ty một người.
 
-Cũng theo bộ số này, 3.0 triệu doanh nghiệp (54%) hoạt động mà không đăng ký VAT hay PAYE (hệ thống khấu trừ lương), và được xếp vào nhóm chưa đăng ký [[s1]]. Nhóm này được ước tính chứ không đếm trực tiếp từ một sổ đăng ký.
+Cũng theo bộ số này, 3,0 triệu doanh nghiệp (54%) hoạt động mà không đăng ký VAT hay PAYE (hệ thống khấu trừ lương), và được xếp vào nhóm chưa đăng ký [[s1]]. Nhóm này được ước tính chứ không đếm trực tiếp từ một sổ đăng ký.
 
 ## Số liệu của Úc
 
 Cơ quan thống kê Úc (ABS) ghi nhận tại ngày 30/6/2026 có 2.814.778 doanh nghiệp đang hoạt động, trong đó 996.203 doanh nghiệp có thuê người. Phần còn lại, hơn một nửa, là không thuê ai [[s2]].
 
-Trong năm tài chính 2025-26, số doanh nghiệp không có nhân viên tăng 4.8%, tức thêm 83.105 [[s2]].
+Trong năm tài chính 2025-26, số doanh nghiệp không có nhân viên tăng 4,8%, tức thêm 83.105 [[s2]].
 
 ## Đừng so hai nước quá thẳng
 

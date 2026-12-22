@@ -84,6 +84,7 @@ export function blocks(body: string): string[] {
 
 const STYLE: [RegExp, string][] = [
   [/—|–(?=\s)/, "em dash"],
+  [/(?<![\d.,$])\d+\.\d{1,2}(?=%| triệu| tỷ| nghìn| lần| điểm)|\d,\d{3}(?!\d)/, "number written the English way"],
   [/tốt nhất|số một|hàng đầu|đột phá|bùng nổ|kỷ nguyên/i, "hype word"],
 ];
 
