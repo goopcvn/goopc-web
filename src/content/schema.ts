@@ -56,7 +56,7 @@ export const PostSource = z.strictObject({
   url: z.url(),
   title: z.string().min(5),
   /** "official" is needed for a foreign legal or tax rule. */
-  kind: z.enum(["official", "news", "company", "study", "book"]),
+  kind: z.enum(["official", "news", "company", "study", "book", "essay"]),
   /** Short passages, word for word from the page. */
   quotes: z.array(z.string().min(10)).min(1),
 });

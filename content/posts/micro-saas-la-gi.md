@@ -35,12 +35,12 @@ sources:
       - "~70% earn under $1,000 MRR"
       - "The median profitable micro SaaS makes about $4.2K MRR"
   - id: s3
-    url: "https://www.hostinger.com/tutorials/what-is-micro-saas"
-    title: "What is micro SaaS and how to build one?, Hostinger"
-    kind: company
+    url: "https://paulgraham.com/startupideas.html"
+    title: "How to Get Startup Ideas, Paul Graham"
+    kind: essay
     quotes:
-      - "Micro SaaS is a small, niche software-as-a-service (SaaS) business that focuses on solving a specific problem for a well-defined audience."
-      - "Finding a clear niche, validating demand early, developing a minimal viable product, and choosing a revenue model are key steps"
+      - "you can either build something a large number of people want a small amount, or something a small number of people want a large amount."
+      - "When a startup launches, there have to be at least some users who really need what they're making"
 ---
 
 Micro SaaS là phần mềm dùng qua mạng, khách trả phí theo tháng hoặc theo năm, nhắm vào một nhu cầu hẹp và do một người hoặc một nhóm nhỏ làm. Tyler Tringas mô tả nó từ năm 2016: thị trường ngách, chi phí thấp, ít người dùng nhưng gắn bó, không gọi vốn bên ngoài [[s1]].
@@ -49,7 +49,7 @@ Micro SaaS là phần mềm dùng qua mạng, khách trả phí theo tháng ho�
 
 SaaS là viết tắt của Software as a Service, nghĩa là phần mềm như một dịch vụ. Mã chạy trên máy chủ, và khác biệt lớn nhất nằm ở cách thu tiền: khách trả định kỳ để tiếp tục dùng, thay vì mua đứt một lần [[s1]].
 
-Chữ "micro" đơn giản là nhỏ. Nhỏ ở số người làm, ở chi phí [[s1]] và ở phạm vi: phần mềm giải quyết một việc cụ thể cho một nhóm khách xác định rõ [[s3]].
+Chữ "micro" đơn giản là nhỏ. Nhỏ ở số người làm, ở chi phí và ở phạm vi: phần mềm nhắm vào một thị trường ngách, với một nhóm người dùng ít nhưng gắn bó [[s1]].
 
 Ví dụ giả định: một công cụ chỉ lo nhắc lịch hẹn cho tiệm cắt tóc, hoặc chỉ lo xuất báo cáo từ một phần mềm khác. Đây là ví dụ để hình dung, không phải gợi ý thị trường.
 
@@ -69,9 +69,9 @@ Theo chúng tôi, nên dè dặt với các số dẫn lại này: hãy coi đó
 
 ## Cần làm gì để bắt đầu
 
-Hướng dẫn của Hostinger nêu các bước chính: chọn ngách rõ ràng, kiểm tra nhu cầu sớm, làm bản sản phẩm tối thiểu và chọn cách thu tiền [[s3]].
+Paul Graham viết rằng bạn có thể làm thứ nhiều người muốn một chút, hoặc thứ ít người nhưng rất muốn [[s3]]. Theo chúng tôi, người làm một mình nên chọn vế sau.
 
-Chúng tôi diễn giải thêm cho người làm một mình:
+Chúng tôi gợi ý bốn việc theo thứ tự:
 
 - **Ngách:** chọn nhóm khách bạn tiếp cận được, tốt là nghề bạn đã từng làm.
 - **Kiểm tra nhu cầu:** nói chuyện với người có vấn đề đó trước khi viết mã. Xem họ đang xoay xở bằng cách nào và đang tốn gì.

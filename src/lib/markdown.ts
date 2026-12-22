@@ -8,7 +8,7 @@ import type { Page, Post } from "@/content/schema";
 
 export interface Ref { n: number; url: string; title: string; status?: Status; kind?: string; scan?: boolean }
 
-export const KIND_LABEL = { official: "Nguồn chính thức", news: "Báo chí", company: "Doanh nghiệp công bố", study: "Nghiên cứu", book: "Sách" } as const;
+export const KIND_LABEL = { official: "Nguồn chính thức", news: "Báo chí", company: "Doanh nghiệp công bố", study: "Nghiên cứu", book: "Sách", essay: "Bài luận" } as const;
 
 /** Numbers sources in the order they are first cited. One address with one status gets one number. */
 export function refList(site: Site, doc: Page | Post | undefined, extraFacts: string[] = []) {
