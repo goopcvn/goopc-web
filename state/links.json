@@ -71,7 +71,10 @@
     "https://baochinhphu.vn/thu-tuong-bo-nhiem-lai-2-thu-truong-bo-cong-an-102261221151048785.htm",
     "https://baochinhphu.vn/sua-doi-dieu-kien-hanh-nghe-cong-tac-xa-hoi-102261221130007134.htm",
     "https://apps.apple.com/app/b%C3%A1o-%C4%91t-ch%C3%ADnh-ph%E1%BB%A7/id6503898662",
-    "https://play.google.com/store/apps/details?id=vn.chinhphu.baochinhphu"
+    "https://play.google.com/store/apps/details?id=vn.chinhphu.baochinhphu",
+    "https://baochinhphu.vn/hung-nhon-de-heus-du-kien-khanh-thanh-khoi-cong-10-du-an-nong-nghiep-cong-nghe-cao-tai-tay-ninh-102261222162714406.htm",
+    "https://baochinhphu.vn/pharmacity-tich-hop-dich-vu-xet-nghiem-tren-nen-tang-so-tang-tien-ich-cham-soc-suc-khoe-102261222143932571.htm",
+    "https://baochinhphu.vn/lam-cong-tac-dan-so-tai-tram-y-te-co-duoc-phu-cap-uu-dai-nghe-102261221221108088.htm"
   ],
   "dangkykinhdoanh": [
     "https://dangkykinhdoanh.gov.vn/en",
@@ -132,7 +135,8 @@
     "https://dangkykinhdoanh.gov.vn/vn/gioi-thieu/1763/dieu-khoan-su-sung.aspx",
     "https://dangkykinhdoanh.gov.vn/vn/gioi-thieu/1764/quy-dinh-bao-mat.aspx",
     "https://dangkykinhdoanh.gov.vn/vn/Pages/SiteMap.aspx",
-    "https://dangkykinhdoanh.gov.vn/vn/Pages/ykiendonggop.aspx"
+    "https://dangkykinhdoanh.gov.vn/vn/Pages/ykiendonggop.aspx",
+    "http://dangkykinhdoanh.gov.vn/vn/tin-tuc/597/6910/kinh-te-tap-the-vung-cao-chuyen-minh-but-pha-trong-ky-nguyen-moi-.aspx"
   ],
   "mst-tin-tuc": [
     "https://mst.gov.vn/",
@@ -186,7 +190,8 @@
     "https://paknvbqppl.moj.gov.vn/",
     "https://spdv.mst.gov.vn/",
     "https://makeinvietnam.mic.gov.vn/",
-    "https://tinnhiemmang.vn/danh-ba-tin-nhiem/mstgovvn-1779090452"
+    "https://tinnhiemmang.vn/danh-ba-tin-nhiem/mstgovvn-1779090452",
+    "https://mst.gov.vn/khoa-hoc-cong-nghe-phai-tao-ra-san-pham-cu-the-dong-gop-thuc-chat-cho-tang-truong-197261222140450416.htm"
   ],
   "vietnamplus-kinh-te": [
     "https://www.vietnamplus.vn/ha-noi-thuc-day-san-xuat-xanh-han-che-tui-nylon-tai-cac-cho-truyen-thong-post1156151.vnp",
@@ -238,7 +243,9 @@
     "https://www.vietnamplus.vn/can-tho-thong-nhat-kich-ban-tang-truong-grdp-nam-2027-dat-toi-thieu-106-post1155970.vnp",
     "https://www.vietnamplus.vn/gia-gao-ky-han-tang-len-muc-cao-nhat-ke-tu-nam-2008-post1155963.vnp",
     "https://www.vietnamplus.vn/thu-tuong-chinh-phu-le-minh-hung-tao-chuyen-bien-thuc-chat-ve-nang-luc-tu-chu-cua-nen-kinh-te-post1155962.vnp",
-    "https://www.vietnamplus.vn/trung-quoc-canh-bao-se-dap-tra-cac-bien-phap-kiem-soat-xuat-khau-ban-dan-cua-my-post1155955.vnp"
+    "https://www.vietnamplus.vn/trung-quoc-canh-bao-se-dap-tra-cac-bien-phap-kiem-soat-xuat-khau-ban-dan-cua-my-post1155955.vnp",
+    "https://www.vietnamplus.vn/bo-tai-chinh-chu-tri-nhieu-kenh-hop-tac-chuyen-nganh-apec-2027-post1156152.vnp",
+    "https://www.vietnamplus.vn/boeing-co-nguy-co-tiep-tuc-cham-ban-giao-dong-may-bay-777-9-post1156153.vnp"
   ],
   "congbao": [
     "https://congbao.chinhphu.vn/cong-bao.htm",
@@ -657,7 +664,9 @@
     "https://chinhphu.vn/lien-he",
     "https://vanban.chinhphu.vn/so-do-cong",
     "https://chinhphu.vn/so-do-cong",
-    "http://chinhphu.vn/"
+    "http://chinhphu.vn/",
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220757",
+    "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2258_qdttg_21122026-signed.signed.pdf"
   ],
   "xaydungchinhsach-moi": [
     "https://xaydungchinhsach.chinhphu.vn/",
@@ -700,7 +709,9 @@
     "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-thuc-hien-thu-hoi-dat-boi-thuong-ho-tro-tai-dinh-cu-119261221163211943.htm",
     "https://xaydungchinhsach.chinhphu.vn/cac-truong-hop-thu-hoi-dat-do-vi-pham-phap-luat-dat-dai-cham-dut-viec-su-dung-dat-theo-phap-luat-119261221162414797.htm",
     "https://xaydungchinhsach.chinhphu.vn/can-cu-thu-hoi-dat-vi-muc-dich-quoc-phong-an-ninh-phat-trien-kinh-te-xa-hoi-119261221160800213.htm",
-    "https://www.facebook.com/thongtinchinhphu"
+    "https://www.facebook.com/thongtinchinhphu",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-99-2026-tt-bgddt-quy-dinh-che-do-lam-viec-voi-giao-vien-pho-thong-du-bi-dai-hoc-119261202173200586.htm"
   ],
   "xaydungchinhsach-rss": [
     "https://xaydungchinhsach.chinhphu.vn/dieu-kien-chuyen-doi-chuyen-nhuong-cho-thue-thua-ke-tang-cho-quyen-su-dung-dat-119261222152903659.htm",
@@ -752,7 +763,11 @@
     "https://xaydungchinhsach.chinhphu.vn/quy-dinh-hoi-nghi-nha-chung-cu-va-ban-quan-tri-nha-chung-cu-119261221164309902.htm",
     "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-thuc-hien-thu-hoi-dat-boi-thuong-ho-tro-tai-dinh-cu-119261221163211943.htm",
     "https://xaydungchinhsach.chinhphu.vn/huong-dan-ket-nap-dang-vien-la-nguoi-dan-toc-thieu-so-119261221162953568.htm",
-    "https://xaydungchinhsach.chinhphu.vn/cac-truong-hop-thu-hoi-dat-do-vi-pham-phap-luat-dat-dai-cham-dut-viec-su-dung-dat-theo-phap-luat-119261221162414797.htm"
+    "https://xaydungchinhsach.chinhphu.vn/cac-truong-hop-thu-hoi-dat-do-vi-pham-phap-luat-dat-dai-cham-dut-viec-su-dung-dat-theo-phap-luat-119261221162414797.htm",
+    "https://xaydungchinhsach.chinhphu.vn/chi-thi-so-21-ct-tw-cua-ban-bi-thu-ve-viec-to-chuc-tet-nguyen-dan-dinh-mui-nam-2027-119261219110402739.htm",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-du-thao-nghi-quyet-ve-xu-ly-kho-khan-vuong-mac-trong-quan-ly-can-bo-cong-chuc-vien-chuctheo-vi-tri-viec-lam-11926121617272936.htm",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-99-2026-tt-bgddt-quy-dinh-che-do-lam-viec-voi-giao-vien-pho-thong-du-bi-dai-hoc-119261202173200586.htm"
   ],
   "gdt": [
     "https://www.gdt.gov.vn/wps/myportal/cms",
