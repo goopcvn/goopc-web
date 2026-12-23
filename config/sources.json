@@ -630,6 +630,12 @@
   "role": "watch"
  },
  {
+  "id": "vietnamplus-vn-158f522e",
+  "url": "https://www.vietnamplus.vn/chuyen-gia-thue-kien-nghi-can-co-huong-dan-dong-bo-va-go-do-venh-chinh-sach-post1156307.vnp",
+  "type": "news",
+  "role": "watch"
+ },
+ {
   "id": "xaydungchinhsach-chinhphu-vn-075e8cbc",
   "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-141-2026-nd-cp-quy-dinh-moi-ve-chinh-sach-thue-doi-voi-ho-kinh-doanh-doanh-nghiep-119260430091642895.htm",
   "type": "official",
@@ -652,6 +658,12 @@
   "url": "https://xaydungchinhsach.chinhphu.vn/du-kien-kinh-doanh-phong-tro-doanh-thu-duoi-500-trieu-nam-co-bat-buoc-phai-mo-ho-kinh-doanh-khong-119261112121931927.htm",
   "type": "official",
   "role": "fact"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-2e179fee",
+  "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-de-to-chuc-huong-dan-thi-hanh-luat-thue-thu-nhap-doanh-nghiep-119261221141853018.htm",
+  "type": "official",
+  "role": "watch"
  },
  {
   "id": "xaydungchinhsach-chinhphu-vn-384cc61d",
