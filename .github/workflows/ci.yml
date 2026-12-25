@@ -23,8 +23,9 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
-      - run: pnpm test
       - run: pnpm build
+      # After the build: the tests of the built pages skip themselves when out/ is missing.
+      - run: pnpm test
       - name: Deploy the site and the reader
         if: vars.DEPLOY == 'on'
         run: |
