@@ -2,7 +2,7 @@
 title: "Thuế doanh nghiệp một người 2026: mốc 1 tỷ đồng/năm"
 h1: "Thuế cho doanh nghiệp một người: hộ kinh doanh và công ty"
 description: "Hộ kinh doanh doanh thu đến 1 tỷ đồng/năm không nộp thuế GTGT, TNCN. Công ty có mức thuế và diện miễn riêng. Kèm nguồn và ngày áp dụng."
-updated: 2026-12-22
+updated: 2026-12-25
 related:
   - /ho-kinh-doanh-hay-cong-ty
   - /thue-freelancer
@@ -23,7 +23,8 @@ Khi doanh thu năm trên 1 tỷ đồng [[thue-hoa-don-1-ty]]:
 - Thuế GTGT tính trên toàn bộ doanh thu tính thuế, không chỉ phần vượt ngưỡng [[thue-gtgt-toan-bo]]. Với dịch vụ, tỷ lệ cơ bản là 5% [[thue-gtgt-dich-vu-5]]. Phần mềm khác: sản phẩm, dịch vụ phần mềm đúng quy định pháp luật không chịu thuế GTGT [[thue-phan-mem-khong-chiu-gtgt]].
 - Thuế TNCN tính theo tỷ lệ thì chỉ tính trên phần doanh thu vượt ngưỡng [[thue-tncn-phan-vuot]]. Tỷ lệ với dịch vụ không bao thầu nguyên vật liệu là 2% [[thue-tncn-dich-vu-2]], với nội dung số giải trí, quảng cáo số là 5% [[thue-tncn-noi-dung-so-5]].
 - Doanh thu trên 1 tỷ đến 3 tỷ đồng được chọn: tính theo tỷ lệ trên doanh thu, hoặc theo thu nhập với thuế suất 15% [[thue-nguong-1-ty]][[thue-tncn-chon-cach-tinh]][[thue-tncn-muc-15]].
-- Trên 3 tỷ đến 50 tỷ đồng, thuế TNCN tính theo thu nhập tính thuế với thuế suất 17% [[thue-tncn-thu-nhap-17]].
+- Cá nhân kinh doanh có doanh thu trên 3 tỷ đồng, hoặc doanh thu năm trên 1 tỷ đến 3 tỷ đồng, đang tính thuế TNCN theo thu nhập tính thuế nhân thuế suất thì giữ ổn định cách tính này 2 năm liên tục kể từ năm đầu tiên áp dụng [[thue-tncn-on-dinh-cach-tinh-2-nam]].
+- Trên 3 tỷ đến 50 tỷ đồng, thuế TNCN tính theo thu nhập tính thuế với thuế suất 17% [[thue-tncn-thu-nhap-17]]. Riêng hộ, cá nhân kinh doanh đã chọn tính theo tỷ lệ trên doanh thu từ đầu năm 2026 thì tiếp tục cách này trong năm 2026, kể cả khi doanh thu thực tế năm 2026 trên 3 tỷ đồng [[thue-tncn-2026-giu-cach-tinh-doanh-thu]].
 
 Năm 2026 và 2027, cá nhân cư trú có doanh thu năm không quá 10 tỷ đồng được giảm 30% số thuế TNCN từ kinh doanh phải nộp [[thue-giam-30-tncn]].
 

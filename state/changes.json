@@ -1,9 +1,30 @@
 [
- {
-  "date": "2026-12-22",
-  "title": "GoOPC mở trang",
-  "detail": "Bản đầu tiên: lộ trình, các trang hỏi đáp và blog. Mỗi quy định đều có nguồn và ngày kiểm tra.",
-  "paths": ["/", "/lo-trinh"],
-  "source_url": "https://github.com/goopcvn/goopc-web"
- }
+  {
+    "date": "2026-12-22",
+    "title": "GoOPC mở trang",
+    "detail": "Bản đầu tiên: lộ trình, các trang hỏi đáp và blog. Mỗi quy định đều có nguồn và ngày kiểm tra.",
+    "paths": [
+      "/",
+      "/lo-trinh"
+    ],
+    "source_url": "https://github.com/goopcvn/goopc-web"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Cách tính thuế TNCN năm 2026 khi doanh thu trên 3 tỷ đồng",
+    "detail": "Theo Công văn số 9929/CT-QLNT của Cục Thuế, hộ, cá nhân kinh doanh đã chọn tính thuế TNCN theo thuế suất nhân doanh thu tính thuế từ đầu năm 2026 thì tiếp tục áp dụng trong năm 2026, kể cả khi doanh thu thực tế năm 2026 trên 3 tỷ đồng.",
+    "paths": [
+      "/thue-doanh-nghiep-mot-nguoi"
+    ],
+    "source_url": "https://www.gdt.gov.vn/wps/portal/home/news/detail?1dmy&current=true&urile=wcm:path:/gdt+content/sa_gdt/sa_news/sa_news_tax/2026/thang+12/31b5457e-70f1-41d1-b6ef-984e0650fafa"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Giữ ổn định cách tính thuế TNCN theo thu nhập trong 2 năm",
+    "detail": "Cá nhân kinh doanh có doanh thu trên 3 tỷ đồng, hoặc trên 1 tỷ đến 3 tỷ đồng, đang tính thuế TNCN theo thu nhập tính thuế nhân thuế suất thì giữ ổn định phương pháp này 2 năm liên tục kể từ năm đầu tiên áp dụng.",
+    "paths": [
+      "/thue-doanh-nghiep-mot-nguoi"
+    ],
+    "source_url": "https://www.gdt.gov.vn/wps/portal/!ut/p/z0/fcyxDoIwGATgV2Hp2PQvQoujgQUJiSZCoAv5kRZRUyQ0yuNLGByd7r7kckyxiimL76FHN4wWn6trJZr4nMVlVgJExSmBNM9lWaQJwEWyI1P_B-vDcJ8mdWDqOlqnF8eqvnPeBusIzNis3tLqz_wrjcOFgA--IOBuaHuP-wR2vA2DUGoqwXAa8I7TVmhD91GgQYRg0CB7PVT9BRJMNok!/"
+  }
 ]
