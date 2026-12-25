@@ -1,89 +1,11 @@
 {
   "months": {
     "2026-12": {
-      "usd": 7.543854,
-      "calls": 197
+      "usd": 7.950049,
+      "calls": 210
     }
   },
   "last": [
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support hop-dong-freelancer",
-      "usd": 0.050826
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support hop-dong-freelancer",
-      "usd": 0.017096
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support nhan-tien-tu-nuoc-ngoai-co-phai-dong-thue",
-      "usd": 0.046678
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support nhan-tien-tu-nuoc-ngoai-co-phai-dong-thue",
-      "usd": 0.02088
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support van-phong-ao-la-gi",
-      "usd": 0.04296
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support van-phong-ao-la-gi",
-      "usd": 0.008996
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support freelancer-co-phai-dang-ky-kinh-doanh",
-      "usd": 0.039284
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support ho-kinh-doanh-hay-cong-ty",
-      "usd": 0.03459
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support ho-kinh-doanh-hay-cong-ty",
-      "usd": 0.004824
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support ho-kinh-doanh-len-doanh-nghiep",
-      "usd": 0.050668
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support ho-kinh-doanh-len-doanh-nghiep",
-      "usd": 0.01417
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support thue-doanh-nghiep-mot-nguoi",
-      "usd": 0.057144
-    },
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support thue-doanh-nghiep-mot-nguoi",
-      "usd": 0.038752
-    },
     {
       "date": "2026-12-22",
       "model": "claude-sonnet-5-6",
@@ -305,6 +227,84 @@
       "model": "claude-sonnet-5-6",
       "purpose": "propose vietnamplus-vn-43cfaf1f",
       "usd": 0.065928
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-haiku-5-5",
+      "purpose": "sort gdt-gov-vn-185fc178",
+      "usd": 0.002458
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "propose gdt-gov-vn-185fc178",
+      "usd": 0.10449
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support gdt-gov-vn-185fc178",
+      "usd": 0.021512
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-haiku-5-5",
+      "purpose": "sort gdt-gov-vn-c56f2fa2",
+      "usd": 0.002574
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "propose gdt-gov-vn-c56f2fa2",
+      "usd": 0.110028
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "support gdt-gov-vn-c56f2fa2",
+      "usd": 0.020818
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-haiku-5-5",
+      "purpose": "sort vietnamplus-vn-062aeb9f",
+      "usd": 0.001923
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "propose vietnamplus-vn-062aeb9f",
+      "usd": 0.037162
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-haiku-5-5",
+      "purpose": "sort vietnamplus-vn-5a1ecf6b",
+      "usd": 0.002328
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-haiku-5-5",
+      "purpose": "sort xaydungchinhsach-chinhphu-vn-75d725ef",
+      "usd": 0.002145
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "propose xaydungchinhsach-chinhphu-vn-75d725ef",
+      "usd": 0.037064
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-haiku-5-5",
+      "purpose": "sort xaydungchinhsach-chinhphu-vn-fa6e2708",
+      "usd": 0.002611
+    },
+    {
+      "date": "2026-12-25",
+      "model": "claude-sonnet-5-6",
+      "purpose": "propose xaydungchinhsach-chinhphu-vn-fa6e2708",
+      "usd": 0.061082
     }
   ]
 }

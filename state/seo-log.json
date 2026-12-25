@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "date": "2026-12-25",
+    "page": "/thue-doanh-nghiep-mot-nguoi",
+    "type": "fact",
+    "note": "Theo Công văn số 9929/CT-QLNT của Cục Thuế, hộ, cá nhân kinh doanh đã chọn tính thuế TNCN theo thuế suất nhân doanh thu tính thuế từ đầu năm 2026 thì tiếp tục áp dụng trong năm 2026, kể cả khi doanh thu thực tế năm 2026 trên 3 tỷ đồng.",
+    "mixed": true,
+    "result": null
+  },
+  {
+    "date": "2026-12-25",
+    "page": "/thue-doanh-nghiep-mot-nguoi",
+    "type": "fact",
+    "note": "Cá nhân kinh doanh có doanh thu trên 3 tỷ đồng, hoặc trên 1 tỷ đến 3 tỷ đồng, đang tính thuế TNCN theo thu nhập tính thuế nhân thuế suất thì giữ ổn định phương pháp này 2 năm liên tục kể từ năm đầu tiên áp dụng.",
+    "mixed": false,
+    "result": null
+  }
+]

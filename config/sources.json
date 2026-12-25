@@ -372,6 +372,18 @@
   "role": "watch"
  },
  {
+  "id": "gdt-gov-vn-185fc178",
+  "url": "https://www.gdt.gov.vn/wps/portal/home/news/detail?1dmy&current=true&urile=wcm:path:/gdt+content/sa_gdt/sa_news/sa_news_tax/2026/thang+12/31b5457e-70f1-41d1-b6ef-984e0650fafa",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "gdt-gov-vn-c56f2fa2",
+  "url": "https://www.gdt.gov.vn/wps/portal/!ut/p/z0/fcyxDoIwGATgV2Hp2PQvQoujgQUJiSZCoAv5kRZRUyQ0yuNLGByd7r7kckyxiimL76FHN4wWn6trJZr4nMVlVgJExSmBNM9lWaQJwEWyI1P_B-vDcJ8mdWDqOlqnF8eqvnPeBusIzNis3tLqz_wrjcOFgA--IOBuaHuP-wR2vA2DUGoqwXAa8I7TVmhD91GgQYRg0CB7PVT9BRJMNok!/",
+  "type": "official",
+  "role": "watch"
+ },
+ {
   "id": "genai-owasp-org-5b2cde24",
   "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
   "type": "post",
@@ -630,6 +642,12 @@
   "role": "watch"
  },
  {
+  "id": "vietnamplus-vn-062aeb9f",
+  "url": "https://www.vietnamplus.vn/cuc-thue-lam-ro-cach-tinh-thue-voi-ho-kinh-doanh-trong-nam-2026-post1156625.vnp",
+  "type": "news",
+  "role": "watch"
+ },
+ {
   "id": "vietnamplus-vn-158f522e",
   "url": "https://www.vietnamplus.vn/chuyen-gia-thue-kien-nghi-can-co-huong-dan-dong-bo-va-go-do-venh-chinh-sach-post1156307.vnp",
   "type": "news",
@@ -644,6 +662,12 @@
  {
   "id": "vietnamplus-vn-43cfaf1f",
   "url": "https://www.vietnamplus.vn/thao-go-vuong-mac-thue-xuat-xu-hang-hoa-cho-ho-kinh-doanh-va-doanh-nghiep-post1156375.vnp",
+  "type": "news",
+  "role": "watch"
+ },
+ {
+  "id": "vietnamplus-vn-5a1ecf6b",
+  "url": "https://www.vietnamplus.vn/vietinbank-dong-hanh-cung-ho-kinh-doanh-minh-bach-dong-tien-tiep-can-von-post1156559.vnp",
   "type": "news",
   "role": "watch"
  },
@@ -714,6 +738,12 @@
   "role": "fact"
  },
  {
+  "id": "xaydungchinhsach-chinhphu-vn-75d725ef",
+  "url": "https://xaydungchinhsach.chinhphu.vn/luat-thue-thu-nhap-doanh-nghiep-11926122414504936.htm",
+  "type": "official",
+  "role": "watch"
+ },
+ {
   "id": "xaydungchinhsach-chinhphu-vn-8b78fe4b",
   "url": "https://xaydungchinhsach.chinhphu.vn/day-hoc-ngoai-ngu-online-du-kien-doanh-thu-khoang-500-trieu-dong-nam-co-phai-dkkd-de-khai-bao-thue-119260723154355526.htm",
   "type": "official",
@@ -772,6 +802,12 @@
   "url": "https://xaydungchinhsach.chinhphu.vn/cac-hanh-vi-bi-nghiem-cam-trong-quan-ly-su-dung-nha-chung-cu-119261218163634684.htm",
   "type": "post",
   "role": "post"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-fa6e2708",
+  "url": "https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-so-192-2026-vbhn-lq-vpqh-luat-thue-thu-nhap-ca-nhan-119261224143324545.htm",
+  "type": "official",
+  "role": "watch"
  },
  {
   "id": "xaydungchinhsach-moi",
