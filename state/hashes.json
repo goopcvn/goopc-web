@@ -4209,5 +4209,75 @@
       "adcd0a0633"
     ],
     "fails": 0
+  },
+  "vietnamplus-vn-36d31e68": {
+    "hash": "804d2fe3ec",
+    "blocks": [
+      "7ea9427af9",
+      "9bb97709b5",
+      "a91f15ad03",
+      "b5e4e35db5",
+      "967f595556",
+      "0e465df7ca",
+      "f739b1e5d6",
+      "3823ef6594",
+      "a7a9ddf809",
+      "6b9f861e4f",
+      "bbde7be172",
+      "261dfbe978",
+      "bda2deef45",
+      "1de49f3d67",
+      "de55090799",
+      "0719ba65e2",
+      "da5afe8379",
+      "eea64932e2",
+      "f69a0e7c47",
+      "afe57d59ae",
+      "16e143e0cb"
+    ],
+    "fails": 0
+  },
+  "gdt-gov-vn-3e328043": {
+    "hash": "7eacca36c4",
+    "blocks": [
+      "92eec7d17f",
+      "531924d696",
+      "2bd4b09fd3",
+      "8f9060b20a",
+      "400860895a",
+      "1c87209287",
+      "d2562d877e",
+      "ba3a158885",
+      "765b1566a1",
+      "add63998ea",
+      "234223fa34",
+      "c41f9f0cbf",
+      "2ada4e6f0f",
+      "68a65f9c0e",
+      "e9a5d918d6",
+      "697321af7c",
+      "c1ffd2ce11",
+      "77fe17c6a7",
+      "2ee9907f86",
+      "39bf7cae79",
+      "c3d7ef2d6e",
+      "e3e6d190a3",
+      "d144c5819c",
+      "40af2f9100",
+      "d57271d813",
+      "0ed34a63f1",
+      "0a40c4f50a",
+      "83377d810e",
+      "4ac4434577",
+      "3ec775a4ac",
+      "1a6df0ce67",
+      "832ac12b69",
+      "ca69dd2e4f",
+      "133c1b45de"
+    ],
+    "fails": 0
+  },
+  "xaydungchinhsach-chinhphu-vn-c01ec669": {
+    "fails": 0
   }
 }
