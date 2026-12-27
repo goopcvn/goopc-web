@@ -4037,7 +4037,7 @@
     "fails": 0
   },
   "gdt-gov-vn-c56f2fa2": {
-    "hash": "9a90a1a317",
+    "hash": "ba6bc2d1b6",
     "blocks": [
       "92eec7d17f",
       "531924d696",
@@ -4278,6 +4278,43 @@
     "fails": 0
   },
   "xaydungchinhsach-chinhphu-vn-c01ec669": {
+    "hash": "eefee3902e",
+    "blocks": [
+      "b821316c0a",
+      "370ac1c3b1",
+      "20651b685c",
+      "45b72789fa",
+      "d056b26170",
+      "2530fd923e",
+      "91da233415",
+      "3888babace",
+      "a33df9dad9"
+    ],
+    "fails": 0
+  },
+  "vietnamplus-vn-78453913": {
+    "hash": "511380a3ca",
+    "blocks": [
+      "1e8be63ea5",
+      "a3448416b2",
+      "6fffee65ca",
+      "2c3d8a7ace",
+      "d556830377"
+    ],
+    "fails": 0
+  },
+  "vietnamplus-vn-fb86ba52": {
+    "hash": "2e9cc1129a",
+    "blocks": [
+      "893abe174c",
+      "5898702c3a",
+      "b60b02f0ed",
+      "3f5d360529",
+      "b46f42cf97",
+      "b7026e0db7",
+      "897f43de33",
+      "50adbadb0f"
+    ],
     "fails": 0
   }
 }
