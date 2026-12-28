@@ -1,11 +1,11 @@
 {
- "id": "thue-tndn-mien-1-ty-cach-tinh",
- "claim": "Ngưỡng miễn thuế TNDN xét theo doanh thu của kỳ tính thuế năm trước liền kề",
- "value": "Năm trước liền kề",
- "status": "in_force",
- "source_url": "https://baochinhphu.vn/uu-dai-thue-mo-duong-cho-ho-kinh-doanh-len-doanh-nghiep-102261015171256045.htm",
- "source_title": "Ưu đãi thuế mở đường cho hộ kinh doanh lên doanh nghiệp (Báo Chính phủ)",
- "quote": "Tổng doanh thu năm được tính từ hoạt động bán hàng, cung cấp dịch vụ (không bao gồm các khoản giảm trừ) cộng với doanh thu tài chính và thu nhập khác trên tờ khai quyết toán thuế năm trước liền kề.",
- "published": "2026-10-16",
- "checked": "2026-12-22"
+  "id": "thue-tndn-mien-1-ty-cach-tinh",
+  "claim": "Ngưỡng miễn thuế TNDN xét theo doanh thu của kỳ tính thuế năm trước liền kề",
+  "value": "Năm trước liền kề",
+  "status": "in_force",
+  "source_url": "https://baochinhphu.vn/uu-dai-thue-mo-duong-cho-ho-kinh-doanh-len-doanh-nghiep-102261015171256045.htm",
+  "source_title": "Ưu đãi thuế mở đường cho hộ kinh doanh lên doanh nghiệp (Báo Chính phủ)",
+  "quote": "Tổng doanh thu năm được tính từ hoạt động bán hàng, cung cấp dịch vụ (không bao gồm các khoản giảm trừ) cộng với doanh thu tài chính và thu nhập khác trên tờ khai quyết toán thuế năm trước liền kề.",
+  "published": "2026-10-16",
+  "checked": "2026-12-28"
 }

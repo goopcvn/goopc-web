@@ -1,17 +1,17 @@
 {
- "id": "thue-tndn-3-nam",
- "claim": "Doanh nghiệp nhỏ và vừa đăng ký lần đầu được miễn thuế TNDN 3 năm",
- "value": "3 năm",
- "status": "in_force",
- "source_url": "https://baochinhphu.vn/chu-ho-kinh-doanh-gop-von-dn-thanh-lap-co-duoc-mien-thue-102260512103528225.htm",
- "source_title": "Bộ Tài chính trả lời, trích Nghị định 20/2026/NĐ-CP, khoản 3 Điều 7",
- "quote": "Doanh nghiệp nhỏ và vừa đăng ký kinh doanh lần đầu: a) Được miễn thuế thu nhập doanh nghiệp trong 03 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu.",
- "published": "2026-05-12",
- "checked": "2026-12-22",
- "timeline": {
-  "title": "Miễn thuế thu nhập doanh nghiệp 3 năm cho doanh nghiệp nhỏ mới",
-  "date": "2026-01-15",
-  "date_label": "Hướng dẫn có hiệu lực từ 15/01/2026",
-  "home": false
- }
+  "id": "thue-tndn-3-nam",
+  "claim": "Doanh nghiệp nhỏ và vừa đăng ký lần đầu được miễn thuế TNDN 3 năm",
+  "value": "3 năm",
+  "status": "in_force",
+  "source_url": "https://baochinhphu.vn/chu-ho-kinh-doanh-gop-von-dn-thanh-lap-co-duoc-mien-thue-102260512103528225.htm",
+  "source_title": "Bộ Tài chính trả lời, trích Nghị định 20/2026/NĐ-CP, khoản 3 Điều 7",
+  "quote": "Doanh nghiệp nhỏ và vừa đăng ký kinh doanh lần đầu: a) Được miễn thuế thu nhập doanh nghiệp trong 03 năm kể từ khi được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu.",
+  "published": "2026-05-12",
+  "checked": "2026-12-28",
+  "timeline": {
+    "title": "Miễn thuế thu nhập doanh nghiệp 3 năm cho doanh nghiệp nhỏ mới",
+    "date": "2026-01-15",
+    "date_label": "Hướng dẫn có hiệu lực từ 15/01/2026",
+    "home": false
+  }
 }
