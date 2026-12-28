@@ -1,17 +1,11 @@
 {
   "months": {
     "2026-12": {
-      "usd": 8.259777,
-      "calls": 226
+      "usd": 8.283991,
+      "calls": 227
     }
   },
   "last": [
-    {
-      "date": "2026-12-22",
-      "model": "claude-sonnet-5-6",
-      "purpose": "support freelancer-co-phai-dang-ky-kinh-doanh",
-      "usd": 0.040202
-    },
     {
       "date": "2026-12-22",
       "model": "claude-sonnet-5-6",
@@ -305,6 +299,12 @@
       "model": "claude-haiku-5-5",
       "purpose": "sort xaydungchinhsach-chinhphu-vn-a06d6dbf",
       "usd": 0.00207
+    },
+    {
+      "date": "2026-12-28",
+      "model": "claude-sonnet-5-6",
+      "purpose": "seo freelancer-co-phai-dang-ky-kinh-doanh",
+      "usd": 0.024214
     }
   ]
 }
