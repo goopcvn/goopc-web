@@ -210,6 +210,12 @@
   "role": "watch"
  },
  {
+  "id": "chinhphu-vn-27d18506",
+  "url": "https://chinhphu.vn/du-thao-vbqppl/ban-tong-hop-y-kien-tiep-thu-giai-trinh-y-kien-gop-y-tham-van-chinh-sach-cua-du-an-nghi-dinh-sua-7980",
+  "type": "official",
+  "role": "watch"
+ },
+ {
   "id": "chinhsachonline-chinhphu-vn-48bb546c",
   "url": "https://chinhsachonline.chinhphu.vn/3-yeu-to-nhan-dien-hop-dong-lao-dong-81699.htm",
   "type": "post",
@@ -654,6 +660,12 @@
   "role": "watch"
  },
  {
+  "id": "vietnamplus-vn-0e1a9a23",
+  "url": "https://www.vietnamplus.vn/tang-kha-nang-tiep-can-chinh-sach-nang-suc-canh-tranh-cho-doanh-nghiep-post1157391.vnp",
+  "type": "news",
+  "role": "watch"
+ },
+ {
   "id": "vietnamplus-vn-158f522e",
   "url": "https://www.vietnamplus.vn/chuyen-gia-thue-kien-nghi-can-co-huong-dan-dong-bo-va-go-do-venh-chinh-sach-post1156307.vnp",
   "type": "news",
@@ -728,6 +740,12 @@
  {
   "id": "xaydungchinhsach-chinhphu-vn-2e179fee",
   "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-de-to-chuc-huong-dan-thi-hanh-luat-thue-thu-nhap-doanh-nghiep-119261221141853018.htm",
+  "type": "official",
+  "role": "watch"
+ },
+ {
+  "id": "xaydungchinhsach-chinhphu-vn-2ec57723",
+  "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-muc-thu-che-do-thu-nop-va-quan-ly-le-phi-dang-ky-kinh-doanh-tren-dia-ban-tp-hcm-119261229160014886.htm",
   "type": "official",
   "role": "watch"
  },
