@@ -27,7 +27,7 @@
     "fails": 0
   },
   "gdt": {
-    "fails": 2,
+    "fails": 3,
     "error": "no links on the page"
   },
   "baochinhphu-vn-013ba276": {
@@ -4035,7 +4035,7 @@
       "ca69dd2e4f",
       "133c1b45de"
     ],
-    "fails": 2,
+    "fails": 3,
     "error": "too little text on the page"
   },
   "gdt-gov-vn-c56f2fa2": {
@@ -4079,7 +4079,7 @@
       "ca69dd2e4f",
       "133c1b45de"
     ],
-    "fails": 2,
+    "fails": 3,
     "error": "too little text on the page"
   },
   "vietnamplus-vn-5a1ecf6b": {
@@ -4278,7 +4278,7 @@
       "ca69dd2e4f",
       "133c1b45de"
     ],
-    "fails": 2,
+    "fails": 3,
     "error": "too little text on the page"
   },
   "xaydungchinhsach-chinhphu-vn-c01ec669": {
@@ -4414,6 +4414,38 @@
       "26e02da79a",
       "e7abbfdabb",
       "8454a017a3"
+    ],
+    "fails": 0
+  },
+  "vietnamplus-vn-d8896118": {
+    "hash": "a4bbfb4fe8",
+    "blocks": [
+      "b93ac532ee",
+      "d7c7c14951",
+      "f17020ca40",
+      "8369ac5c42",
+      "8116617314",
+      "13e34febd3",
+      "46284a7e03",
+      "f9b9b840c4",
+      "6456439332",
+      "2515ec2510",
+      "0302421186",
+      "2a88f33f2d",
+      "1d1be52ab7",
+      "c141f8b171",
+      "219e6a69e8",
+      "0513307b79",
+      "868f9686a2",
+      "a3cbd8fe43",
+      "13db09bfc1",
+      "fb321c4e50",
+      "9496098d76",
+      "0e99442de9",
+      "73a628efb8",
+      "fdfb1199e5",
+      "ee198a792c",
+      "1888f9b17d"
     ],
     "fails": 0
   }
