@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "key": "effective:thue-luat-33-10-ty,thue-luat-33-bai-bo,thue-luat-33-bo-sung,thue-luat-33-hieu-luc,thue-luat-33-mien-3-nam,thue-uu-dai-ke-khai",
+    "url": "content/facts",
+    "date": "2027-01-01",
+    "tries": 1,
+    "reason": "unsupported (thue-luat-33-bai-bo): \"Luật 33/2026/QH16 bãi bỏ quy định miễn thuế tại Nghị quyết 198/2025/QH15 (Bãi bỏ khoản 4, \" The quote shows that clauses 4 and 5 of Article 10 of Resolution 198/2025/QH15 are repealed, but not that they were tax exemption provisions.; unsupported (thue-luat-33-mien-3-nam): \"Luật 33/2026/QH16 đưa miễn thuế TNDN 3 năm vào Luật Thuế TNDN, đã có hiệu lực (3 năm; đang\" The quote gives a 3-year exemption for small and medium enterprises, but does not say it was inserted into the CIT Law. The sentence also omits the SME limit."
+  }
+]
