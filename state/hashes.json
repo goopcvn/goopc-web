@@ -27,7 +27,7 @@
     "fails": 0
   },
   "gdt": {
-    "fails": 4,
+    "fails": 5,
     "error": "no links on the page"
   },
   "baochinhphu-vn-013ba276": {
@@ -4035,7 +4035,7 @@
       "ca69dd2e4f",
       "133c1b45de"
     ],
-    "fails": 4,
+    "fails": 5,
     "error": "too little text on the page"
   },
   "gdt-gov-vn-c56f2fa2": {
@@ -4079,7 +4079,7 @@
       "ca69dd2e4f",
       "133c1b45de"
     ],
-    "fails": 4,
+    "fails": 5,
     "error": "too little text on the page"
   },
   "vietnamplus-vn-5a1ecf6b": {
@@ -4278,7 +4278,7 @@
       "ca69dd2e4f",
       "133c1b45de"
     ],
-    "fails": 4,
+    "fails": 5,
     "error": "too little text on the page"
   },
   "xaydungchinhsach-chinhphu-vn-c01ec669": {
